@@ -1,0 +1,19 @@
+{
+  "name": "ender/storage",
+  "description": "Optional versioned structured storage with JSON, YAML, SQLite and MySQL backends.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\Storage\\": ""
+    }
+  },
+  "suggest": {
+    "ext-pdo_sqlite": "For the optional SQLite backend.",
+    "ext-pdo_mysql": "For the optional MySQL backend.",
+    "ext-yaml": "For the optional YAML backend."
+  }
+}
