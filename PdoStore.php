@@ -7,7 +7,7 @@ use PDO;
 use PDOException;
 
 /** Single-statement committed writes. The caller owns connection credentials and schema provisioning. */
-abstract class PdoStore implements VersionedStoreInterface
+abstract class PdoStore implements RevisionAwareStoreInterface
 {
     protected function __construct(protected readonly PDO $Database, private readonly string $Driver)
     {
@@ -20,6 +20,20 @@ abstract class PdoStore implements VersionedStoreInterface
     }
 
     abstract public function InitializeSchema(): void;
+
+    public function Revision(string $Key): int
+    {
+        DocumentCodec::CheckKey($Key);
+        $this->AssertConnection();
+        $Statement = $this->Database->prepare('SELECT revision FROM ender_documents WHERE document_key = :key');
+        $Statement->execute(['key' => $Key]);
+        $Value = $Statement->fetchColumn();
+        $Statement->closeCursor();
+        if ($Value === false) { return 0; }
+        $Revision = filter_var($Value, FILTER_VALIDATE_INT);
+        if ($Revision === false || $Revision < 1) { throw new \RuntimeException('Invalid persisted document revision.'); }
+        return $Revision;
+    }
 
     public function Load(string $Key): array
     {
