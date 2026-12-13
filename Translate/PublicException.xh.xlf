@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="xh" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.connection_policy_invalid" xml:space="preserve"><source>The connection does not meet the document storage requirements.</source><target>I-connection ayikeza iingcebiso ye-document storage.</target></trans-unit>
+      <trans-unit id="ender.storage.directory_unavailable" xml:space="preserve"><source>The document storage location is unavailable.</source><target>I-Document Storage lokushisa ayikwazi.</target></trans-unit>
+      <trans-unit id="ender.storage.document_key_invalid" xml:space="preserve"><source>The document identifier is invalid.</source><target>I-Identificator ye-Dokument ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator.</target></trans-unit>
+      <trans-unit id="ender.storage.document_lock_failed" xml:space="preserve"><source>The document could not be reserved for writing.</source><target>I-Document ayisetyenziswa ku-writing.</target></trans-unit>
+      <trans-unit id="ender.storage.document_path_invalid" xml:space="preserve"><source>The document location is not allowed.</source><target>I-Document lokuzi isicelo.</target></trans-unit>
+      <trans-unit id="ender.storage.document_protection_failed" xml:space="preserve"><source>The document could not be protected.</source><target>I-Document ayisetyenziselwa ukuba ayisetyenziswa.</target></trans-unit>
+      <trans-unit id="ender.storage.document_read_failed" xml:space="preserve"><source>The document could not be read.</source><target>I-Document ayikwazi ukufumana.</target></trans-unit>
+      <trans-unit id="ender.storage.document_replace_failed" xml:space="preserve"><source>The saved document could not be replaced.</source><target>I-Document ye-Save ye-Save ye-Save ye-Save ye-Save ye-Save ye-Save ye-Save ye-Save.</target></trans-unit>
+      <trans-unit id="ender.storage.document_structure_invalid" xml:space="preserve"><source>The document must contain a structured collection of values.</source><target>I-document must contain a structured collection of imiphumela.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_deep" xml:space="preserve"><source>The document contains too many levels of nesting.</source><target>I-Document inikeza iimveliso ezininzi.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_large" xml:space="preserve"><source>The document exceeds the allowed size.</source><target>I-Document isetyenziswa kwimali.</target></trans-unit>
+      <trans-unit id="ender.storage.document_unreadable_or_large" xml:space="preserve"><source>The document is unreadable or exceeds the allowed size.</source><target>I-Document ayikeza okanye iimveliso ezininzi.</target></trans-unit>
+      <trans-unit id="ender.storage.document_values_invalid" xml:space="preserve"><source>The document contains an unsupported value.</source><target>I-Document inikeza iimveliso ezininzi.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_failed" xml:space="preserve"><source>The document could not be written.</source><target>I-Document ayikeza kubasebenzisi.</target></trans-unit>
+      <trans-unit id="ender.storage.expected_revision_invalid" xml:space="preserve"><source>The expected document revision is invalid.</source><target>Ukubonisa i-document edlulileyo ayikwazi.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_count_invalid" xml:space="preserve"><source>Exactly one YAML document is required.</source><target>Yintoni ye-YAML yeentoni yeentoni yeentoni yeentoni yeentoni yeentoni.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_invalid" xml:space="preserve"><source>The YAML document is invalid.</source><target>I-YAML isikhwama isikhwama.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_policy_invalid" xml:space="preserve"><source>The YAML decoder does not meet the required security policy.</source><target>I-YAML decoder ayikwazi ukufumana iinkcukacha ezininzi.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_unavailable" xml:space="preserve"><source>YAML document storage is unavailable.</source><target>I-YAML isikhwama isikhwama isikhwama isikhwama.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_value_incompatible" xml:space="preserve"><source>The YAML format cannot preserve a value in the document.</source><target>I-YAML format ayikwazi ukugcina iinkcukacha kwi-dokument.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_write_invalid" xml:space="preserve"><source>The document cannot be encoded as YAML.</source><target>I-Document ayisetyenziswa njengoko YAML.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "این اتصال الزامات ذخیره سازی سند را برآورده نمی کند.",
+  "ender.storage.directory_unavailable": "محل ذخیره سازی سند در دسترس نیست.",
+  "ender.storage.document_key_invalid": "شناسه سند بی اعتبار است.",
+  "ender.storage.document_lock_failed": "این سند را نمی توان برای نوشتن رزرو کرد.",
+  "ender.storage.document_path_invalid": "محل اسناد مجاز نیست.",
+  "ender.storage.document_protection_failed": "این سند نمی تواند محافظت شود.",
+  "ender.storage.document_read_failed": "این سند را نمی توان خواند.",
+  "ender.storage.document_replace_failed": "اسناد ذخیره شده را نمی توان جایگزین کرد.",
+  "ender.storage.document_structure_invalid": "این سند باید شامل مجموعه ای ساختار یافته از ارزش ها باشد.",
+  "ender.storage.document_too_deep": "این سند حاوی سطوح زیادی از لانه سازی است.",
+  "ender.storage.document_too_large": "این سند بیش از اندازه مجاز است.",
+  "ender.storage.document_unreadable_or_large": "این سند قابل خواندن نیست یا از اندازه مجاز تجاوز می کند.",
+  "ender.storage.document_values_invalid": "این سند حاوی یک ارزش پشتیبانی نشده است.",
+  "ender.storage.document_write_failed": "این سند نمی تواند نوشته شود.",
+  "ender.storage.expected_revision_invalid": "تجدید نظر سند مورد انتظار بی اعتبار است.",
+  "ender.storage.yaml_document_count_invalid": "یک سند YAML مورد نیاز است.",
+  "ender.storage.yaml_document_invalid": "سند YAML بی اعتبار است.",
+  "ender.storage.yaml_policy_invalid": "رمزگشایی YAML سیاست امنیتی مورد نیاز را برآورده نمی کند.",
+  "ender.storage.yaml_unavailable": "ذخیره سازی سند YAML در دسترس نیست.",
+  "ender.storage.yaml_value_incompatible": "فرمت YAML نمی تواند یک ارزش را در سند حفظ کند.",
+  "ender.storage.yaml_write_invalid": "این سند را نمی توان به عنوان YAML رمزگذاری کرد."
+}

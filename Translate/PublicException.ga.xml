@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Ní chomhlíonann an nasc na ceanglais maidir le stóráil doiciméad.</text>
+  <text key="ender.storage.directory_unavailable">Níl an suíomh stórála doiciméad ar fáil.</text>
+  <text key="ender.storage.document_key_invalid">Tá an t-aitheantóir doiciméid neamhbhailí.</text>
+  <text key="ender.storage.document_lock_failed">Níorbh fhéidir an doiciméad a chur in áirithe le haghaidh scríbhneoireachta.</text>
+  <text key="ender.storage.document_path_invalid">Ní cheadaítear suíomh an doiciméid.</text>
+  <text key="ender.storage.document_protection_failed">Níorbh fhéidir an doiciméad a chosaint.</text>
+  <text key="ender.storage.document_read_failed">Níorbh fhéidir an doiciméad a léamh.</text>
+  <text key="ender.storage.document_replace_failed">Níorbh fhéidir an doiciméad a shábháil a chur in ionad.</text>
+  <text key="ender.storage.document_structure_invalid">Ní mór bailiúchán struchtúrtha luachanna a bheith sa doiciméad.</text>
+  <text key="ender.storage.document_too_deep">Tá leibhéil an iomarca neadaithe sa doiciméad.</text>
+  <text key="ender.storage.document_too_large">Tá an doiciméad níos mó ná an méid a cheadaítear.</text>
+  <text key="ender.storage.document_unreadable_or_large">Níl an doiciméad inléite nó níos mó ná an méid a cheadaítear.</text>
+  <text key="ender.storage.document_values_invalid">Tá luach gan tacaíocht sa doiciméad.</text>
+  <text key="ender.storage.document_write_failed">Níorbh fhéidir an doiciméad a scríobh.</text>
+  <text key="ender.storage.expected_revision_invalid">Tá an t-athbhreithniú doiciméad a bhfuiltear ag súil leis neamhbhailí.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Tá doiciméad amháin YAML ag teastáil go díreach.</text>
+  <text key="ender.storage.yaml_document_invalid">Tá an doiciméad YAML neamhbhailí.</text>
+  <text key="ender.storage.yaml_policy_invalid">Ní dhéanann an decoder YAML freastal ar an mbeartas slándála is gá.</text>
+  <text key="ender.storage.yaml_unavailable">Níl stóráil doiciméad YAML ar fáil.</text>
+  <text key="ender.storage.yaml_value_incompatible">Ní féidir leis an bhformáid YAML luach a chaomhnú sa doiciméad.</text>
+  <text key="ender.storage.yaml_write_invalid">Ní féidir an doiciméad a ionchódú mar YAML.</text>
+</translations>

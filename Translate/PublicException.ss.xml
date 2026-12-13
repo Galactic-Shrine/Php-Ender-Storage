@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi</text>
+  <text key="ender.storage.directory_unavailable">lokushisa lokushisa lokushisa lokushisa lokushisa lokushisa.</text>
+  <text key="ender.storage.document_key_invalid">Umhlahlandlela lokukhipha.</text>
+  <text key="ender.storage.document_lock_failed">Kuhlolwe kulungile nge-FSU.</text>
+  <text key="ender.storage.document_path_invalid">lokukhipha lokukhipha lokukhipha lokukhipha.</text>
+  <text key="ender.storage.document_protection_failed">Kuhlolwe kulungile nge-dokument.</text>
+  <text key="ender.storage.document_read_failed">Kuhlolwe kulungile nge-document.</text>
+  <text key="ender.storage.document_replace_failed">Kuhlolwe kulungile nge-FSU.</text>
+  <text key="ender.storage.document_structure_invalid">Kuhlolwe kulungile nge-FSv.</text>
+  <text key="ender.storage.document_too_deep">Kuhlolwe kulungile nge-FSv.</text>
+  <text key="ender.storage.document_too_large">Umhlahlandlela umhlahlandlela umhlahlandlela</text>
+  <text key="ender.storage.document_unreadable_or_large">Ibhizinisi isikhumba noma isikhumba isikhumba isikhumba.</text>
+  <text key="ender.storage.document_values_invalid">Kuhlolwe kulungile nge-FSv.</text>
+  <text key="ender.storage.document_write_failed">Kuhlolwe kulungile nge-dokument.</text>
+  <text key="ender.storage.expected_revision_invalid">Ukubonisa imikhiqizo Letihlobene.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Ngena ngemvume nge-YAML.</text>
+  <text key="ender.storage.yaml_document_invalid">I-YAML isikhwama isikhwama.</text>
+  <text key="ender.storage.yaml_policy_invalid">I-YAML decoder ayikwazi ukunakekelwa kwe-Safety Policy ye-YAML.</text>
+  <text key="ender.storage.yaml_unavailable">YAML isikhumba isikhumba isikhumba isikhumba.</text>
+  <text key="ender.storage.yaml_value_incompatible">Ngena ngemvume ku-YAML ayikeza ku-Dokument.</text>
+  <text key="ender.storage.yaml_write_invalid">Kuhlolwe kulungile nge-YAML.</text>
+</translations>

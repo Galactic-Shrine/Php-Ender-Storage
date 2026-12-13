@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">የኮምፒውተር የኮምፒውተር የኮምፒውተር የኮምፒውተር የኮምፒውተር የኮምፒውተር የኮምፒውተር የኮምፒውተር የኮምፒውተር የኮምፒውተር የኮምፒውተር የኮምፒውተር የኮምፒውተር</text>
+  <text key="ender.storage.directory_unavailable">የኮምፒውተር መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች መሳሪያዎች.</text>
+  <text key="ender.storage.document_key_invalid">የኮምፒውተር ማረጋገጫ ቀላል ነው.</text>
+  <text key="ender.storage.document_lock_failed">የኮምፒውተር ማረጋገጫ ሊሆን ይችላል አይችልም.</text>
+  <text key="ender.storage.document_path_invalid">የቴክኒካል መኖሪያ ቤት ማረጋገጫ አይችልም.</text>
+  <text key="ender.storage.document_protection_failed">የኮምፒውተር ማረጋገጫ አይችልም.</text>
+  <text key="ender.storage.document_read_failed">የኮምፒውተር ሊሆን ይችላል አይደለም.</text>
+  <text key="ender.storage.document_replace_failed">የተጠበቀ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ የክፍያ.</text>
+  <text key="ender.storage.document_structure_invalid">የኮምፒውተር ውስጥ የተመሠረተ ጥንካሬ ጥንካሬ ያካትታል.</text>
+  <text key="ender.storage.document_too_deep">የኮምፒውተር በጣም ብዙ ደረጃዎች ላይ የተመሠረተ ነው.</text>
+  <text key="ender.storage.document_too_large">የኮምፒውተር መጠን የሚችል መጠን በላይ ይሆናል.</text>
+  <text key="ender.storage.document_unreadable_or_large">የኮምፒውተር አግኝቷል ወይም የካምፒውተር አግኝቷል መጠን በላይ ነው.</text>
+  <text key="ender.storage.document_values_invalid">የኮምፒውተር አንድ አጠቃቀም አጠቃቀም አጠቃቀም.</text>
+  <text key="ender.storage.document_write_failed">የኮምፒውተር ሊሆን ይችላል አይደለም.</text>
+  <text key="ender.storage.expected_revision_invalid">የዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲዲ.</text>
+  <text key="ender.storage.yaml_document_count_invalid">አንድ YAML ወረቀት ይፈልጋሉ.</text>
+  <text key="ender.storage.yaml_document_invalid">የ YAML ኮምፒውተር አግኝቷል.</text>
+  <text key="ender.storage.yaml_policy_invalid">የ YAML decoder የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የፈጠራ የ</text>
+  <text key="ender.storage.yaml_unavailable">YAML ቪዲዮ መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች መሣሪያዎች.</text>
+  <text key="ender.storage.yaml_value_incompatible">የ YAML ስሪት በዲዲኤስ ውስጥ አንድ ዋጋ ያካትታል አይችልም.</text>
+  <text key="ender.storage.yaml_write_invalid">የኮርፖን YAML እንደ የተመሠረተ አይችልም.</text>
+</translations>

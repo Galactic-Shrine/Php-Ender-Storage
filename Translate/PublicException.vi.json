@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Kết nối không đáp ứng yêu cầu lưu trữ tài liệu.",
+  "ender.storage.directory_unavailable": "Vị trí lưu trữ tài liệu không sẵn sàng.",
+  "ender.storage.document_key_invalid": "Bộ nhận diện tài liệu không hợp lệ.",
+  "ender.storage.document_lock_failed": "Không thể để dành tài liệu để ghi.",
+  "ender.storage.document_path_invalid": "Không cho phép địa điểm tài liệu.",
+  "ender.storage.document_protection_failed": "Tài liệu này không thể được bảo vệ.",
+  "ender.storage.document_read_failed": "Không thể đọc tài liệu.",
+  "ender.storage.document_replace_failed": "Không thể thay thế tài liệu đã lưu.",
+  "ender.storage.document_structure_invalid": "Tài liệu này phải chứa tập hợp giá trị cấu trúc.",
+  "ender.storage.document_too_deep": "Tài liệu chứa quá nhiều cấp độ làm tổ.",
+  "ender.storage.document_too_large": "Tài liệu này vượt quá kích cỡ được phép.",
+  "ender.storage.document_unreadable_or_large": "Tài liệu này không thể đọc hoặc vượt quá kích cỡ được cho phép.",
+  "ender.storage.document_values_invalid": "Tài liệu chứa giá trị không được hỗ trợ.",
+  "ender.storage.document_write_failed": "Không thể ghi tài liệu.",
+  "ender.storage.expected_revision_invalid": "Bản sửa đổi tài liệu mong đợi không hợp lệ.",
+  "ender.storage.yaml_document_count_invalid": "Chính xác một tài liệu của YML là cần thiết.",
+  "ender.storage.yaml_document_invalid": "Tài liệu YML không hợp lệ.",
+  "ender.storage.yaml_policy_invalid": "Bộ giải mã YAML không đáp ứng các chính sách bảo mật cần thiết.",
+  "ender.storage.yaml_unavailable": "Không có kho tài liệu NAMB.",
+  "ender.storage.yaml_value_incompatible": "Định dạng YAML không thể bảo tồn một giá trị trong tài liệu.",
+  "ender.storage.yaml_write_invalid": "Tài liệu này không thể được mã hóa dưới dạng YAML."
+}

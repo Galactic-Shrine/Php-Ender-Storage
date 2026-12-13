@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Saarka waa in ay ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.",
+  "ender.storage.directory_unavailable": "Shiinaha ah ee dhismaha ah ee dhismaha ah ee dhismaha ah ee dhismaha ah ee dhismaha ah.",
+  "ender.storage.document_key_invalid": "Haku dhismaha waa mid ka mid ka mid ah.",
+  "ender.storage.document_lock_failed": "Haku waxay ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.",
+  "ender.storage.document_path_invalid": "Shiinaha ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan.",
+  "ender.storage.document_protection_failed": "Haku waxay ka mid ka mid ka mid ah.",
+  "ender.storage.document_read_failed": "Haku ku saabsan ku saabsan ku saabsan ku saabsan.",
+  "ender.storage.document_replace_failed": "Xalabka ah oo ah oo ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan.",
+  "ender.storage.document_structure_invalid": "Haku waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.",
+  "ender.storage.document_too_deep": "Haku waxay ku saabsan ka mid ah ka mid ah ka mid ah ka mid ah.",
+  "ender.storage.document_too_large": "Ka mid ah oo ka mid ah oo ka mid ah oo ka mid ah oo ka mid ah oo ka mid ah.",
+  "ender.storage.document_unreadable_or_large": "Haku waxay ku saabsan in aad ku saabsan oo ku saabsan oo ku saabsan oo ku saabsan oo ku saabsan oo ku saabsan oo ku saabsan oo ku saabsan oo ku saabsan oo ku saabsan ku saabsan.",
+  "ender.storage.document_values_invalid": "Haku waa mid ka mid ah oo ku saabsan unsupported value.",
+  "ender.storage.document_write_failed": "Haku waa in ay ku saabsan ku saabsan ku saabsan ku saabsan.",
+  "ender.storage.expected_revision_invalid": "Haku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir.",
+  "ender.storage.yaml_document_count_invalid": "Sidaas oo ay ku dib markii ay ka mid ka mid ka mid ka mid ka mid ka mid.",
+  "ender.storage.yaml_document_invalid": "Xalabka YAML waa mid ka mid ah.",
+  "ender.storage.yaml_policy_invalid": "Qalabka YAML ayaa la soo xiriir ka dib markii ay ka dib markii ay ka dib markii ay ka dib markii.",
+  "ender.storage.yaml_unavailable": "Xalabka ah YAML waxaa la soo xiriir.",
+  "ender.storage.yaml_value_incompatible": "Qalabka YAML waxay ka mid ka mid ka mid ka mid ka mid ka mid ah.",
+  "ender.storage.yaml_write_invalid": "Haku waxay ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+}

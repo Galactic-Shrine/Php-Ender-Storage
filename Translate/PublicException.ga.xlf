@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ga" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.connection_policy_invalid" xml:space="preserve"><source>The connection does not meet the document storage requirements.</source><target>Ní chomhlíonann an nasc na ceanglais maidir le stóráil doiciméad.</target></trans-unit>
+      <trans-unit id="ender.storage.directory_unavailable" xml:space="preserve"><source>The document storage location is unavailable.</source><target>Níl an suíomh stórála doiciméad ar fáil.</target></trans-unit>
+      <trans-unit id="ender.storage.document_key_invalid" xml:space="preserve"><source>The document identifier is invalid.</source><target>Tá an t-aitheantóir doiciméid neamhbhailí.</target></trans-unit>
+      <trans-unit id="ender.storage.document_lock_failed" xml:space="preserve"><source>The document could not be reserved for writing.</source><target>Níorbh fhéidir an doiciméad a chur in áirithe le haghaidh scríbhneoireachta.</target></trans-unit>
+      <trans-unit id="ender.storage.document_path_invalid" xml:space="preserve"><source>The document location is not allowed.</source><target>Ní cheadaítear suíomh an doiciméid.</target></trans-unit>
+      <trans-unit id="ender.storage.document_protection_failed" xml:space="preserve"><source>The document could not be protected.</source><target>Níorbh fhéidir an doiciméad a chosaint.</target></trans-unit>
+      <trans-unit id="ender.storage.document_read_failed" xml:space="preserve"><source>The document could not be read.</source><target>Níorbh fhéidir an doiciméad a léamh.</target></trans-unit>
+      <trans-unit id="ender.storage.document_replace_failed" xml:space="preserve"><source>The saved document could not be replaced.</source><target>Níorbh fhéidir an doiciméad a shábháil a chur in ionad.</target></trans-unit>
+      <trans-unit id="ender.storage.document_structure_invalid" xml:space="preserve"><source>The document must contain a structured collection of values.</source><target>Ní mór bailiúchán struchtúrtha luachanna a bheith sa doiciméad.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_deep" xml:space="preserve"><source>The document contains too many levels of nesting.</source><target>Tá leibhéil an iomarca neadaithe sa doiciméad.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_large" xml:space="preserve"><source>The document exceeds the allowed size.</source><target>Tá an doiciméad níos mó ná an méid a cheadaítear.</target></trans-unit>
+      <trans-unit id="ender.storage.document_unreadable_or_large" xml:space="preserve"><source>The document is unreadable or exceeds the allowed size.</source><target>Níl an doiciméad inléite nó níos mó ná an méid a cheadaítear.</target></trans-unit>
+      <trans-unit id="ender.storage.document_values_invalid" xml:space="preserve"><source>The document contains an unsupported value.</source><target>Tá luach gan tacaíocht sa doiciméad.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_failed" xml:space="preserve"><source>The document could not be written.</source><target>Níorbh fhéidir an doiciméad a scríobh.</target></trans-unit>
+      <trans-unit id="ender.storage.expected_revision_invalid" xml:space="preserve"><source>The expected document revision is invalid.</source><target>Tá an t-athbhreithniú doiciméad a bhfuiltear ag súil leis neamhbhailí.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_count_invalid" xml:space="preserve"><source>Exactly one YAML document is required.</source><target>Tá doiciméad amháin YAML ag teastáil go díreach.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_invalid" xml:space="preserve"><source>The YAML document is invalid.</source><target>Tá an doiciméad YAML neamhbhailí.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_policy_invalid" xml:space="preserve"><source>The YAML decoder does not meet the required security policy.</source><target>Ní dhéanann an decoder YAML freastal ar an mbeartas slándála is gá.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_unavailable" xml:space="preserve"><source>YAML document storage is unavailable.</source><target>Níl stóráil doiciméad YAML ar fáil.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_value_incompatible" xml:space="preserve"><source>The YAML format cannot preserve a value in the document.</source><target>Ní féidir leis an bhformáid YAML luach a chaomhnú sa doiciméad.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_write_invalid" xml:space="preserve"><source>The document cannot be encoded as YAML.</source><target>Ní féidir an doiciméad a ionchódú mar YAML.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

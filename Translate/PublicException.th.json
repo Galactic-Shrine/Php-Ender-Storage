@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "การเชื่อมต่อไม่ตรงกับความต้องการจัดเก็บเอกสาร",
+  "ender.storage.directory_unavailable": "ไม่พบตําแหน่งจัดเก็บเอกสาร",
+  "ender.storage.document_key_invalid": "การแสดงตัวของเอกสารไม่ถูกต้อง",
+  "ender.storage.document_lock_failed": "ไม่สามารถจองเอกสารไว้สําหรับการเขียนได้",
+  "ender.storage.document_path_invalid": "ไม่อนุญาตให้ระบุตําแหน่งของเอกสาร",
+  "ender.storage.document_protection_failed": "ไม่สามารถป้องกันเอกสารได้",
+  "ender.storage.document_read_failed": "ไม่สามารถอ่านเอกสารได้",
+  "ender.storage.document_replace_failed": "ไม่สามารถแทนที่เอกสารที่ถูกบันทึกได้",
+  "ender.storage.document_structure_invalid": "เอกสารนี้ต้องมีชุดสะสมของค่าต่าง ๆ ที่มีโครงสร้างอยู่",
+  "ender.storage.document_too_deep": "เอกสารนี้บรรจุการทํารังในหลายระดับเกินไป",
+  "ender.storage.document_too_large": "เอกสารมีขนาดใหญ่กว่าขนาดที่อนุญาต",
+  "ender.storage.document_unreadable_or_large": "เอกสารนี้ไม่สามารถอ่านได้หรือมีขนาดใหญ่กว่าขนาดที่อนุญาต",
+  "ender.storage.document_values_invalid": "เอกสารนี้ยังไม่รองรับค่าของมัน",
+  "ender.storage.document_write_failed": "ไม่สามารถเขียนเอกสารได้",
+  "ender.storage.expected_revision_invalid": "การแก้ไขเอกสารตามที่คาดหวังไม่ถูกต้อง",
+  "ender.storage.yaml_document_count_invalid": "จําเป็น ต้อง มี เอกสาร ของ แอมป์ เพียง ฉบับ เดียว เท่า นั้น.",
+  "ender.storage.yaml_document_invalid": "เอกสารของ YAML ไม่ถูกต้อง",
+  "ender.storage.yaml_policy_invalid": "ตัวถอดรหัสของ YAML ไม่ตรงกับนโยบายความปลอดภัยที่ต้องการ",
+  "ender.storage.yaml_unavailable": "ไม่สามารถจัดเก็บเอกสารของ YAML ได้",
+  "ender.storage.yaml_value_incompatible": "รูปแบบของ YAML ไม่สามารถคงค่าไว้ในเอกสารได้",
+  "ender.storage.yaml_write_invalid": "ไม่สามารถเข้ารหัสเอกสารเป็น YAML ได้"
+}

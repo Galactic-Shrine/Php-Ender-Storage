@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ha" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.connection_policy_invalid" xml:space="preserve"><source>The connection does not meet the document storage requirements.</source><target>Sa&#x27;an za a iya sa&#x27;an za a iya sa&#x27;an za a iya sa&#x27;an za a iya sa&#x27;an.</target></trans-unit>
+      <trans-unit id="ender.storage.directory_unavailable" xml:space="preserve"><source>The document storage location is unavailable.</source><target>The document storage location ne mai kyau.</target></trans-unit>
+      <trans-unit id="ender.storage.document_key_invalid" xml:space="preserve"><source>The document identifier is invalid.</source><target>The document identifier ne mai kyau.</target></trans-unit>
+      <trans-unit id="ender.storage.document_lock_failed" xml:space="preserve"><source>The document could not be reserved for writing.</source><target>The document could not be reserved for scripture.</target></trans-unit>
+      <trans-unit id="ender.storage.document_path_invalid" xml:space="preserve"><source>The document location is not allowed.</source><target>The document location ne ya ce.</target></trans-unit>
+      <trans-unit id="ender.storage.document_read_failed" xml:space="preserve"><source>The document could not be read.</source><target>The document zai iya sauke.</target></trans-unit>
+      <trans-unit id="ender.storage.document_replace_failed" xml:space="preserve"><source>The saved document could not be replaced.</source><target>The kayayyakin ne iya sauke.</target></trans-unit>
+      <trans-unit id="ender.storage.document_structure_invalid" xml:space="preserve"><source>The document must contain a structured collection of values.</source><target>The document must contain a structured samfurin da kayayyakin.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_deep" xml:space="preserve"><source>The document contains too many levels of nesting.</source><target>The document yana da yawa na&#x27;urorin na&#x27;urorin.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_large" xml:space="preserve"><source>The document exceeds the allowed size.</source><target>The document greater than the allowed size.</target></trans-unit>
+      <trans-unit id="ender.storage.document_unreadable_or_large" xml:space="preserve"><source>The document is unreadable or exceeds the allowed size.</source><target>The document is unreadable or exceeds the permissible size.</target></trans-unit>
+      <trans-unit id="ender.storage.document_values_invalid" xml:space="preserve"><source>The document contains an unsupported value.</source><target>The document has a non-supported value.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_failed" xml:space="preserve"><source>The document could not be written.</source><target>The document zai iya sauke.</target></trans-unit>
+      <trans-unit id="ender.storage.expected_revision_invalid" xml:space="preserve"><source>The expected document revision is invalid.</source><target>Sa&#x27;an da aka tsayawa a kan doku ne mai kyau.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_count_invalid" xml:space="preserve"><source>Exactly one YAML document is required.</source><target>YAML a kan wani doku.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_invalid" xml:space="preserve"><source>The YAML document is invalid.</source><target>The YAML document ne mai kyau.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_policy_invalid" xml:space="preserve"><source>The YAML decoder does not meet the required security policy.</source><target>The YAML decoder yana da ba da ba da ba da ba da ba da ba.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_unavailable" xml:space="preserve"><source>YAML document storage is unavailable.</source><target>YAML document kayan aiki ne mai amfani.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_value_incompatible" xml:space="preserve"><source>The YAML format cannot preserve a value in the document.</source><target>The YAML format ne ka iya sa&#x27;an a cikin doku.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_write_invalid" xml:space="preserve"><source>The document cannot be encoded as YAML.</source><target>The document can&#x27;t be encoded as YAML.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

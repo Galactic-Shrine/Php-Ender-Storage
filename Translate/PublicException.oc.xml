@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">La connectivitat ne satisfaguèt pas los requisits d&#x27;emmagatzematge de documents.</text>
+  <text key="ender.storage.directory_unavailable">L&#x27;emplaçament del document es pas disponible.</text>
+  <text key="ender.storage.document_key_invalid">Lo document d&#x27;identificat es invalid.</text>
+  <text key="ender.storage.document_lock_failed">Lo document es pas reservat per escriure.</text>
+  <text key="ender.storage.document_path_invalid">La localització del document es pas permisa.</text>
+  <text key="ender.storage.document_protection_failed">Lo document se pòt pas protegir.</text>
+  <text key="ender.storage.document_read_failed">Lo document se pòt pas legir.</text>
+  <text key="ender.storage.document_replace_failed">Lo document rescatat es pas remplaçat.</text>
+  <text key="ender.storage.document_structure_invalid">Lo document pòt contenir una colleccion estructurada de valors.</text>
+  <text key="ender.storage.document_too_deep">Lo document contiene trop de nivèls de nesting.</text>
+  <text key="ender.storage.document_too_large">Lo document supera lo grand permès.</text>
+  <text key="ender.storage.document_unreadable_or_large">Lo document es pas legible o supera lo grand permès.</text>
+  <text key="ender.storage.document_values_invalid">Lo document contenguèt un valor non suportat.</text>
+  <text key="ender.storage.document_write_failed">Lo document se pòt pas escriure.</text>
+  <text key="ender.storage.expected_revision_invalid">La revisió prevista es invalida.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Es necessari un document YAML.</text>
+  <text key="ender.storage.yaml_document_invalid">Lo document YAML es invalid.</text>
+  <text key="ender.storage.yaml_policy_invalid">Lo decoder YAML satisfai pas la politica de seguretat exigida.</text>
+  <text key="ender.storage.yaml_unavailable">L&#x27;emmagatzematge del document YAML es pas disponible.</text>
+  <text key="ender.storage.yaml_value_incompatible">Lo format YAML pòt pas conservar un valor dins lo document.</text>
+  <text key="ender.storage.yaml_write_invalid">Lo document es pas encodat coma YAML.</text>
+</translations>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Ti maysa ket ti maysa ket ti maysa ket ti maysa ket ti maysa ket ti maysa ket ti maysa.</text>
+  <text key="ender.storage.directory_unavailable">Ti dokumento a lokasyon ket isu ket agtawenak idi.</text>
+  <text key="ender.storage.document_key_invalid">Ti dokumento ket inaramidda.</text>
+  <text key="ender.storage.document_lock_failed">Kitaen dagiti ladawan ket saan a pagsasaritaan dagitoy.</text>
+  <text key="ender.storage.document_path_invalid">Ti dokumento a lugar ket saan.</text>
+  <text key="ender.storage.document_protection_failed">Ti dokumento ket isu ti proteksion.</text>
+  <text key="ender.storage.document_read_failed">Ti dokumento ket saan a makakita.</text>
+  <text key="ender.storage.document_replace_failed">Ti dokumento ket saan a maipasngay.</text>
+  <text key="ender.storage.document_structure_invalid">Ti dokumento ket kinunana a strukturado a koleksion ti valores.</text>
+  <text key="ender.storage.document_too_deep">Ti dokumento ket ti mangay-ay a mangay-ay a mangay-ay a mangay.</text>
+  <text key="ender.storage.document_too_large">Ti dokumento ket agtawenak iti agtawenak iti permit size.</text>
+  <text key="ender.storage.document_unreadable_or_large">Ti dokumento ket isu ket agtawen iti agtawen iti agtawen iti agtawen iti agtawen iti agtawen.</text>
+  <text key="ender.storage.document_values_invalid">Ti dokumento ket nagturo iti panagturo iti panagturo.</text>
+  <text key="ender.storage.document_write_failed">Kitaen dagiti ladawan ket saan a ladawan.</text>
+  <text key="ender.storage.expected_revision_invalid">Agbiruk iti agtawenak a review iti dokumento.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Ti maysa a dokumento ti YAML ket maysa a dokumento.</text>
+  <text key="ender.storage.yaml_document_invalid">Ti dokumento ti YAML ket inaramid.</text>
+  <text key="ender.storage.yaml_policy_invalid">Ti YAML decoder ket agpasngay ti politika ti seguridad a mangay-ay.</text>
+  <text key="ender.storage.yaml_unavailable">Ti dokumento ti YAML ket isu ket agtawen.</text>
+  <text key="ender.storage.yaml_value_incompatible">Ti YAML format ket isu ti maysa a nilai iti dokumento.</text>
+  <text key="ender.storage.yaml_write_invalid">Ti dokumento ket saan a nakodda iti YAML.</text>
+</translations>

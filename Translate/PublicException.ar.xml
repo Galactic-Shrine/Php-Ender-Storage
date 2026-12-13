@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">ولا تفي هذه الصلة بمتطلبات تخزين الوثائق.</text>
+  <text key="ender.storage.directory_unavailable">موقع تخزين المستندات غير متاح.</text>
+  <text key="ender.storage.document_key_invalid">ومحدد الوثيقة غير صحيح.</text>
+  <text key="ender.storage.document_lock_failed">ولا يمكن حجز الوثيقة للكتابة.</text>
+  <text key="ender.storage.document_path_invalid">موقع المستند غير مسموح به.</text>
+  <text key="ender.storage.document_protection_failed">ولا يمكن حماية الوثيقة.</text>
+  <text key="ender.storage.document_read_failed">ولا يمكن قراءة الوثيقة.</text>
+  <text key="ender.storage.document_replace_failed">ولا يمكن استبدال الوثيقة الموفرة.</text>
+  <text key="ender.storage.document_structure_invalid">ويجب أن تتضمن الوثيقة مجموعة منظمة من القيم.</text>
+  <text key="ender.storage.document_too_deep">وتحتوي الوثيقة على مستويات كثيرة جداً من الإثارة.</text>
+  <text key="ender.storage.document_too_large">وتتجاوز الوثيقة الحجم المسموح به.</text>
+  <text key="ender.storage.document_unreadable_or_large">ولا يمكن قراءة الوثيقة أو تجاوز الحجم المسموح به.</text>
+  <text key="ender.storage.document_values_invalid">وتتضمن الوثيقة قيمة غير مدعومة.</text>
+  <text key="ender.storage.document_write_failed">ولا يمكن كتابة الوثيقة.</text>
+  <text key="ender.storage.expected_revision_invalid">والتنقيح المتوقع للوثيقة غير صحيح.</text>
+  <text key="ender.storage.yaml_document_count_invalid">بالضبط وثيقة واحدة من طراز YAML مطلوبة.</text>
+  <text key="ender.storage.yaml_document_invalid">مستند YAML غير صالح.</text>
+  <text key="ender.storage.yaml_policy_invalid">محلّل YAML لا يستوفي سياسة الأمان المطلوبة.</text>
+  <text key="ender.storage.yaml_unavailable">تخزين وثائق YAML غير متاح.</text>
+  <text key="ender.storage.yaml_value_incompatible">لا يمكن لصيغة YAML الاحتفاظ بإحدى قيم المستند.</text>
+  <text key="ender.storage.yaml_write_invalid">تعذّر ترميز المستند بصيغة YAML.</text>
+</translations>

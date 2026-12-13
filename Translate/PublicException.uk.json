@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "З'єднання не відповідає вимогам до зберігання документів.",
+  "ender.storage.directory_unavailable": "Місце зберігання документів є недоступним.",
+  "ender.storage.document_key_invalid": "Ідентифікатор документа недійсний.",
+  "ender.storage.document_lock_failed": "У документі не можна зарезервувати.",
+  "ender.storage.document_path_invalid": "Розташування документа не допускається.",
+  "ender.storage.document_protection_failed": "Документ не може бути захищений.",
+  "ender.storage.document_read_failed": "Документ не може бути прочитаний.",
+  "ender.storage.document_replace_failed": "Збережений документ не може бути замінений.",
+  "ender.storage.document_structure_invalid": "Документ повинен містити структуровану колекцію значень.",
+  "ender.storage.document_too_deep": "Документ містить занадто багато рівнів гніздування.",
+  "ender.storage.document_too_large": "Документ перевищує дозволений розмір.",
+  "ender.storage.document_unreadable_or_large": "Документ прочитується або перевищує дозволений розмір.",
+  "ender.storage.document_values_invalid": "Документ містить непідтримувані значення.",
+  "ender.storage.document_write_failed": "Документ не може бути письмовим.",
+  "ender.storage.expected_revision_invalid": "Очікуваний документ недійсний.",
+  "ender.storage.yaml_document_count_invalid": "Для цього потрібен один документ YAML.",
+  "ender.storage.yaml_document_invalid": "Документ YAML недійсний.",
+  "ender.storage.yaml_policy_invalid": "Не відповідає політиці безпеки YAML.",
+  "ender.storage.yaml_unavailable": "YAML зберігання документів недоступно.",
+  "ender.storage.yaml_value_incompatible": "Формат YAML не може зберігати значення в документі.",
+  "ender.storage.yaml_write_invalid": "Документ не може бути зашифрований як YAML."
+}

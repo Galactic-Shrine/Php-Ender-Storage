@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">La conexión nun cumple los requisitos de almacenamientu de documentos.</text>
+  <text key="ender.storage.directory_unavailable">La llocalidá de almacenamientu del documentu nun ye disponible.</text>
+  <text key="ender.storage.document_key_invalid">L&#x27;identificador del documentu ye invalida.</text>
+  <text key="ender.storage.document_lock_failed">El documentu nun podía ser reserváu pa escribir.</text>
+  <text key="ender.storage.document_path_invalid">La llocalidá del documentu nun ye autorizada.</text>
+  <text key="ender.storage.document_protection_failed">El documentu nun podía ser protexíu.</text>
+  <text key="ender.storage.document_read_failed">El documentu nun se podía leer.</text>
+  <text key="ender.storage.document_replace_failed">El documentu salváu nun pudo ser sustituyíu.</text>
+  <text key="ender.storage.document_structure_invalid">El documentu tien de contener una colección estructurada de valores.</text>
+  <text key="ender.storage.document_too_deep">El documentu contién demasiáu niveles de nesting.</text>
+  <text key="ender.storage.document_too_large">El documentu supera&#x27;l tamañu permisu.</text>
+  <text key="ender.storage.document_unreadable_or_large">El documentu ye incapaz de leer o supera&#x27;l tamañu permisu.</text>
+  <text key="ender.storage.document_values_invalid">El documentu contién un valor non soportáu.</text>
+  <text key="ender.storage.document_write_failed">El documentu nun podía ser escritu.</text>
+  <text key="ender.storage.expected_revision_invalid">La revisión previa del documentu ye invalida.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Ye necesariu un documentu YAML.</text>
+  <text key="ender.storage.yaml_document_invalid">El documentu YAML ye invalida.</text>
+  <text key="ender.storage.yaml_policy_invalid">El decoder YAML nun cumple la política de seguridá necesaria.</text>
+  <text key="ender.storage.yaml_unavailable">El almacenamientu de documentos YAML nun ye accesible.</text>
+  <text key="ender.storage.yaml_value_incompatible">El formatu YAML nun puede conservar un valor nel documentu.</text>
+  <text key="ender.storage.yaml_write_invalid">El documentu nun puede ser codificáu como YAML.</text>
+</translations>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="da" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.connection_policy_invalid" xml:space="preserve"><source>The connection does not meet the document storage requirements.</source><target>Forbindelsen opfylder ikke dokumentoplagringskravene.</target></trans-unit>
+      <trans-unit id="ender.storage.directory_unavailable" xml:space="preserve"><source>The document storage location is unavailable.</source><target>Dokumentopbevaringsstedet er ikke tilgængeligt.</target></trans-unit>
+      <trans-unit id="ender.storage.document_key_invalid" xml:space="preserve"><source>The document identifier is invalid.</source><target>Dokumentets identifikator er ugyldig.</target></trans-unit>
+      <trans-unit id="ender.storage.document_lock_failed" xml:space="preserve"><source>The document could not be reserved for writing.</source><target>Dokumentet kunne ikke reserveres til skrivning.</target></trans-unit>
+      <trans-unit id="ender.storage.document_path_invalid" xml:space="preserve"><source>The document location is not allowed.</source><target>Dokumentets placering er ikke tilladt.</target></trans-unit>
+      <trans-unit id="ender.storage.document_protection_failed" xml:space="preserve"><source>The document could not be protected.</source><target>Dokumentet kunne ikke beskyttes.</target></trans-unit>
+      <trans-unit id="ender.storage.document_read_failed" xml:space="preserve"><source>The document could not be read.</source><target>Dokumentet kunne ikke læses.</target></trans-unit>
+      <trans-unit id="ender.storage.document_replace_failed" xml:space="preserve"><source>The saved document could not be replaced.</source><target>Det gemte dokument kunne ikke erstattes.</target></trans-unit>
+      <trans-unit id="ender.storage.document_structure_invalid" xml:space="preserve"><source>The document must contain a structured collection of values.</source><target>Dokumentet skal indeholde en struktureret samling af værdier.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_deep" xml:space="preserve"><source>The document contains too many levels of nesting.</source><target>Dokumentet indeholder for mange niveauer af redebygning.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_large" xml:space="preserve"><source>The document exceeds the allowed size.</source><target>Dokumentet overstiger den tilladte størrelse.</target></trans-unit>
+      <trans-unit id="ender.storage.document_unreadable_or_large" xml:space="preserve"><source>The document is unreadable or exceeds the allowed size.</source><target>Dokumentet er ulæseligt eller overstiger den tilladte størrelse.</target></trans-unit>
+      <trans-unit id="ender.storage.document_values_invalid" xml:space="preserve"><source>The document contains an unsupported value.</source><target>Dokumentet indeholder en ikke understøttet værdi.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_failed" xml:space="preserve"><source>The document could not be written.</source><target>Dokumentet kunne ikke skrives.</target></trans-unit>
+      <trans-unit id="ender.storage.expected_revision_invalid" xml:space="preserve"><source>The expected document revision is invalid.</source><target>Den forventede dokumentrevision er ugyldig.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_count_invalid" xml:space="preserve"><source>Exactly one YAML document is required.</source><target>Præcis et YAML-dokument er påkrævet.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_invalid" xml:space="preserve"><source>The YAML document is invalid.</source><target>YAML-dokumentet er ugyldigt.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_policy_invalid" xml:space="preserve"><source>The YAML decoder does not meet the required security policy.</source><target>YAML-dekoderen opfylder ikke den krævede sikkerhedspolitik.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_unavailable" xml:space="preserve"><source>YAML document storage is unavailable.</source><target>YAML dokumentopbevaring er ikke tilgængelig.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_value_incompatible" xml:space="preserve"><source>The YAML format cannot preserve a value in the document.</source><target>YAML-formatet kan ikke bevare en værdi i dokumentet.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_write_invalid" xml:space="preserve"><source>The document cannot be encoded as YAML.</source><target>Dokumentet kan ikke kodes som YAML.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

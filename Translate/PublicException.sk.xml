@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Pripojenie nespĺňa požiadavky na uchovávanie dokumentov.</text>
+  <text key="ender.storage.directory_unavailable">Miesto uloženia dokumentu nie je k dispozícii.</text>
+  <text key="ender.storage.document_key_invalid">Identifikátor dokumentu je neplatný.</text>
+  <text key="ender.storage.document_lock_failed">Dokument nemohol byť vyhradený na písanie.</text>
+  <text key="ender.storage.document_path_invalid">Umiestnenie dokumentu nie je povolené.</text>
+  <text key="ender.storage.document_protection_failed">Dokument nemohol byť chránený.</text>
+  <text key="ender.storage.document_read_failed">Dokument sa nepodarilo prečítať.</text>
+  <text key="ender.storage.document_replace_failed">Uložený dokument sa nepodarilo nahradiť.</text>
+  <text key="ender.storage.document_structure_invalid">Dokument musí obsahovať štruktúrovaný súbor hodnôt.</text>
+  <text key="ender.storage.document_too_deep">Dokument obsahuje príliš veľa úrovní hniezdenia.</text>
+  <text key="ender.storage.document_too_large">Dokument presahuje povolenú veľkosť.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokument je nečitateľný alebo presahuje povolenú veľkosť.</text>
+  <text key="ender.storage.document_values_invalid">Dokument obsahuje nepodporovanú hodnotu.</text>
+  <text key="ender.storage.document_write_failed">Dokument nemohol byť napísaný.</text>
+  <text key="ender.storage.expected_revision_invalid">Očakávaná revízia dokumentu je neplatná.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Vyžaduje sa presne jeden YAML dokument.</text>
+  <text key="ender.storage.yaml_document_invalid">Dokument YAML je neplatný.</text>
+  <text key="ender.storage.yaml_policy_invalid">Dekodér YAML nespĺňa požadovanú bezpečnostnú politiku.</text>
+  <text key="ender.storage.yaml_unavailable">Úschova dokumentov YAML nie je dostupná.</text>
+  <text key="ender.storage.yaml_value_incompatible">Formát YAML nemôže zachovať hodnotu v dokumente.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokument nemožno zakódovať ako YAML.</text>
+</translations>

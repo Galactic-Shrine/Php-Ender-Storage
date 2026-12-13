@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Соединение не соответствует требованиям к хранению документов.</text>
+  <text key="ender.storage.directory_unavailable">Место хранения документов недоступно.</text>
+  <text key="ender.storage.document_key_invalid">Идентификатор документа является недействительным.</text>
+  <text key="ender.storage.document_lock_failed">Документ не может быть зарезервирован для написания.</text>
+  <text key="ender.storage.document_path_invalid">Местонахождение документа не допускается.</text>
+  <text key="ender.storage.document_protection_failed">Документ не может быть защищен.</text>
+  <text key="ender.storage.document_read_failed">Документ не мог быть прочитан.</text>
+  <text key="ender.storage.document_replace_failed">Сохраненный документ заменить не удалось.</text>
+  <text key="ender.storage.document_structure_invalid">Документ должен содержать структурированный набор ценностей.</text>
+  <text key="ender.storage.document_too_deep">Документ содержит слишком много уровней гнездования.</text>
+  <text key="ender.storage.document_too_large">Документ превышает разрешенный размер.</text>
+  <text key="ender.storage.document_unreadable_or_large">Документ является нечитаемым или превышает разрешенный размер.</text>
+  <text key="ender.storage.document_values_invalid">Документ содержит неподдерживаемую ценность.</text>
+  <text key="ender.storage.document_write_failed">Документ не мог быть написан.</text>
+  <text key="ender.storage.expected_revision_invalid">Ожидаемый пересмотр документа является недействительным.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Требуется только один документ YAML.</text>
+  <text key="ender.storage.yaml_document_invalid">Документ ЯМЛ является недействительным.</text>
+  <text key="ender.storage.yaml_policy_invalid">Декодер YAML не отвечает требованиям безопасности.</text>
+  <text key="ender.storage.yaml_unavailable">Хранение документов YAML отсутствует.</text>
+  <text key="ender.storage.yaml_value_incompatible">Формат YAML не может сохранять значение в документе.</text>
+  <text key="ender.storage.yaml_write_invalid">Документ не может быть закодирован как YAML.</text>
+</translations>

@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Koneksyon pa satisfè kondisyon an nan magazen dokiman.",
+  "ender.storage.directory_unavailable": "Lojisyèl depo nan dokiman pa disponib.",
+  "ender.storage.document_key_invalid": "Dokiman identifye a se invalid.",
+  "ender.storage.document_lock_failed": "Dokòm sa a pa ka reserve pou ekri.",
+  "ender.storage.document_path_invalid": "Lojisyèl la nan dokiman se pa autorize.",
+  "ender.storage.document_protection_failed": "Dokiman sa a pa ka proteke.",
+  "ender.storage.document_read_failed": "Dokiman sa a pa ka wè.",
+  "ender.storage.document_replace_failed": "Yon dokiman sa yo pa ka ale nan.",
+  "ender.storage.document_structure_invalid": "Dokòm sa a ta dwe gen yon koleksyon estratejik nan valè.",
+  "ender.storage.document_too_deep": "Dokiman gen anpil nivo yo nan nesting.",
+  "ender.storage.document_too_large": "Pwodwi a depann nan gwo kapasite li yo.",
+  "ender.storage.document_unreadable_or_large": "Pwodwi a se non-readable oswa depann nan gwo permès.",
+  "ender.storage.document_values_invalid": "Dokiman gen yon valè non-supported.",
+  "ender.storage.document_write_failed": "Dokòmans sa a pa ka ekri.",
+  "ender.storage.expected_revision_invalid": "Yon revizyon nan dokiman ki espesyalize se non.",
+  "ender.storage.yaml_document_count_invalid": "Yon sèl dokiman YAML se bezwen.",
+  "ender.storage.yaml_document_invalid": "Yon dokiman YAML se valab.",
+  "ender.storage.yaml_policy_invalid": "YAML decoder pa satisfè politik an sekirite yo.",
+  "ender.storage.yaml_unavailable": "YAML dokiman depann pa disponib.",
+  "ender.storage.yaml_value_incompatible": "Yon format YAML pa ka konserve yon valè nan dokiman.",
+  "ender.storage.yaml_write_invalid": "Dokòm sa a pa ka kode kòm YAML."
+}

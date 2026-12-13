@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pl" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.connection_policy_invalid" xml:space="preserve"><source>The connection does not meet the document storage requirements.</source><target>Połączenie nie spełnia wymogów dotyczących przechowywania dokumentów.</target></trans-unit>
+      <trans-unit id="ender.storage.directory_unavailable" xml:space="preserve"><source>The document storage location is unavailable.</source><target>Lokalizacja przechowywania dokumentów jest niedostępna.</target></trans-unit>
+      <trans-unit id="ender.storage.document_key_invalid" xml:space="preserve"><source>The document identifier is invalid.</source><target>Identyfikator dokumentu jest nieprawidłowy.</target></trans-unit>
+      <trans-unit id="ender.storage.document_lock_failed" xml:space="preserve"><source>The document could not be reserved for writing.</source><target>Dokument nie mógł być zastrzeżony do pisania.</target></trans-unit>
+      <trans-unit id="ender.storage.document_path_invalid" xml:space="preserve"><source>The document location is not allowed.</source><target>Lokalizacja dokumentu jest niedozwolona.</target></trans-unit>
+      <trans-unit id="ender.storage.document_protection_failed" xml:space="preserve"><source>The document could not be protected.</source><target>Dokument nie mógł być chroniony.</target></trans-unit>
+      <trans-unit id="ender.storage.document_read_failed" xml:space="preserve"><source>The document could not be read.</source><target>Dokument nie mógł zostać przeczytany.</target></trans-unit>
+      <trans-unit id="ender.storage.document_replace_failed" xml:space="preserve"><source>The saved document could not be replaced.</source><target>Zapisany dokument nie mógł zostać zastąpiony.</target></trans-unit>
+      <trans-unit id="ender.storage.document_structure_invalid" xml:space="preserve"><source>The document must contain a structured collection of values.</source><target>Dokument musi zawierać uporządkowany zbiór wartości.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_deep" xml:space="preserve"><source>The document contains too many levels of nesting.</source><target>Dokument zawiera zbyt wiele poziomów gniazda.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_large" xml:space="preserve"><source>The document exceeds the allowed size.</source><target>Dokument przekracza dozwolony rozmiar.</target></trans-unit>
+      <trans-unit id="ender.storage.document_unreadable_or_large" xml:space="preserve"><source>The document is unreadable or exceeds the allowed size.</source><target>Dokument jest nieczytelny lub przekracza dozwolony rozmiar.</target></trans-unit>
+      <trans-unit id="ender.storage.document_values_invalid" xml:space="preserve"><source>The document contains an unsupported value.</source><target>Dokument zawiera nieobsługiwaną wartość.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_failed" xml:space="preserve"><source>The document could not be written.</source><target>Dokument nie mógł być napisany.</target></trans-unit>
+      <trans-unit id="ender.storage.expected_revision_invalid" xml:space="preserve"><source>The expected document revision is invalid.</source><target>Oczekiwana zmiana dokumentu jest nieprawidłowa.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_count_invalid" xml:space="preserve"><source>Exactly one YAML document is required.</source><target>Wymagany jest dokładnie jeden dokument JAML.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_invalid" xml:space="preserve"><source>The YAML document is invalid.</source><target>Dokument YAML jest nieważny.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_policy_invalid" xml:space="preserve"><source>The YAML decoder does not meet the required security policy.</source><target>Dekoder YAML nie spełnia wymaganej polityki bezpieczeństwa.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_unavailable" xml:space="preserve"><source>YAML document storage is unavailable.</source><target>Przechowywanie dokumentów YAML jest niedostępne.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_value_incompatible" xml:space="preserve"><source>The YAML format cannot preserve a value in the document.</source><target>Format YAML nie może zachować wartości w dokumencie.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_write_invalid" xml:space="preserve"><source>The document cannot be encoded as YAML.</source><target>Dokument nie może być zakodowany jako YAML.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

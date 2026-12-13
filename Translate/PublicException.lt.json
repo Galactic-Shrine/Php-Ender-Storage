@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Jungtis neatitinka dokumentų saugojimo reikalavimų.",
+  "ender.storage.directory_unavailable": "Dokumentų saugojimo vieta neprieinama.",
+  "ender.storage.document_key_invalid": "dokumento identifikatorius neteisingas.",
+  "ender.storage.document_lock_failed": "Dokumentas negali būti rezervuotas rašymui.",
+  "ender.storage.document_path_invalid": "dokumento buvimo vietos nurodyti neleidžiama.",
+  "ender.storage.document_protection_failed": "Dokumentas negali būti apsaugotas.",
+  "ender.storage.document_read_failed": "Dokumentas negali būti skaitomas.",
+  "ender.storage.document_replace_failed": "Nepavyko pakeisti išsaugoto dokumento.",
+  "ender.storage.document_structure_invalid": "dokumente turi būti pateikta struktūrizuota verčių sąranka.",
+  "ender.storage.document_too_deep": "dokumente yra per daug lizdų.",
+  "ender.storage.document_too_large": "Dokumentas viršija leistiną dydį.",
+  "ender.storage.document_unreadable_or_large": "Dokumentas yra neįskaitomas arba viršija leistiną dydį.",
+  "ender.storage.document_values_invalid": "dokumente yra nepalaikoma reikšmė.",
+  "ender.storage.document_write_failed": "@ info: whatsthis",
+  "ender.storage.expected_revision_invalid": "Numanoma dokumento modifikacija yra netinkama.",
+  "ender.storage.yaml_document_count_invalid": "Fiksuoto dydžio suma (MHUSP)",
+  "ender.storage.yaml_document_invalid": "YAML dokumentas neteisingas.",
+  "ender.storage.yaml_policy_invalid": "YAML dekoderis neatitinka reikiamos saugumo politikos.",
+  "ender.storage.yaml_unavailable": "YAML dokumentų saugojimo nėra.",
+  "ender.storage.yaml_value_incompatible": "YAML formatas dokumente negali išsaugoti vertės.",
+  "ender.storage.yaml_write_invalid": "Dokumentas negali būti užkoduotas kaip YAML."
+}

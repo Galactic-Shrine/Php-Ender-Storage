@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Bağlantı belge depolama gereksinimleriyle karşılaşmaz.</text>
+  <text key="ender.storage.directory_unavailable">Belge depolama yeri mevcut değildir.</text>
+  <text key="ender.storage.document_key_invalid">Belge tanımlayıcısı geçersizdir.</text>
+  <text key="ender.storage.document_lock_failed">Belge yazı için rezerve edilemezdi.</text>
+  <text key="ender.storage.document_path_invalid">Belge yeri izin verilmez.</text>
+  <text key="ender.storage.document_protection_failed">Belge korunamadı.</text>
+  <text key="ender.storage.document_read_failed">Belge okunamadı.</text>
+  <text key="ender.storage.document_replace_failed">Kurtarılan belge değiştirilemez.</text>
+  <text key="ender.storage.document_structure_invalid">Belge, yapılandırılmış bir değer koleksiyonu içermelidir.</text>
+  <text key="ender.storage.document_too_deep">Belge çok fazla nesting seviyesi içeriyor.</text>
+  <text key="ender.storage.document_too_large">Belge izin verilen boyutunu aşıyor.</text>
+  <text key="ender.storage.document_unreadable_or_large">Belge hazırlanabilir veya izin verilen boyutunu aşıyor.</text>
+  <text key="ender.storage.document_values_invalid">Belge, desteklenmeyen bir değer içeriyor.</text>
+  <text key="ender.storage.document_write_failed">Belge yazılamaz.</text>
+  <text key="ender.storage.expected_revision_invalid">beklenen belge revizyonu geçersizdir.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Tam olarak bir YAML belgesi gereklidir.</text>
+  <text key="ender.storage.yaml_document_invalid">YAML belgesi geçersizdir.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML decoder gerekli güvenlik politikasıyla karşılaşmaz.</text>
+  <text key="ender.storage.yaml_unavailable">YAML belgesi depolama mevcut değildir.</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML formatı belgede bir değer koruyamaz.</text>
+  <text key="ender.storage.yaml_write_invalid">Belge YAML olarak kodlanamaz.</text>
+</translations>

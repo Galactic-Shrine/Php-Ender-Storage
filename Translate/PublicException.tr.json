@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Bağlantı belge depolama gereksinimleriyle karşılaşmaz.",
+  "ender.storage.directory_unavailable": "Belge depolama yeri mevcut değildir.",
+  "ender.storage.document_key_invalid": "Belge tanımlayıcısı geçersizdir.",
+  "ender.storage.document_lock_failed": "Belge yazı için rezerve edilemezdi.",
+  "ender.storage.document_path_invalid": "Belge yeri izin verilmez.",
+  "ender.storage.document_protection_failed": "Belge korunamadı.",
+  "ender.storage.document_read_failed": "Belge okunamadı.",
+  "ender.storage.document_replace_failed": "Kurtarılan belge değiştirilemez.",
+  "ender.storage.document_structure_invalid": "Belge, yapılandırılmış bir değer koleksiyonu içermelidir.",
+  "ender.storage.document_too_deep": "Belge çok fazla nesting seviyesi içeriyor.",
+  "ender.storage.document_too_large": "Belge izin verilen boyutunu aşıyor.",
+  "ender.storage.document_unreadable_or_large": "Belge hazırlanabilir veya izin verilen boyutunu aşıyor.",
+  "ender.storage.document_values_invalid": "Belge, desteklenmeyen bir değer içeriyor.",
+  "ender.storage.document_write_failed": "Belge yazılamaz.",
+  "ender.storage.expected_revision_invalid": "beklenen belge revizyonu geçersizdir.",
+  "ender.storage.yaml_document_count_invalid": "Tam olarak bir YAML belgesi gereklidir.",
+  "ender.storage.yaml_document_invalid": "YAML belgesi geçersizdir.",
+  "ender.storage.yaml_policy_invalid": "YAML decoder gerekli güvenlik politikasıyla karşılaşmaz.",
+  "ender.storage.yaml_unavailable": "YAML belgesi depolama mevcut değildir.",
+  "ender.storage.yaml_value_incompatible": "YAML formatı belgede bir değer koruyamaz.",
+  "ender.storage.yaml_write_invalid": "Belge YAML olarak kodlanamaz."
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Заявы і абмоўкі пра абмежаванне адказнасці</text>
+  <text key="ender.storage.directory_unavailable">Месца складання дакумента не даступна.</text>
+  <text key="ender.storage.document_key_invalid">Кнігадрукаванне адкрыла шырокі статус.</text>
+  <text key="ender.storage.document_lock_failed">Таму абмінуць яе ў тэксце Статута ніяк нельга.</text>
+  <text key="ender.storage.document_path_invalid">Месца дакумента не дазволена.</text>
+  <text key="ender.storage.document_protection_failed">Такая віза не можа быць прадоўжана.</text>
+  <text key="ender.storage.document_read_failed">Гэтая кніга не можа быць чытана.</text>
+  <text key="ender.storage.document_replace_failed">Заўсёды спадарожнік не можа быць заменены.</text>
+  <text key="ender.storage.document_structure_invalid">У дадзеным дакуменце павінна быць структурыраная збора значэнняў.</text>
+  <text key="ender.storage.document_too_deep">У дадзеным дакуменце вельмі шмат ўзроўню.</text>
+  <text key="ender.storage.document_too_large">Дадатковыя дакументы перавышаюць дазволены розмір.</text>
+  <text key="ender.storage.document_unreadable_or_large">Узнагароджанне не можа быць апраўдана або перавышае дакладна дакладнае значэнне.</text>
+  <text key="ender.storage.document_values_invalid">Гэтая кніга мае непацверджаную вартасць.</text>
+  <text key="ender.storage.document_write_failed">Гэтая кніга не можа быць напісана.</text>
+  <text key="ender.storage.expected_revision_invalid">Яго выкарыстоўваюць банкі для правядзення міжнародных валютных аперацый.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Для гэтага трэба атрымаць 1 YAML-документ.</text>
+  <text key="ender.storage.yaml_document_invalid">Яму падпарадкоўваліся дакументы YAML.</text>
+  <text key="ender.storage.yaml_policy_invalid">Яму не давяраюць праўда, што YAML не адпавядае патрабаваным правілам.</text>
+  <text key="ender.storage.yaml_unavailable">Загрузіць дакумент YAML не даступны.</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML-формат не можа захаваць у дакуменце ніякай вартасці.</text>
+  <text key="ender.storage.yaml_write_invalid">Гэтая кніга не можа быць зацверджана як YAML.</text>
+</translations>

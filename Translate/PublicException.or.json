@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "ସତରେ ପଢନ୍ତୁ. ସତରେ ପଢନ୍ତୁ. ସତରେ ପଢନ୍ତୁ.",
+  "ender.storage.directory_unavailable": "ସତରେ ପଢନ୍ତୁ - The document storage location is unavailable.",
+  "ender.storage.document_key_invalid": "କିନ୍ତୁ ସେ କହିଲେ, କିନ୍ତୁ ସେ କହିଲେ, କିନ୍ତୁ ସେ କହିଲେ, କିନ୍ତୁ ସେ କହିଲେ, କିନ୍ତୁ ସେ କହିଲେ!",
+  "ender.storage.document_lock_failed": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.document_path_invalid": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.document_protection_failed": "ଏହି ଫଟୋରେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେ",
+  "ender.storage.document_read_failed": "ଏହି ଫଟୋରେ ଅଛନ୍ତି ନାହିଁ ।",
+  "ender.storage.document_replace_failed": "ଏହି ଫାଡକୁ ଚାହୁଁଛନ୍ତି କିପରି ଫାଡକୁ ଚାହୁଁଛନ୍ତି କିପରି.",
+  "ender.storage.document_structure_invalid": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.document_too_deep": "ଏହି ଫାଡେଲରେ ଏହି ଫାଡେଲରେ ଏହି ଫାଡେଲରେ ଏହି ଫାଡେଲରେ ଏହି ଫାଡେଲରେ ଏହି ଫାଡେଲରେ ଏହି ଫାଡେଲରେ ।",
+  "ender.storage.document_too_large": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.document_unreadable_or_large": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.document_values_invalid": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.document_write_failed": "ଏହି ଫିନ୍ ଫିନ୍ ଫିନ୍ ଫିନ୍ ଫିନ୍ ଫିନ୍ ଫିନ୍ ଫିନ୍ ଫିନ୍ ଫିନ୍ ଫିନ୍.",
+  "ender.storage.expected_revision_invalid": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.yaml_document_count_invalid": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st.",
+  "ender.storage.yaml_document_invalid": "YAML ର ମୂଳ କାମ ଦେଉନି.",
+  "ender.storage.yaml_policy_invalid": "YAML decoder ରବିବାର କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେବେ କେ",
+  "ender.storage.yaml_unavailable": "YAML Document Storage ର ମୂଳ କାମ ଦେଉନି ।",
+  "ender.storage.yaml_value_incompatible": "YAML Format ର ମୂଳ କାମ କାମ ଦେଉନି ସଚେତନତା",
+  "ender.storage.yaml_write_invalid": "କିନ୍ତୁ ସେ କହିଲେ yemiti huye 1st 1st."
+}

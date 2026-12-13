@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">La ligo ne renkontas la dokumentajn stokadpostulojn.</text>
+  <text key="ender.storage.directory_unavailable">La dokumenta stokadloko estas neatingebla.</text>
+  <text key="ender.storage.document_key_invalid">La dokumentidentigilo estas malvalida.</text>
+  <text key="ender.storage.document_lock_failed">La dokumento ne povus esti rezervita por skribado.</text>
+  <text key="ender.storage.document_path_invalid">La dokumentloko ne estas permesita.</text>
+  <text key="ender.storage.document_protection_failed">La dokumento ne povus esti protektita.</text>
+  <text key="ender.storage.document_read_failed">La dokumento ne povus esti legita.</text>
+  <text key="ender.storage.document_replace_failed">La savita dokumento ne povus esti anstataŭigita.</text>
+  <text key="ender.storage.document_structure_invalid">La dokumento devas enhavi strukturitan kolekton de valoroj.</text>
+  <text key="ender.storage.document_too_deep">La dokumento enhavas tro da niveloj de nestumado.</text>
+  <text key="ender.storage.document_too_large">La dokumento superas la permesitan grandecon.</text>
+  <text key="ender.storage.document_unreadable_or_large">La dokumento estas nelegebla aŭ superas la permesitan grandecon.</text>
+  <text key="ender.storage.document_values_invalid">La dokumento enhavas nepruvitan valoron.</text>
+  <text key="ender.storage.document_write_failed">La dokumento ne povus esti skribita.</text>
+  <text key="ender.storage.expected_revision_invalid">La atendata dokumento revizio estas malvalida.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Unu dokumento de YAML estas postulata.</text>
+  <text key="ender.storage.yaml_document_invalid">La YAML-dokumento estas malvalida.</text>
+  <text key="ender.storage.yaml_policy_invalid">La YAML-malvarmo ne renkontas la postulatan sekurecpolitikon.</text>
+  <text key="ender.storage.yaml_unavailable">YAML-dokumentostokado estas neatingebla.</text>
+  <text key="ender.storage.yaml_value_incompatible">La YAML-formato ne povas konservi valoron en la dokumento.</text>
+  <text key="ender.storage.yaml_write_invalid">La dokumento ne povas esti ĉifrita kiel YAML.</text>
+</translations>

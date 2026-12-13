@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "La connexió no coneix els requeriments d' emmagatzematge del document.",
+  "ender.storage.directory_unavailable": "La localització de l' emmagatzematge del document no està disponible.",
+  "ender.storage.document_key_invalid": "L' identificador del document no és vàlid.",
+  "ender.storage.document_lock_failed": "El document no s' ha pogut reservar per a escriptura.",
+  "ender.storage.document_path_invalid": "No es permet la localització del document.",
+  "ender.storage.document_protection_failed": "No s' ha pogut protegir el document.",
+  "ender.storage.document_read_failed": "No s' ha pogut llegir el document.",
+  "ender.storage.document_replace_failed": "No s' ha pogut reemplaçar el document desat.",
+  "ender.storage.document_structure_invalid": "El document ha de contenir una col· lecció estructurada de valors.",
+  "ender.storage.document_too_deep": "El document conté massa nivells de niu.",
+  "ender.storage.document_too_large": "El document excedeix la mida permesa.",
+  "ender.storage.document_unreadable_or_large": "El document és illegible o excedeix la mida permesa.",
+  "ender.storage.document_values_invalid": "El document conté un valor no acceptat.",
+  "ender.storage.document_write_failed": "No s' ha pogut escriure el document.",
+  "ender.storage.expected_revision_invalid": "La revisió del document esperada no és vàlida.",
+  "ender.storage.yaml_document_count_invalid": "Es requereix exactament un document YAML.",
+  "ender.storage.yaml_document_invalid": "El document YAML no és vàlid.",
+  "ender.storage.yaml_policy_invalid": "El descodificador YAML no coneix la política de seguretat requerida.",
+  "ender.storage.yaml_unavailable": "L' emmagatzematge del document YAML no és disponible.",
+  "ender.storage.yaml_value_incompatible": "El format YAML no pot preservar un valor en el document.",
+  "ender.storage.yaml_write_invalid": "El document no es pot codificar com a YALM."
+}

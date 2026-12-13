@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Mae&#x27;r cwsmeriaid yn cael ei gynhyrchu ar gyfer y cwsmeriaid ar gyfer y cwsmeriaid.</text>
+  <text key="ender.storage.directory_unavailable">Mae&#x27;r ffeiliau ar gyfer y ffeiliau yn cael ei ddefnyddio.</text>
+  <text key="ender.storage.document_key_invalid">Mae&#x27;r ffatri yn cael eu ffatri yn ffatri.</text>
+  <text key="ender.storage.document_lock_failed">Mae&#x27;r ffatri yn cael ei fod yn cael ei fod yn y ffatri.</text>
+  <text key="ender.storage.document_path_invalid">Mae&#x27;r cwsmeriaid yn cael ei leoli.</text>
+  <text key="ender.storage.document_protection_failed">Mae&#x27;r ffatri yn cael ei gynhyrchu.</text>
+  <text key="ender.storage.document_read_failed">Mae&#x27;r ffatri yn cael ei leedu.</text>
+  <text key="ender.storage.document_replace_failed">Mae&#x27;r ffatri yn cael ei wneud yn cael ei gynhyrchu.</text>
+  <text key="ender.storage.document_structure_invalid">Mae&#x27;r ffatri yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud.</text>
+  <text key="ender.storage.document_too_deep">Mae&#x27;r ffatri yn cael ei ffatri yn cael ei ffatri yn cael ei ffatri yn ffatri yn ffatri yn ffatri.</text>
+  <text key="ender.storage.document_too_large">Mae&#x27;r cwsmeriaid yn fwy na&#x27;r cwsmeriaid o&#x27;r cwsmeriaid.</text>
+  <text key="ender.storage.document_unreadable_or_large">Mae&#x27;r ffatri yn cael ei ffatri o&#x27;r ffatri o&#x27;r ffatri o&#x27;r ffatri o&#x27;r ffatri</text>
+  <text key="ender.storage.document_values_invalid">Mae&#x27;r ffatri yn cael ei ffatri yn cael ei ffatri yn cael ei ffatri yn cael ei ffatri.</text>
+  <text key="ender.storage.document_write_failed">Mae&#x27;r ffatri yn cael ei ffatri yn cael ei ffatri.</text>
+  <text key="ender.storage.expected_revision_invalid">Mae&#x27;r cynnyrch cynnyrch cynnyrch cynnyrch cynnyrch cynnyrch cynnyrch cynnyrch cynnyrch cynnyrch cynnyrch cynnyrch.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Mae&#x27;r ffatri YAML yn cael ei ffatri.</text>
+  <text key="ender.storage.yaml_document_invalid">Mae&#x27;r ffatri YAML yn cael ei ffatri.</text>
+  <text key="ender.storage.yaml_policy_invalid">Mae decoder YAML yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud yn cael ei wneud.</text>
+  <text key="ender.storage.yaml_unavailable">YAML yn cael ei ddefnyddio ar gyfer y archive.</text>
+  <text key="ender.storage.yaml_value_incompatible">Mae&#x27;r format YAML yn hawdd i&#x27;r ffatur yn y ffatur.</text>
+  <text key="ender.storage.yaml_write_invalid">Mae&#x27;r ffatri yn cael ei coded yn YAML.</text>
+</translations>

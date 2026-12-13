@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Соединение не соответствует требованиям к хранению документов.",
+  "ender.storage.directory_unavailable": "Место хранения документов недоступно.",
+  "ender.storage.document_key_invalid": "Идентификатор документа является недействительным.",
+  "ender.storage.document_lock_failed": "Документ не может быть зарезервирован для написания.",
+  "ender.storage.document_path_invalid": "Местонахождение документа не допускается.",
+  "ender.storage.document_protection_failed": "Документ не может быть защищен.",
+  "ender.storage.document_read_failed": "Документ не мог быть прочитан.",
+  "ender.storage.document_replace_failed": "Сохраненный документ заменить не удалось.",
+  "ender.storage.document_structure_invalid": "Документ должен содержать структурированный набор ценностей.",
+  "ender.storage.document_too_deep": "Документ содержит слишком много уровней гнездования.",
+  "ender.storage.document_too_large": "Документ превышает разрешенный размер.",
+  "ender.storage.document_unreadable_or_large": "Документ является нечитаемым или превышает разрешенный размер.",
+  "ender.storage.document_values_invalid": "Документ содержит неподдерживаемую ценность.",
+  "ender.storage.document_write_failed": "Документ не мог быть написан.",
+  "ender.storage.expected_revision_invalid": "Ожидаемый пересмотр документа является недействительным.",
+  "ender.storage.yaml_document_count_invalid": "Требуется только один документ YAML.",
+  "ender.storage.yaml_document_invalid": "Документ ЯМЛ является недействительным.",
+  "ender.storage.yaml_policy_invalid": "Декодер YAML не отвечает требованиям безопасности.",
+  "ender.storage.yaml_unavailable": "Хранение документов YAML отсутствует.",
+  "ender.storage.yaml_value_incompatible": "Формат YAML не может сохранять значение в документе.",
+  "ender.storage.yaml_write_invalid": "Документ не может быть закодирован как YAML."
+}

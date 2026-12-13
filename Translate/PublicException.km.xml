@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ</text>
+  <text key="ender.storage.directory_unavailable">ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ ប្រព័ន្ធ</text>
+  <text key="ender.storage.document_key_invalid">ការបញ្ជាក់ទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យទិន្នន័យ។</text>
+  <text key="ender.storage.document_lock_failed">សៀវភៅនេះមិនអាចរកបានសម្រាប់សៀវភៅ។</text>
+  <text key="ender.storage.document_path_invalid">សៀវភៅទីតាំងនេះមិនអាចរកបាន។</text>
+  <text key="ender.storage.document_protection_failed">សៀវភៅនេះមិនអាចត្រូវបានពារ។</text>
+  <text key="ender.storage.document_read_failed">សៀវភៅនេះមិនអាចត្រូវបានអាន។</text>
+  <text key="ender.storage.document_replace_failed">សៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅ</text>
+  <text key="ender.storage.document_structure_invalid">សៀវភៅនេះគួរឱ្យមានការបញ្ចូលគ្នានៅក្នុងការបញ្ចូលគ្នានៅក្នុងការបញ្ចូលគ្នានៅក្នុងការបញ្ចូលគ្នានៅក្នុងការបញ្ចូលគ្នានៅក្នុងការបញ្ចូលគ្នានៅក្នុងការបញ្ចូលគ្នានៅក្នុងការបញ្ចូលគ្នានៅក្នុងការបញ្ចូលគ្នានៅក្នុងការបញ្ចូលគ្នានៅ។</text>
+  <text key="ender.storage.document_too_deep">សៀវភៅនេះមានទំហំទូលំទូលំទូលំទូលំទូលាយ។</text>
+  <text key="ender.storage.document_too_large">ទំហំទូលំទូលំទូលំទូលំទូលំទូលំទូលំទូលំទូលំទូលាយ។</text>
+  <text key="ender.storage.document_unreadable_or_large">សៀវភៅនេះមិនអាចរកឃើញឬមានទំហំជាងទំហំដែលអាចរកឃើញ។</text>
+  <text key="ender.storage.document_values_invalid">សៀវភៅនេះមានគុណភាពមិនគាំទ្រ។</text>
+  <text key="ender.storage.document_write_failed">សៀវភៅនេះមិនអាចធ្វើបាន។</text>
+  <text key="ender.storage.expected_revision_invalid">ការពិនិត្យឡើងវិញសៀវភៅដែលមានគុណភាពខ្ពស់គឺមិនមែនទេ។</text>
+  <text key="ender.storage.yaml_document_count_invalid">សៀវភៅ YAML ដែលត្រូវតែមួយ។</text>
+  <text key="ender.storage.yaml_document_invalid">សៀវភៅ YAML គឺមិនមានប្រសិទ្ធិភាព។</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML decoder មិនមានគោលបំណងសុវត្ថិភាពដែលត្រូវការ។</text>
+  <text key="ender.storage.yaml_unavailable">YAML សៀវភៅសាកល្បងមិនអាចរកបាន។</text>
+  <text key="ender.storage.yaml_value_incompatible">ប្រព័ន្ធ YAML មិនអាចរកបានការពារគុណភាពនៅក្នុងសៀវភៅ។</text>
+  <text key="ender.storage.yaml_write_invalid">សៀវភៅនេះមិនអាចត្រូវបានកំណត់ជា YAML ។</text>
+</translations>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ur" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.connection_policy_invalid" xml:space="preserve"><source>The connection does not meet the document storage requirements.</source><target>اتصال دستاویزات ذخیرہ کرنے والے تقاضوں کو پورا نہیں کرتا۔</target></trans-unit>
+      <trans-unit id="ender.storage.directory_unavailable" xml:space="preserve"><source>The document storage location is unavailable.</source><target>دستاویزی ذخیرہ گاہ غیر محفوظ ہے۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_key_invalid" xml:space="preserve"><source>The document identifier is invalid.</source><target>دستاویزات شناخت کنندہ غیر قانونی ہے۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_lock_failed" xml:space="preserve"><source>The document could not be reserved for writing.</source><target>یہ دستاویز لکھنؤ کے لیے محفوظ نہ ہو سکی۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_path_invalid" xml:space="preserve"><source>The document location is not allowed.</source><target>دستاویز گاہ کی اجازت نہیں ہے۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_protection_failed" xml:space="preserve"><source>The document could not be protected.</source><target>دستاویزات کی حفاظت نہیں کی جا سکتی تھی۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_read_failed" xml:space="preserve"><source>The document could not be read.</source><target>اس دستاویز کو پڑھا نہیں جا سکتا تھا۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_replace_failed" xml:space="preserve"><source>The saved document could not be replaced.</source><target>محفوظ شدہ دستاویزات کی جگہ نہیں لی جا سکتی تھی۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_structure_invalid" xml:space="preserve"><source>The document must contain a structured collection of values.</source><target>اس دستاویز میں قدروں کا مجموعہ ضرور پایا جاتا ہے ۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_deep" xml:space="preserve"><source>The document contains too many levels of nesting.</source><target>اس دستاویز میں گھونسلے بنانے کی مقدار بہت زیادہ ہے ۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_large" xml:space="preserve"><source>The document exceeds the allowed size.</source><target>اس دستاویز کی اجازت دی گئی حجم سے بڑھ کر ہے ۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_unreadable_or_large" xml:space="preserve"><source>The document is unreadable or exceeds the allowed size.</source><target>دستاویز فرضی حجم سے تجاوز یا تجاوز کرتی ہے۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_values_invalid" xml:space="preserve"><source>The document contains an unsupported value.</source><target>اس دستاویز میں غیر معمولی اہمیت پائی جاتی ہے ۔</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_failed" xml:space="preserve"><source>The document could not be written.</source><target>دستاویزات نہیں لکھی جا سکتی تھیں۔</target></trans-unit>
+      <trans-unit id="ender.storage.expected_revision_invalid" xml:space="preserve"><source>The expected document revision is invalid.</source><target>متوقع دستاویزات کی ترمیم غیر قانونی ہے ۔</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_count_invalid" xml:space="preserve"><source>Exactly one YAML document is required.</source><target>تقریباً ایک دستاویز کے لئے درکار ہے ۔</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_invalid" xml:space="preserve"><source>The YAML document is invalid.</source><target>جی‌نہیں ۔</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_policy_invalid" xml:space="preserve"><source>The YAML decoder does not meet the required security policy.</source><target>یاس ایم ایل ڈی کوڈر مطلوبہ سیکورٹی پالیسی پر پورا نہیں ہوتا۔</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_unavailable" xml:space="preserve"><source>YAML document storage is unavailable.</source><target>یام ایل دستاویزی ذخیرہ غیر محفوظ ہے۔</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_value_incompatible" xml:space="preserve"><source>The YAML format cannot preserve a value in the document.</source><target>جی‌نہیں ۔</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_write_invalid" xml:space="preserve"><source>The document cannot be encoded as YAML.</source><target>دستاویز کو YYAML کے طور پر نہیں بنایا جا سکتا۔</target></trans-unit>
+    </body>
+  </file>
+</xliff>

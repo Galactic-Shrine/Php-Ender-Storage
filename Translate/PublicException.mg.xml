@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Ny fifandraisana dia tsy mifanaraka amin&#x27;ny fepetra fametrahana ny dokam-barotra.</text>
+  <text key="ender.storage.directory_unavailable">Ny toerana misy ny dokambarotra dia tsy azo jerena.</text>
+  <text key="ender.storage.document_key_invalid">Ny fanamarinana ny dokam-barotra dia tsy azo atao.</text>
+  <text key="ender.storage.document_lock_failed">Ny dokam-barotra dia tsy azo antoka ho voasoratra.</text>
+  <text key="ender.storage.document_path_invalid">Tsy azo antoka ny toerana ny dokam-barotra.</text>
+  <text key="ender.storage.document_protection_failed">Ny dokam-barotra dia tsy azo antoka.</text>
+  <text key="ender.storage.document_read_failed">Ny dokam-barotra dia tsy azo jerena.</text>
+  <text key="ender.storage.document_replace_failed">Ny dokam-barotra voatahiry dia tsy azo jerena.</text>
+  <text key="ender.storage.document_structure_invalid">Ny dokam-barotra dia tsy maintsy ahitana ny fanangonana ara-dalàna.</text>
+  <text key="ender.storage.document_too_deep">Ny dokam-barotra dia misy tahirin-kevitra maromaro amin&#x27;ny fametrahana.</text>
+  <text key="ender.storage.document_too_large">Ny antontan-taratasy dia mihoatra ny volamena azo antoka.</text>
+  <text key="ender.storage.document_unreadable_or_large">Ny antontan-taratasy dia tsy voasoratra na mihoatra ny ambaratonga azo antoka.</text>
+  <text key="ender.storage.document_values_invalid">Ny dokam-barotra dia misy ny valiny tsy voatery.</text>
+  <text key="ender.storage.document_write_failed">Ny dokam-barotra dia tsy azo jerena.</text>
+  <text key="ender.storage.expected_revision_invalid">Ny famerenana ny dokam-barotra azo antoka dia tsy azo atao.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Tsy maintsy misy dokam-barotra YAML iray.</text>
+  <text key="ender.storage.yaml_document_invalid">Ny dokam-barotra YAML dia tsy azo atao.</text>
+  <text key="ender.storage.yaml_policy_invalid">Ny decoder YAML dia tsy mifanaraka amin&#x27;ny politika fiarovana voatery.</text>
+  <text key="ender.storage.yaml_unavailable">Ny fametrahana ny dokam-barotra YAML dia tsy azo jerena.</text>
+  <text key="ender.storage.yaml_value_incompatible">Ny endrika YAML dia tsy afaka manome ny vidiny ao amin&#x27;ny dokam-barotra.</text>
+  <text key="ender.storage.yaml_write_invalid">Ny dokam-barotra dia tsy azo voamarina toy ny YAML.</text>
+</translations>

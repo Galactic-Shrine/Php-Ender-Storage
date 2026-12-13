@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag-saag.",
+  "ender.storage.directory_unavailable": "Dokumenn saku lokasyon ay ko.",
+  "ender.storage.document_key_invalid": "Dokumend-identifikaat is faal.",
+  "ender.storage.document_lock_failed": "Dokumenn bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi",
+  "ender.storage.document_path_invalid": "Dokumenn lokasyon ko bi bi.",
+  "ender.storage.document_protection_failed": "Dokumenn bi bi bi bi bi bi",
+  "ender.storage.document_read_failed": "Dokumenn bi bi bi bi bi bi",
+  "ender.storage.document_replace_failed": "Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg",
+  "ender.storage.document_structure_invalid": "Dokumenn bi bi bi bi bi bi bi bi bi bi bi bi",
+  "ender.storage.document_too_deep": "Dokumenn ku-ku-ku-ku-ku-ku-ku-ku-ku.",
+  "ender.storage.document_too_large": "Dokumenn saag saag saag saag.",
+  "ender.storage.document_unreadable_or_large": "Dokumenn bi bi bi bi bi bi bi bi bi bi bi bi bi bi",
+  "ender.storage.document_values_invalid": "Dokumenn saag saag saag saag saag.",
+  "ender.storage.document_write_failed": "Dokumenn bi bi bi bi.",
+  "ender.storage.expected_revision_invalid": "Dokumenn bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi",
+  "ender.storage.yaml_document_count_invalid": "Yu-Gi-Oh, Yu-Oh!",
+  "ender.storage.yaml_document_invalid": "YAML dokumenn bi bi.",
+  "ender.storage.yaml_policy_invalid": "YAML decoder ko bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi bi",
+  "ender.storage.yaml_unavailable": "YAML-document storage is non-disponable.",
+  "ender.storage.yaml_value_incompatible": "YAML-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu",
+  "ender.storage.yaml_write_invalid": "Dokumenn ko-coded as YAML."
+}

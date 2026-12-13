@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Spojení nesplňuje požadavky na uchovávání dokumentů.",
+  "ender.storage.directory_unavailable": "Místo uložení dokumentu není k dispozici.",
+  "ender.storage.document_key_invalid": "Identifikátor dokumentu je neplatný.",
+  "ender.storage.document_lock_failed": "Dokument nemohl být vyhrazen pro psaní.",
+  "ender.storage.document_path_invalid": "Umístění dokumentu není povoleno.",
+  "ender.storage.document_protection_failed": "Dokument nemohl být chráněn.",
+  "ender.storage.document_read_failed": "Dokument nelze přečíst.",
+  "ender.storage.document_replace_failed": "Uložený dokument nemohl být nahrazen.",
+  "ender.storage.document_structure_invalid": "Dokument musí obsahovat strukturovaný soubor hodnot.",
+  "ender.storage.document_too_deep": "Dokument obsahuje příliš mnoho úrovní hnízda.",
+  "ender.storage.document_too_large": "Dokument překračuje povolenou velikost.",
+  "ender.storage.document_unreadable_or_large": "Dokument je nečitelný nebo překračuje povolenou velikost.",
+  "ender.storage.document_values_invalid": "Dokument obsahuje nepodporovanou hodnotu.",
+  "ender.storage.document_write_failed": "Dokument nemohl být napsán.",
+  "ender.storage.expected_revision_invalid": "Očekávaná revize dokumentu je neplatná.",
+  "ender.storage.yaml_document_count_invalid": "Přesně jeden YAML dokument je vyžadován.",
+  "ender.storage.yaml_document_invalid": "YAML dokument je neplatný.",
+  "ender.storage.yaml_policy_invalid": "Dekodér YAML nesplňuje požadovanou bezpečnostní politiku.",
+  "ender.storage.yaml_unavailable": "Uložení dokumentu YAML není k dispozici.",
+  "ender.storage.yaml_value_incompatible": "Formát YAML nemůže zachovat hodnotu v dokumentu.",
+  "ender.storage.yaml_write_invalid": "Dokument nelze kódovat jako YAML."
+}

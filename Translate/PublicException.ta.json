@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "இணையதளம் தரவு சேமிப்பு தேவைகளை நிறைவேற்றவில்லை.",
+  "ender.storage.directory_unavailable": "Document storage நிலையம் கிடைக்கவில்லை.",
+  "ender.storage.document_key_invalid": "அடையாளம் அடையாளம் அடையாளம் இல்லை.",
+  "ender.storage.document_lock_failed": "பதிவு எழுத முடியாது.",
+  "ender.storage.document_path_invalid": "இணையதளம் அனுமதிக்கப்படவில்லை.",
+  "ender.storage.document_protection_failed": "இந்த பதிவு பாதுகாக்கப்படவில்லை.",
+  "ender.storage.document_read_failed": "பதிவு எழுத முடியாது.",
+  "ender.storage.document_replace_failed": "காப்பாற்றப்பட்ட ஆவணங்கள் மாற்றப்படவில்லை.",
+  "ender.storage.document_structure_invalid": "ஆங்கிலத்தில் இதை Single Orgasm, Multiple Orgasm என்றும் கூறுகிறார்கள்.",
+  "ender.storage.document_too_deep": "ஆங்கிலத்தில், the document contains too many levels of nesting.",
+  "ender.storage.document_too_large": "ஆங்கிலத்தில் சொல்வதென்றால், the document exceeds the allowed size.",
+  "ender.storage.document_unreadable_or_large": "* விடைத்தாளில் தேர்வு எண், பெயர் அல்லது வேறு குறியீடு எழுதக் கூடாது.",
+  "ender.storage.document_values_invalid": "ஆங்கிலத்தில் சொல்வதென்றால், the document contains an unsupported value.",
+  "ender.storage.document_write_failed": "பதிவு எழுத முடியாது.",
+  "ender.storage.expected_revision_invalid": "விடைத்தாளில் தேர்வு எண், பெயர் அல்லது வேறு குறியீடு எழுதக் கூடாது.",
+  "ender.storage.yaml_document_count_invalid": "ஒரே ஒரு YAML பதிவு தேவைப்படுகிறது.",
+  "ender.storage.yaml_document_invalid": "YAML பதிவு தவறானது.",
+  "ender.storage.yaml_policy_invalid": "YAML decoder தேவையான பாதுகாப்பு கொள்கைகளை நிறைவேற்றவில்லை.",
+  "ender.storage.yaml_unavailable": "YAML ஆவண சேமிப்பு கிடைக்கவில்லை.",
+  "ender.storage.yaml_value_incompatible": "YAML வடிவமைப்பு ஆவணத்தில் ஒரு மதிப்பு வைத்திருக்க முடியாது.",
+  "ender.storage.yaml_write_invalid": "இந்த ஆவணத்தை YAML என குறியீடு செய்ய முடியாது."
+}

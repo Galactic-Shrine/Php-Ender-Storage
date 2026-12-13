@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Sambungan iku ora tidak memenuhi persyaratan penyimpanan dokumen.",
+  "ender.storage.directory_unavailable": "Lokasi penyimpanan dokumen iku tidak tersedia.",
+  "ender.storage.document_key_invalid": "Dokumen identifikasi iku tidak sah.",
+  "ender.storage.document_lock_failed": "Dokumen iki ora bisa ditempah kanggo ditulis.",
+  "ender.storage.document_path_invalid": "Lokasi dokumen tidak diizin.",
+  "ender.storage.document_protection_failed": "Dokumen iki ora bisa dilindungi.",
+  "ender.storage.document_read_failed": "Dokumen iki ora bisa dibaca.",
+  "ender.storage.document_replace_failed": "Dokumen sing ora bisa diganti.",
+  "ender.storage.document_structure_invalid": "Dokumen harus ngandhi koleksi berstruktur nilai.",
+  "ender.storage.document_too_deep": "Dokumen iki ngandung terlalu banyak tingkat nyaring.",
+  "ender.storage.document_too_large": "Dokumen iku luwih saka ukuran sing diizinkan.",
+  "ender.storage.document_unreadable_or_large": "Dokumen iki ora bisa dibaca, utawa luwih saka ukuran sing diizinkan.",
+  "ender.storage.document_values_invalid": "Dokumen iki duwe nilai non-supported.",
+  "ender.storage.document_write_failed": "Dokumen iki ora bisa ditulis.",
+  "ender.storage.expected_revision_invalid": "Dokumen-dokumen sing ditunggu-tunggu iku tidak sah.",
+  "ender.storage.yaml_document_count_invalid": "Iku perlu dokumen YAML.",
+  "ender.storage.yaml_document_invalid": "Dokumen YAML iku tidak sah.",
+  "ender.storage.yaml_policy_invalid": "YAML decoder ora ngikutake kebijakan keamanan sing dituntut.",
+  "ender.storage.yaml_unavailable": "Penyimpanan dokumen YAML iku ora tidak tersedia.",
+  "ender.storage.yaml_value_incompatible": "Format YAML ora bisa nyimpan nilai ing dokumen.",
+  "ender.storage.yaml_write_invalid": "Dokumen iki ora bisa dikodake minangka YAML."
+}

@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Konexioak ez ditu dokumentuen biltegi-beharrak betetzen.",
+  "ender.storage.directory_unavailable": "Dokumentuen biltegiaren kokalekua ez dago erabilgarri.",
+  "ender.storage.document_key_invalid": "Dokumentuaren identifikatzailea ez da baliozkoa.",
+  "ender.storage.document_lock_failed": "Dokumentua ezin izan da idazteko gorde.",
+  "ender.storage.document_path_invalid": "Dokumentuaren kokalekua ez dago baimenduta.",
+  "ender.storage.document_protection_failed": "Ezin izan da dokumentua babestu.",
+  "ender.storage.document_read_failed": "Ezin izan da dokumentua irakurri.",
+  "ender.storage.document_replace_failed": "Gordetako dokumentua ezin izan da ordeztu.",
+  "ender.storage.document_structure_invalid": "Dokumentuak balio-bilduma egituratu bat eduki behar du.",
+  "ender.storage.document_too_deep": "Dokumentuak habia egiteko maila gehiegi ditu.",
+  "ender.storage.document_too_large": "Dokumentuak baimendutako tamaina gainditzen du.",
+  "ender.storage.document_unreadable_or_large": "Dokumentua irakurtezina da edo baimendutako tamaina gainditzen du.",
+  "ender.storage.document_values_invalid": "Dokumentuak onartzen ez den balio bat dauka.",
+  "ender.storage.document_write_failed": "Ezin izan da dokumentua idatzi.",
+  "ender.storage.expected_revision_invalid": "Espero den dokumentuaren berrikuspena ez da baliozkoa.",
+  "ender.storage.yaml_document_count_invalid": "YAML dokumentu bat behar da.",
+  "ender.storage.yaml_document_invalid": "YAML dokumentua ez da baliozkoa.",
+  "ender.storage.yaml_policy_invalid": "YAML deskodetzaileak ez du beharrezko segurtasun-politika betetzen.",
+  "ender.storage.yaml_unavailable": "YAML dokumentuen biltegia ez dago eskuragarri.",
+  "ender.storage.yaml_value_incompatible": "YAML formatuak ezin du dokumentuaren balio bat gorde.",
+  "ender.storage.yaml_write_invalid": "Dokumentua ezin da YAML gisa kodetu."
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Koneksiya bilan dokumantlar kaymazlar ko‘yadi.</text>
+  <text key="ender.storage.directory_unavailable">Dokumentiya depolama lokaliziyiz.</text>
+  <text key="ender.storage.document_key_invalid">Dokumenti identifikatari ni valib.</text>
+  <text key="ender.storage.document_lock_failed">Dokumenti bilan yazılmaydı.</text>
+  <text key="ender.storage.document_path_invalid">Dokumenti bilan lokalizasyon olmasan.</text>
+  <text key="ender.storage.document_protection_failed">Dokumenti koruyamazdi.</text>
+  <text key="ender.storage.document_read_failed">Dokument o‘yadi ko‘yadi.</text>
+  <text key="ender.storage.document_replace_failed">Dokumenti bilan qaytadi qaytadi qaytadi qaytadi.</text>
+  <text key="ender.storage.document_structure_invalid">Dokumenti bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.storage.document_too_deep">Dokumenti bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.storage.document_too_large">Dokumenti o‘zʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻz.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokument o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o&#x27;qiz o</text>
+  <text key="ender.storage.document_values_invalid">Dokumenti o‘yadi o‘yadi o‘yadi o‘yadi o‘yadi.</text>
+  <text key="ender.storage.document_write_failed">Dokument o‘yadi ko‘yadi.</text>
+  <text key="ender.storage.expected_revision_invalid">Dokumenti bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Bir YAML dokumentni qaytadi.</text>
+  <text key="ender.storage.yaml_document_invalid">YAML dokument o‘yadi.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML decoder ko‘ziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziz</text>
+  <text key="ender.storage.yaml_unavailable">YAML document stocking o‘zadi.</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML format bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumenti YAML olarak kodanmaz.</text>
+</translations>

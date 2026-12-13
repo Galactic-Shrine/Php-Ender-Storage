@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.storage.directory_unavailable">Dokumenta&#x27;s storage location is unavailable.</text>
+  <text key="ender.storage.document_key_invalid">Dokumenti identifier، invalid.</text>
+  <text key="ender.storage.document_lock_failed">Dokumenti ko ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba.</text>
+  <text key="ender.storage.document_path_invalid">Dokumenta&#x27;s location is not allowed.</text>
+  <text key="ender.storage.document_protection_failed">Dokumenti ko ba ba ba ba ba ba.</text>
+  <text key="ender.storage.document_read_failed">Dokumenti, sa, sa, sa, sa, sa, sa.</text>
+  <text key="ender.storage.document_replace_failed">Dokumenti sa so, sa so, sa so, sa so.</text>
+  <text key="ender.storage.document_structure_invalid">Dokumenti باید شامل یک مجموعه از ارزش ها.</text>
+  <text key="ender.storage.document_too_deep">Dokumenti a ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba</text>
+  <text key="ender.storage.document_too_large">Dokumenti, so, so, so, so, so.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokumenti a ko ba ko ba ko ba ko ba ko ba ko ba.</text>
+  <text key="ender.storage.document_values_invalid">Dokumenti a no a no a no a no a no a no a no a no a no a no a no a no a no a no a no a no a no.</text>
+  <text key="ender.storage.document_write_failed">Dokumenti sa ko ba ko ba ko ba ko ba.</text>
+  <text key="ender.storage.expected_revision_invalid">Dokumenta&#x27;s review is invalid.</text>
+  <text key="ender.storage.yaml_document_count_invalid">YAML Documents: Do YAML Documents: Do YAML Documents: Do YAML Documents: Do YAML Documents: Do YAML Documents</text>
+  <text key="ender.storage.yaml_document_invalid">YAML Dokumennai, YAML Dokumennai, YAML Dokumennai, YAML Dokumennai, YAML Dokumennai, YAML Dokumennai, YAML Dokumennai.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML decoder no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no no.</text>
+  <text key="ender.storage.yaml_unavailable">YAML Documents Storage no Available.</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu-mu</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumenti ko ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba.</text>
+</translations>

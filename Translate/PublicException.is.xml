@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Hluturinn uppfyllir ekki skýrslum um lagring.</text>
+  <text key="ender.storage.directory_unavailable">Hugbúnaðarkjöldin er ekki í boði.</text>
+  <text key="ender.storage.document_key_invalid">Skrifinn er óþekkt.</text>
+  <text key="ender.storage.document_lock_failed">Dokumentin gæti ekki verið bjargað til að skrifa.</text>
+  <text key="ender.storage.document_path_invalid">Leikstæðin er ekki leyft.</text>
+  <text key="ender.storage.document_protection_failed">Dokumentin gæti ekki verið vernd.</text>
+  <text key="ender.storage.document_read_failed">Dokumentin gæti ekki lesið.</text>
+  <text key="ender.storage.document_replace_failed">Sjálfstæðin var ekki hægt að skipta um.</text>
+  <text key="ender.storage.document_structure_invalid">Hugmyndin verður að innihalda uppbyggð samsetningu verð.</text>
+  <text key="ender.storage.document_too_deep">Myndin inniheldur of mörg stig af neytingu.</text>
+  <text key="ender.storage.document_too_large">Skýrsluna er meira en leyfað stærð.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokumentin er óreiðanleg eða er ofanlegur við leyfað stærð.</text>
+  <text key="ender.storage.document_values_invalid">Myndin hefur óþekkt verð.</text>
+  <text key="ender.storage.document_write_failed">Dokumentin gæti ekki verið skrifað.</text>
+  <text key="ender.storage.expected_revision_invalid">Áætlað endurskoðun er óþekkt.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Það er nauðsynlegt eitt YAML-dokument.</text>
+  <text key="ender.storage.yaml_document_invalid">YAML-dokumentin er óþekkt.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML dekóður uppfyllir ekki viðeigandi öryggisreglur.</text>
+  <text key="ender.storage.yaml_unavailable">YAML skjölin lagring er ekki til staðar.</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML formátur getur ekki haldið verð á skjölinu.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumentin er ekki hægt að skrá sem YAML.</text>
+</translations>

@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "အဆိုပါ Connectivity အဆိုပါ Connectivity အဆိုပါ Connectivity အဆိုပါ Connectivity အဆိုပါ Connectivity အဆိုပါ Connectivity အဆိုပါ Connectivity အဆိုပါ Connectivity အဆိုပါ Connectivity အဆိုပါ Connectivity အဆိုပါ Connectivity",
+  "ender.storage.directory_unavailable": "အဆိုပါ document storage အဆိုပါ document storage အဆိုပါ document storage အဆိုပါ document storage အဆိုပါ document storage အဆိုပါ document storage အဆိုပါ document storage အဆိုပါ document storage အဆိုပါ document storage အဆိုပါ document storage အဆိုပါ document storage",
+  "ender.storage.document_key_invalid": "အဆိုပါ document ကို identifier ကို invalid ဖြစ်ပါသည်.",
+  "ender.storage.document_lock_failed": "အဆိုပါ document ကိုအဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့အဘို့",
+  "ender.storage.document_path_invalid": "အဆိုပါ document ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆိုပါ site ကိုအဆို",
+  "ender.storage.document_protection_failed": "အဆိုပါ document ကိုအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်သူမျှမအဘယ်.",
+  "ender.storage.document_read_failed": "အဆိုပါ document ကိုအကြံပြုချက်မရှိပါတယ်.",
+  "ender.storage.document_replace_failed": "အဆိုပါဆောက်ပံ့ပိုးရေးအမှတ်တံဆိပ်ကိုအခြေခံနိုင်မဟုတ်။",
+  "ender.storage.document_structure_invalid": "အဆိုပါ document ကိုအခြေစိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်စိုက်",
+  "ender.storage.document_too_deep": "အဆိုပါ document ကိုအလွန်အလွန်အလွန်အလွန်အလွန်အလွန်အလွန်အလွန်အလွန်အလွန်အလွန်အလွန်အလွန်အလွန်အလွန်အလွန်",
+  "ender.storage.document_too_large": "သို့မဟုတ်သက်မှတ်တံဆိပ်၏အရွယ်အစားထက်ပိုပြီးဖြစ်ပါတယ်။",
+  "ender.storage.document_unreadable_or_large": "သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ် သို့မဟုတ်",
+  "ender.storage.document_values_invalid": "အဆိုပါ document ကိုအဆိုပါ non-supported value ကိုရှိပါတယ်။",
+  "ender.storage.document_write_failed": "အဆိုပါစာရင်းအမှတ်တံဆိပ်မရှိပါတယ်.",
+  "ender.storage.expected_revision_invalid": "အဆိုပါမော်ဒယ်အမှတ်တံဆိပ်အမှတ်တံဆိပ်အမှတ်တံဆိပ်အမှတ်တံဆိပ်အမှတ်တံဆိပ်",
+  "ender.storage.yaml_document_count_invalid": "အဆိုပါ YAML လက်မှတ်တံဆိပ်တံဆိပ်ရှိပါတယ်.",
+  "ender.storage.yaml_document_invalid": "အဆိုပါ YAML လက်မှတ်တံဆိပ် invalid ဖြစ်ပါသည်။",
+  "ender.storage.yaml_policy_invalid": "အဆိုပါ YAML decoder ကိုအလိုအပ်သောအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြား",
+  "ender.storage.yaml_unavailable": "အဆိုပါ YAML လက်မှတ်တံဆိပ်တံဆိပ်တံဆိပ်တံဆိပ်တံဆိပ်တံဆိပ်တံဆိပ်တံဆိပ်",
+  "ender.storage.yaml_value_incompatible": "အဆိုပါ YAML ကိုအစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်",
+  "ender.storage.yaml_write_invalid": "အဆိုပါ document ကို YAML အဖြစ် encoded လုပ်မယ်။"
+}

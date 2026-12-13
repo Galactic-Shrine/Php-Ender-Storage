@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">I-connection ayikwazi ukunakekelwa kwe-document storage requirements.</text>
+  <text key="ender.storage.directory_unavailable">I-Document storage lokushisa isikhwama.</text>
+  <text key="ender.storage.document_key_invalid">I-Identificator ye-Document ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator.</text>
+  <text key="ender.storage.document_lock_failed">I-Document ayikwazi kubasekwa ku-writing.</text>
+  <text key="ender.storage.document_path_invalid">Iwebhusayithi ye-dokument isikhumba.</text>
+  <text key="ender.storage.document_protection_failed">I-Document ayikwazi kubasiza.</text>
+  <text key="ender.storage.document_read_failed">I-Document ayikwazi kuqala.</text>
+  <text key="ender.storage.document_replace_failed">I-Document isikhumba isikhumba isikhumba isikhumba isikhumba isikhumba.</text>
+  <text key="ender.storage.document_structure_invalid">I-document must contain a structured collection of imikhiqizo.</text>
+  <text key="ender.storage.document_too_deep">I-Document ayikeza izinsimbi ezininzi.</text>
+  <text key="ender.storage.document_too_large">Umhlahlandlela umhlahlandlela umhlahlandlela.</text>
+  <text key="ender.storage.document_unreadable_or_large">I-Document isikhumba noma isikhumba isikhumba isikhumba.</text>
+  <text key="ender.storage.document_values_invalid">I-Document ayikeza isilinganiso ezisekelwe.</text>
+  <text key="ender.storage.document_write_failed">I-Document isikhumba.</text>
+  <text key="ender.storage.expected_revision_invalid">I-dokument revision isikhwama.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Yonke YAML isicelo.</text>
+  <text key="ender.storage.yaml_document_invalid">I-YAML isikhwama isikhwama.</text>
+  <text key="ender.storage.yaml_policy_invalid">I-YAML decoder ayikuthunyelwe kwebhizinisi yasebhizinisi.</text>
+  <text key="ender.storage.yaml_unavailable">YAML isikhumba isikhumba isikhumba isikhumba isikhumba isikhumba</text>
+  <text key="ender.storage.yaml_value_incompatible">I-YAML i-format ayikwazi ukunakekelwa imikhiqizo.</text>
+  <text key="ender.storage.yaml_write_invalid">I-Document ayikwazi ku-cod as YAML.</text>
+</translations>

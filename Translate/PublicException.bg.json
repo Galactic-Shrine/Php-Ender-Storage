@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Връзката не отговаря на изискванията за съхранение на документи.",
+  "ender.storage.directory_unavailable": "Мястото за съхранение на документите е недостъпно.",
+  "ender.storage.document_key_invalid": "Идентификационният код на документа е невалиден.",
+  "ender.storage.document_lock_failed": "Документът не може да бъде запазен за писане.",
+  "ender.storage.document_path_invalid": "Местоположението на документа не е разрешено.",
+  "ender.storage.document_protection_failed": "Документът не може да бъде защитен.",
+  "ender.storage.document_read_failed": "Документът не може да бъде прочетен.",
+  "ender.storage.document_replace_failed": "Запазеният документ не може да бъде заменен.",
+  "ender.storage.document_structure_invalid": "Документът трябва да съдържа структурирано събиране на ценности.",
+  "ender.storage.document_too_deep": "Документът съдържа твърде много нива на гнездене.",
+  "ender.storage.document_too_large": "Документът надвишава позволения размер.",
+  "ender.storage.document_unreadable_or_large": "Документът е нечетлив или надвишава позволения размер.",
+  "ender.storage.document_values_invalid": "Документът съдържа неподдържана стойност.",
+  "ender.storage.document_write_failed": "Документът не може да бъде написан.",
+  "ender.storage.expected_revision_invalid": "Очакваната ревизия на документа е невалидна.",
+  "ender.storage.yaml_document_count_invalid": "Изисква се точно един YAML документ.",
+  "ender.storage.yaml_document_invalid": "Документът YAML е невалиден.",
+  "ender.storage.yaml_policy_invalid": "Декодерът YAML не отговаря на изискванията за сигурност.",
+  "ender.storage.yaml_unavailable": "YAML съхранение на документи е недостъпен.",
+  "ender.storage.yaml_value_incompatible": "Форматът YAML не може да запази стойност в документа.",
+  "ender.storage.yaml_write_invalid": "Документът не може да бъде кодиран като YAML."
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Koneksyon pa satisfè kondisyon an nan magazen dokiman.</text>
+  <text key="ender.storage.directory_unavailable">Lojisyèl depo nan dokiman pa disponib.</text>
+  <text key="ender.storage.document_key_invalid">Dokiman identifye a se invalid.</text>
+  <text key="ender.storage.document_lock_failed">Dokòm sa a pa ka reserve pou ekri.</text>
+  <text key="ender.storage.document_path_invalid">Lojisyèl la nan dokiman se pa autorize.</text>
+  <text key="ender.storage.document_protection_failed">Dokiman sa a pa ka proteke.</text>
+  <text key="ender.storage.document_read_failed">Dokiman sa a pa ka wè.</text>
+  <text key="ender.storage.document_replace_failed">Yon dokiman sa yo pa ka ale nan.</text>
+  <text key="ender.storage.document_structure_invalid">Dokòm sa a ta dwe gen yon koleksyon estratejik nan valè.</text>
+  <text key="ender.storage.document_too_deep">Dokiman gen anpil nivo yo nan nesting.</text>
+  <text key="ender.storage.document_too_large">Pwodwi a depann nan gwo kapasite li yo.</text>
+  <text key="ender.storage.document_unreadable_or_large">Pwodwi a se non-readable oswa depann nan gwo permès.</text>
+  <text key="ender.storage.document_values_invalid">Dokiman gen yon valè non-supported.</text>
+  <text key="ender.storage.document_write_failed">Dokòmans sa a pa ka ekri.</text>
+  <text key="ender.storage.expected_revision_invalid">Yon revizyon nan dokiman ki espesyalize se non.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Yon sèl dokiman YAML se bezwen.</text>
+  <text key="ender.storage.yaml_document_invalid">Yon dokiman YAML se valab.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML decoder pa satisfè politik an sekirite yo.</text>
+  <text key="ender.storage.yaml_unavailable">YAML dokiman depann pa disponib.</text>
+  <text key="ender.storage.yaml_value_incompatible">Yon format YAML pa ka konserve yon valè nan dokiman.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokòm sa a pa ka kode kòm YAML.</text>
+</translations>

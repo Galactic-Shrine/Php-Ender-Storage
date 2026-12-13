@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">د اتصال د سند ذخیره کولو اړتیاوې راځي.</text>
+  <text key="ender.storage.directory_unavailable">د اسناد د ذخیره کولو موقعیت نه ده.</text>
+  <text key="ender.storage.document_key_invalid">د اسناد د شناسایی کار نښل کیږي.</text>
+  <text key="ender.storage.document_lock_failed">د اسناد د نوشتاری لپاره ذخیره نه شي.</text>
+  <text key="ender.storage.document_path_invalid">د اسناد د موقعیت اجازه نه دی.</text>
+  <text key="ender.storage.document_protection_failed">د اسناد د محافظت نه شي.</text>
+  <text key="ender.storage.document_read_failed">د اسناد کولای شي نه وي.</text>
+  <text key="ender.storage.document_replace_failed">د ذخیره شوي سند کولای شي نه بدل شي.</text>
+  <text key="ender.storage.document_structure_invalid">د سند باید د ارزښتونو جوړ شوي جمع شامل شي.</text>
+  <text key="ender.storage.document_too_deep">د اسناد د نږدې د نږدې سطحونو شامل دي.</text>
+  <text key="ender.storage.document_too_large">د اسناد د مجاز اندازه څخه زیات شي.</text>
+  <text key="ender.storage.document_unreadable_or_large">د اسناد غیرقانوني ده او یا د مجاز اندازه څخه زیات دی.</text>
+  <text key="ender.storage.document_values_invalid">د اسناد د غیر مدعوم ارزښت لري.</text>
+  <text key="ender.storage.document_write_failed">د اسناد نږدې نږدې نږدې نږدې نږدې نږدې نږدې.</text>
+  <text key="ender.storage.expected_revision_invalid">د انتظار د سند ویډیو نافل دی.</text>
+  <text key="ender.storage.yaml_document_count_invalid">د یو YAML سند اړتیا لري.</text>
+  <text key="ender.storage.yaml_document_invalid">د YAML سند نلري.</text>
+  <text key="ender.storage.yaml_policy_invalid">د YAML د ډکډر د اړتیا د امنیت د پالیسی سره نږدې نه کوي.</text>
+  <text key="ender.storage.yaml_unavailable">د YAML د اسناد ذخیره کولو لپاره غیرفعال دی.</text>
+  <text key="ender.storage.yaml_value_incompatible">د YAML فارمتو د سند کې د ارزښت حفظ نه کوي.</text>
+  <text key="ender.storage.yaml_write_invalid">د اسناد د YAML په توګه کوډ نه شي.</text>
+</translations>

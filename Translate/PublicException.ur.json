@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "اتصال دستاویزات ذخیرہ کرنے والے تقاضوں کو پورا نہیں کرتا۔",
+  "ender.storage.directory_unavailable": "دستاویزی ذخیرہ گاہ غیر محفوظ ہے۔",
+  "ender.storage.document_key_invalid": "دستاویزات شناخت کنندہ غیر قانونی ہے۔",
+  "ender.storage.document_lock_failed": "یہ دستاویز لکھنؤ کے لیے محفوظ نہ ہو سکی۔",
+  "ender.storage.document_path_invalid": "دستاویز گاہ کی اجازت نہیں ہے۔",
+  "ender.storage.document_protection_failed": "دستاویزات کی حفاظت نہیں کی جا سکتی تھی۔",
+  "ender.storage.document_read_failed": "اس دستاویز کو پڑھا نہیں جا سکتا تھا۔",
+  "ender.storage.document_replace_failed": "محفوظ شدہ دستاویزات کی جگہ نہیں لی جا سکتی تھی۔",
+  "ender.storage.document_structure_invalid": "اس دستاویز میں قدروں کا مجموعہ ضرور پایا جاتا ہے ۔",
+  "ender.storage.document_too_deep": "اس دستاویز میں گھونسلے بنانے کی مقدار بہت زیادہ ہے ۔",
+  "ender.storage.document_too_large": "اس دستاویز کی اجازت دی گئی حجم سے بڑھ کر ہے ۔",
+  "ender.storage.document_unreadable_or_large": "دستاویز فرضی حجم سے تجاوز یا تجاوز کرتی ہے۔",
+  "ender.storage.document_values_invalid": "اس دستاویز میں غیر معمولی اہمیت پائی جاتی ہے ۔",
+  "ender.storage.document_write_failed": "دستاویزات نہیں لکھی جا سکتی تھیں۔",
+  "ender.storage.expected_revision_invalid": "متوقع دستاویزات کی ترمیم غیر قانونی ہے ۔",
+  "ender.storage.yaml_document_count_invalid": "تقریباً ایک دستاویز کے لئے درکار ہے ۔",
+  "ender.storage.yaml_document_invalid": "جی‌نہیں ۔",
+  "ender.storage.yaml_policy_invalid": "یاس ایم ایل ڈی کوڈر مطلوبہ سیکورٹی پالیسی پر پورا نہیں ہوتا۔",
+  "ender.storage.yaml_unavailable": "یام ایل دستاویزی ذخیرہ غیر محفوظ ہے۔",
+  "ender.storage.yaml_value_incompatible": "جی‌نہیں ۔",
+  "ender.storage.yaml_write_invalid": "دستاویز کو YYAML کے طور پر نہیں بنایا جا سکتا۔"
+}

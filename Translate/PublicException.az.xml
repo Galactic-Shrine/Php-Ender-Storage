@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Əlaqə sənəd saxlama tələbləri ilə tanış deyil.</text>
+  <text key="ender.storage.directory_unavailable">səhifə saxlama yeri mövcuddur.</text>
+  <text key="ender.storage.document_key_invalid">nümunikasiyası qeyd edir.</text>
+  <text key="ender.storage.document_lock_failed">Qeyd yazı üçün qəbul oluna bilər.</text>
+  <text key="ender.storage.document_path_invalid">səhifə yeri qeydiyyatdan keçmir.</text>
+  <text key="ender.storage.document_protection_failed">Şəkildə məsləhət oluna bilər.</text>
+  <text key="ender.storage.document_read_failed">Qeyd ola bilər.</text>
+  <text key="ender.storage.document_replace_failed">Qeyd olunan səhifə dəyişməyə bilər.</text>
+  <text key="ender.storage.document_structure_invalid">Qeyd qiymətlərinin strukturu olmalıdır.</text>
+  <text key="ender.storage.document_too_deep">səhifə nesting çox səviyyəsi daxildir.</text>
+  <text key="ender.storage.document_too_large">səhifə göstərilən ölçüdən çoxdur.</text>
+  <text key="ender.storage.document_unreadable_or_large">Şəkil qeyd olunmuş və ya xüsusi ölçüdən çoxdur.</text>
+  <text key="ender.storage.document_values_invalid">səhifə dəstəkləndirilmiş qiymət daxildir.</text>
+  <text key="ender.storage.document_write_failed">Şəkil yazılı ola bilər.</text>
+  <text key="ender.storage.expected_revision_invalid">gözlənmiş səhifə reaksiyası mövcuddur.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Tam bir YAML məlumat lazımdır.</text>
+  <text key="ender.storage.yaml_document_invalid">YAML səhifəsizdir.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML decoder lazımi təhlükəsizlik siyasəti ilə görüşməz.</text>
+  <text key="ender.storage.yaml_unavailable">YAML səhifə saxlanılır.</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML formatı səhifə bir dəyəri qədər saxlayır.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumenta YAML olarak kodlanamaz.</text>
+</translations>

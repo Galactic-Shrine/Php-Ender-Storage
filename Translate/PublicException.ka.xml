@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">The connection does not meet the document storage requirements (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად)</text>
+  <text key="ender.storage.directory_unavailable">ტექნოლოგიური საშუალება არ არის გათვალისწინებული.</text>
+  <text key="ender.storage.document_key_invalid">რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაციის რეგისტრაცია.</text>
+  <text key="ender.storage.document_lock_failed">არასოდეს შეგიძლიათ გააკეთოთ ეს წერილი წერილობით.</text>
+  <text key="ender.storage.document_path_invalid">არასოდეს შეგიძლიათ ჩამოტვირთოთ ტექნოლოგიური სისტემა.</text>
+  <text key="ender.storage.document_protection_failed">არასოდეს შეგიძლიათ გამოიყენოთ რეგისტრაციის უსაფრთხოება.</text>
+  <text key="ender.storage.document_read_failed">არასოდეს შეგიძლიათ გააკეთოთ ეს წერილი.</text>
+  <text key="ender.storage.document_replace_failed">არასოდეს შეგიძლიათ ჩამოტვირთოთ ჩამოტვირთული ტექნოლოგიები.</text>
+  <text key="ender.storage.document_structure_invalid">The document must contain a structured collection of ღირებულები (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად)</text>
+  <text key="ender.storage.document_too_deep">პროექტის გამოცდილება ძალიან ბევრი დონეზე.</text>
+  <text key="ender.storage.document_too_large">გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა</text>
+  <text key="ender.storage.document_unreadable_or_large">არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს.</text>
+  <text key="ender.storage.document_values_invalid">პროექტის გამოცდილება არ არის განხორციელებული ღირებულება.</text>
+  <text key="ender.storage.document_write_failed">არასოდეს შეგიძლიათ წერილი არ ჩაწერილა.</text>
+  <text key="ender.storage.expected_revision_invalid">გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა</text>
+  <text key="ender.storage.yaml_document_count_invalid">1 YAML რეგისტრაციის გარეშე საჭიროა.</text>
+  <text key="ender.storage.yaml_document_invalid">YAML ტექნოლოგიის რეგისტრაციის გარეშე არასამთავრობო.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML decoder არ გააკეთებს საჭირო უსაფრთხოების პროცესში.</text>
+  <text key="ender.storage.yaml_unavailable">YAML რეგისტრაციის გარეშე არ არის.</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML-ის ფაილები არასოდეს შეგიძლიათ გამოიყენოთ ფაილები ფაილში.</text>
+  <text key="ender.storage.yaml_write_invalid">არასოდეს შეგიძლიათ ჩამოტვირთოთ YAML-ზე.</text>
+</translations>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Sambungan teu nyadiakeun persyaratan penyimpanan dokumen.</text>
+  <text key="ender.storage.directory_unavailable">Lokasi penyimpanan dokumen teu tersedia.</text>
+  <text key="ender.storage.document_key_invalid">Dokumén anu diidentifikasi teu sah.</text>
+  <text key="ender.storage.document_lock_failed">Dokumen ieu teu bisa disimpan pikeun ditulis.</text>
+  <text key="ender.storage.document_path_invalid">Lokasi dokumen teu diizinkeun.</text>
+  <text key="ender.storage.document_protection_failed">Dokumen ieu teu bisa dilindungi.</text>
+  <text key="ender.storage.document_read_failed">Dokumen ieu teu bisa dibaca.</text>
+  <text key="ender.storage.document_replace_failed">Dokumen anu disimpan teu bisa diganti.</text>
+  <text key="ender.storage.document_structure_invalid">Dokumen kudu nyadiakeun koleksi nilai struktural.</text>
+  <text key="ender.storage.document_too_deep">Dokumen ieu ngabogaan terlalu banyak tingkat nyeduh.</text>
+  <text key="ender.storage.document_too_large">Dokumén anu melampaui ukuran anu diizinkan.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokumen ieu teu bisa dibaca atawa leuwih ti ukuran anu diizinkan.</text>
+  <text key="ender.storage.document_values_invalid">Dokumen ieu ngabogaan nilai non-supported.</text>
+  <text key="ender.storage.document_write_failed">Dokumen ieu teu bisa ditulis.</text>
+  <text key="ender.storage.expected_revision_invalid">Dokumén anu dijangka teu sah.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Ieu kudu hiji dokumen YAML.</text>
+  <text key="ender.storage.yaml_document_invalid">Dokumen YAML teu sah.</text>
+  <text key="ender.storage.yaml_policy_invalid">The YAML decoder teu nyadiakeun kebijakan keamanan nu diwajibkeun.</text>
+  <text key="ender.storage.yaml_unavailable">Ngeunaan dokumen YAML teu bisa disimpan.</text>
+  <text key="ender.storage.yaml_value_incompatible">Format YAML teu bisa ngatur nilai dina dokumen.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumen ieu teu bisa dikodeun salaku YAML.</text>
+</translations>

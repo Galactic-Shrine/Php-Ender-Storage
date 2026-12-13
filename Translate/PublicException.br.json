@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "D'aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.directory_unavailable": "D'Arte e's not available.",
+  "ender.storage.document_key_invalid": "D'aul e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e",
+  "ender.storage.document_lock_failed": "D'aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.document_path_invalid": "D'aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.document_protection_failed": "D'aul e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.document_read_failed": "D'un document e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e'u e",
+  "ender.storage.document_replace_failed": "D'aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.document_structure_invalid": "D'un document qu'il y e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.document_too_deep": "D'un document contèn too many levels of nesting.",
+  "ender.storage.document_too_large": "D'un poeth e poeth e poeth e poeth e poeth e poeth.",
+  "ender.storage.document_unreadable_or_large": "D'un document e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.document_values_invalid": "D'un document e' un valor non-supported.",
+  "ender.storage.document_write_failed": "D'Arte e'n e'n e'n e'n e'n e'n e'n e'n e'n e'n e",
+  "ender.storage.expected_revision_invalid": "D'aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.yaml_document_count_invalid": "Un YAML document e e e dat.",
+  "ender.storage.yaml_document_invalid": "YAML-Dokumentet e e e e e e e e e e e e e e e e e e e e e e e e",
+  "ender.storage.yaml_policy_invalid": "YAML decoder e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail",
+  "ender.storage.yaml_unavailable": "YAML document storage is non-disponible.",
+  "ender.storage.yaml_value_incompatible": "YAML format e po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po po",
+  "ender.storage.yaml_write_invalid": "D'un document e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail e-mail."
+}

@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "De verbinding voldoet niet aan de vereisten voor documentopslag.",
+  "ender.storage.directory_unavailable": "De opslaglocatie van het document is niet beschikbaar.",
+  "ender.storage.document_key_invalid": "De document-identificatie is ongeldig.",
+  "ender.storage.document_lock_failed": "Het document kon niet worden gereserveerd voor schrijven.",
+  "ender.storage.document_path_invalid": "De locatie van het document is niet toegestaan.",
+  "ender.storage.document_protection_failed": "Het document kon niet worden beschermd.",
+  "ender.storage.document_read_failed": "Het document kon niet worden gelezen.",
+  "ender.storage.document_replace_failed": "Het opgeslagen document kon niet worden vervangen.",
+  "ender.storage.document_structure_invalid": "Het document moet een gestructureerde verzameling waarden bevatten.",
+  "ender.storage.document_too_deep": "Het document bevat te veel nestelen.",
+  "ender.storage.document_too_large": "Het document overschrijdt de toegestane grootte.",
+  "ender.storage.document_unreadable_or_large": "Het document is onleesbaar of overschrijdt de toegestane grootte.",
+  "ender.storage.document_values_invalid": "Het document bevat een waarde die niet ondersteund wordt.",
+  "ender.storage.document_write_failed": "Het document kon niet worden geschreven.",
+  "ender.storage.expected_revision_invalid": "De verwachte documentrevisie is ongeldig.",
+  "ender.storage.yaml_document_count_invalid": "Precies één YAML-document is vereist.",
+  "ender.storage.yaml_document_invalid": "Het YAML-document is ongeldig.",
+  "ender.storage.yaml_policy_invalid": "De YAML decoder voldoet niet aan het vereiste veiligheidsbeleid.",
+  "ender.storage.yaml_unavailable": "YAML-documentopslag is niet beschikbaar.",
+  "ender.storage.yaml_value_incompatible": "Het YAML-formaat kan geen waarde in het document behouden.",
+  "ender.storage.yaml_write_invalid": "Het document kan niet worden gecodeerd als YAML."
+}

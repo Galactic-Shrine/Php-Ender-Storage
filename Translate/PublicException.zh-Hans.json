@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "连接不符合文档存储要求.",
+  "ender.storage.directory_unavailable": "文档存储位置不可用。",
+  "ender.storage.document_key_invalid": "文档标识符无效。",
+  "ender.storage.document_lock_failed": "该文件无法保留用于写作。",
+  "ender.storage.document_path_invalid": "不允许文档位置。",
+  "ender.storage.document_protection_failed": "该文件无法保护。",
+  "ender.storage.document_read_failed": "无法读取该文件。",
+  "ender.storage.document_replace_failed": "无法替换所保存的文档。",
+  "ender.storage.document_structure_invalid": "文档必须包含一个结构化的值集合.",
+  "ender.storage.document_too_deep": "文档中包含过多的筑巢级别.",
+  "ender.storage.document_too_large": "文档超过了允许的大小。",
+  "ender.storage.document_unreadable_or_large": "文档无法读取或超过允许的大小。",
+  "ender.storage.document_values_invalid": "此文档包含一个不支持的值。",
+  "ender.storage.document_write_failed": "文件无法写入。",
+  "ender.storage.expected_revision_invalid": "预期的文档修订无效。",
+  "ender.storage.yaml_document_count_invalid": "只需要一份YAML文件。",
+  "ender.storage.yaml_document_invalid": "YAML 文档无效。",
+  "ender.storage.yaml_policy_invalid": "YAML解码器不符合规定的安全政策.",
+  "ender.storage.yaml_unavailable": "YAML 文档存储不可用。",
+  "ender.storage.yaml_value_incompatible": "YAML 格式无法在文档中保存一个值。",
+  "ender.storage.yaml_write_invalid": "文档不能被编码为YAML."
+}

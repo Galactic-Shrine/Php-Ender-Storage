@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "ਸੰਪਰਕ ਨੂੰ Dokuments Storage ਦੀ ਲੋੜ ਨੂੰ ਪੂਰਾ ਨਹੀਂ ਹੈ.",
+  "ender.storage.directory_unavailable": "ਫੀਚਰ ਦੀ ਸਥਿਤੀ ਉਪਲੱਬਧ ਨਹੀਂ ਹੈ.",
+  "ender.storage.document_key_invalid": "ਪ੍ਰਾਈਵੇਟ ਸਰਟੀਫਿਕੇਟ ਨੁਕਸਾਨ ਹੈ.",
+  "ender.storage.document_lock_failed": "ਪ੍ਰੀਮੀਟਰ ਨੂੰ ਕਾਪੀਰਾਈਟ ਕਰਨ ਲਈ ਯੋਗ ਹੋ ਸਕਦਾ ਹੈ.",
+  "ender.storage.document_path_invalid": "ਟਿੱਪਣੀ ਦੀ ਸਥਿਤੀ ਨੂੰ ਯਕੀਨੀ ਨਹੀਂ ਹੈ.",
+  "ender.storage.document_protection_failed": "ਪ੍ਰੋਵੇਟਿਵ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.",
+  "ender.storage.document_read_failed": "ਟਿੱਪਣੀ ਨੂੰ ਪੜ੍ਹਨ ਕਰ ਸਕਦਾ ਹੈ.",
+  "ender.storage.document_replace_failed": "ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ - ਕਾਪੀਰਾਈਟ",
+  "ender.storage.document_structure_invalid": "ਟਿੱਪਣੀ ਨੂੰ ਇੱਕ ਸਿਸਟਮ ਕਲਾ ਦੇ ਮੁੱਲ ਨੂੰ ਸ਼ਾਮਲ ਕਰਨ ਦੀ ਲੋੜ ਹੈ.",
+  "ender.storage.document_too_deep": "ਟਿੱਪਣੀ ਵਿੱਚ ਬਹੁਤ ਸਾਰੇ ਨਿੱਜੀ ਨਿੱਜੀ ਨਿੱਜੀ ਨਿੱਜੀ ਹੈ.",
+  "ender.storage.document_too_large": "ਟਿੱਪਣੀ ਮੁੱਲ ਦੀ ਮੁੱਲ ਦੀ ਮੁੱਲ ਦੀ ਮੁੱਲ ਦੀ ਮੁੱਲ ਦੀ ਮੁੱਲ ਦੀ ਮੁੱਲ ਦੀ ਮੁੱਲ ਦੀ ਮੁੱਲ ਦੀ ਮੁੱਲ.",
+  "ender.storage.document_unreadable_or_large": "ਟਿੱਪਣੀ ਛੱਡੋ, or exceeds the permitted size.",
+  "ender.storage.document_values_invalid": "ਟਿੱਪਣੀ ਵਿੱਚ ਇੱਕ ਪ੍ਰਬੰਧਿਤ ਕੀਮਤ ਸ਼ਾਮਲ ਹੈ.",
+  "ender.storage.document_write_failed": "ਟਿੱਪਣੀ ਕਾਪੀਰਾਈਟ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ.",
+  "ender.storage.expected_revision_invalid": "ਪ੍ਰਸਿੱਧ ਸਰਟੀਫਿਕੇਟ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ ਪ੍ਰਸਿੱਧ",
+  "ender.storage.yaml_document_count_invalid": "ਇੱਕ YAML ਸਰਟੀਫਿਕੇਟ ਦੀ ਲੋੜ ਹੈ.",
+  "ender.storage.yaml_document_invalid": "YAML ਸਰਟੀਫਿਕੇਟ ਨਹੀ ਹੈ.",
+  "ender.storage.yaml_policy_invalid": "YAML decoder ਦੀ ਲੋੜ ਦੀ ਸੁਰੱਖਿਅਤ ਪ੍ਰਬੰਧਨ ਦੀ ਲੋੜ ਨੂੰ ਪੂਰਾ ਨਹੀਂ ਹੈ.",
+  "ender.storage.yaml_unavailable": "YAML ਸਰਟੀਫਿਕੇਟ ਦੀ ਸੁਰੱਖਿਅਤ ਉਪਲਬਧ ਨਹੀਂ ਹੈ.",
+  "ender.storage.yaml_value_incompatible": "YAML ਫਾਰਮ ਨੂੰ ਟੈਸਟ ਵਿੱਚ ਇੱਕ ਕੀਮਤ ਨੂੰ ਰੱਖਣ ਨਹੀਂ ਕਰ ਸਕਦਾ ਹੈ.",
+  "ender.storage.yaml_write_invalid": "ਟਿੱਪਣੀ ਨੂੰ YAML ਦੇ ਤੌਰ ਤੇ ਕੋਡ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ."
+}

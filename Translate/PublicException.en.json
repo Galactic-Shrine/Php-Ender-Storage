@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "The connection does not meet the document storage requirements.",
+  "ender.storage.directory_unavailable": "The document storage location is unavailable.",
+  "ender.storage.document_key_invalid": "The document identifier is invalid.",
+  "ender.storage.document_lock_failed": "The document could not be reserved for writing.",
+  "ender.storage.document_path_invalid": "The document location is not allowed.",
+  "ender.storage.document_protection_failed": "The document could not be protected.",
+  "ender.storage.document_read_failed": "The document could not be read.",
+  "ender.storage.document_replace_failed": "The saved document could not be replaced.",
+  "ender.storage.document_structure_invalid": "The document must contain a structured collection of values.",
+  "ender.storage.document_too_deep": "The document contains too many levels of nesting.",
+  "ender.storage.document_too_large": "The document exceeds the allowed size.",
+  "ender.storage.document_unreadable_or_large": "The document is unreadable or exceeds the allowed size.",
+  "ender.storage.document_values_invalid": "The document contains an unsupported value.",
+  "ender.storage.document_write_failed": "The document could not be written.",
+  "ender.storage.expected_revision_invalid": "The expected document revision is invalid.",
+  "ender.storage.yaml_document_count_invalid": "Exactly one YAML document is required.",
+  "ender.storage.yaml_document_invalid": "The YAML document is invalid.",
+  "ender.storage.yaml_policy_invalid": "The YAML decoder does not meet the required security policy.",
+  "ender.storage.yaml_unavailable": "YAML document storage is unavailable.",
+  "ender.storage.yaml_value_incompatible": "The YAML format cannot preserve a value in the document.",
+  "ender.storage.yaml_write_invalid": "The document cannot be encoded as YAML."
+}

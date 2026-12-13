@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi",
+  "ender.storage.directory_unavailable": "lokushisa lokushisa lokushisa lokushisa lokushisa lokushisa.",
+  "ender.storage.document_key_invalid": "Umhlahlandlela lokukhipha.",
+  "ender.storage.document_lock_failed": "Kuhlolwe kulungile nge-FSU.",
+  "ender.storage.document_path_invalid": "lokukhipha lokukhipha lokukhipha lokukhipha.",
+  "ender.storage.document_protection_failed": "Kuhlolwe kulungile nge-dokument.",
+  "ender.storage.document_read_failed": "Kuhlolwe kulungile nge-document.",
+  "ender.storage.document_replace_failed": "Kuhlolwe kulungile nge-FSU.",
+  "ender.storage.document_structure_invalid": "Kuhlolwe kulungile nge-FSv.",
+  "ender.storage.document_too_deep": "Kuhlolwe kulungile nge-FSv.",
+  "ender.storage.document_too_large": "Umhlahlandlela umhlahlandlela umhlahlandlela",
+  "ender.storage.document_unreadable_or_large": "Ibhizinisi isikhumba noma isikhumba isikhumba isikhumba.",
+  "ender.storage.document_values_invalid": "Kuhlolwe kulungile nge-FSv.",
+  "ender.storage.document_write_failed": "Kuhlolwe kulungile nge-dokument.",
+  "ender.storage.expected_revision_invalid": "Ukubonisa imikhiqizo Letihlobene.",
+  "ender.storage.yaml_document_count_invalid": "Ngena ngemvume nge-YAML.",
+  "ender.storage.yaml_document_invalid": "I-YAML isikhwama isikhwama.",
+  "ender.storage.yaml_policy_invalid": "I-YAML decoder ayikwazi ukunakekelwa kwe-Safety Policy ye-YAML.",
+  "ender.storage.yaml_unavailable": "YAML isikhumba isikhumba isikhumba isikhumba.",
+  "ender.storage.yaml_value_incompatible": "Ngena ngemvume ku-YAML ayikeza ku-Dokument.",
+  "ender.storage.yaml_write_invalid": "Kuhlolwe kulungile nge-YAML."
+}

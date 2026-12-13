@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">La conexión no cumple los requisitos de almacenamiento de documentos.</text>
+  <text key="ender.storage.directory_unavailable">La ubicación de almacenamiento de documentos no está disponible.</text>
+  <text key="ender.storage.document_key_invalid">El identificador de documentos es inválido.</text>
+  <text key="ender.storage.document_lock_failed">El documento no podía reservarse para escribir.</text>
+  <text key="ender.storage.document_path_invalid">La ubicación del documento no está permitida.</text>
+  <text key="ender.storage.document_protection_failed">El documento no puede ser protegido.</text>
+  <text key="ender.storage.document_read_failed">El documento no puede leerse.</text>
+  <text key="ender.storage.document_replace_failed">El documento guardado no puede ser reemplazado.</text>
+  <text key="ender.storage.document_structure_invalid">El documento debe contener una colección estructurada de valores.</text>
+  <text key="ender.storage.document_too_deep">El documento contiene demasiados niveles de anidación.</text>
+  <text key="ender.storage.document_too_large">El documento supera el tamaño permitido.</text>
+  <text key="ender.storage.document_unreadable_or_large">El documento no es legible o excede el tamaño permitido.</text>
+  <text key="ender.storage.document_values_invalid">El documento contiene un valor no soportado.</text>
+  <text key="ender.storage.document_write_failed">El documento no puede ser escrito.</text>
+  <text key="ender.storage.expected_revision_invalid">La revisión prevista de los documentos es nula.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Se requiere exactamente un documento de YAML.</text>
+  <text key="ender.storage.yaml_document_invalid">El documento YAML es inválido.</text>
+  <text key="ender.storage.yaml_policy_invalid">El decodificador YAML no cumple con la política de seguridad necesaria.</text>
+  <text key="ender.storage.yaml_unavailable">El almacenamiento de documentos YAML no está disponible.</text>
+  <text key="ender.storage.yaml_value_incompatible">El formato YAML no puede preservar un valor en el documento.</text>
+  <text key="ender.storage.yaml_write_invalid">El documento no puede ser codificado como YAML.</text>
+</translations>

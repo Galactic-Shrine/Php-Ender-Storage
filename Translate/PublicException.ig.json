@@ -1,0 +1,21 @@
+{
+  "ender.storage.connection_policy_invalid": "The njikọ na-eme ka ọ bụrụ na ị na-eme ka ọ bụrụ na ị na-eme ka ọ bụrụ na ị na-eme ka ọ bụrụ na ị na-eme ka ọ bụrụ.",
+  "ender.storage.directory_unavailable": "The document storage site bụghị na-akpọ.",
+  "ender.storage.document_key_invalid": "The document identifier bụ na-anọgide.",
+  "ender.storage.document_lock_failed": "The document could not be reserved for scripture. - Ọ bụghị ihe ọ bụla na-enye ihe ọ bụla.",
+  "ender.storage.document_path_invalid": "Ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ.",
+  "ender.storage.document_protection_failed": "Ọ bụrụ na ihe ọ bụla na-enye ihe ọ bụla, ọ bụrụ na ihe ọ bụla na-enye ihe ọ bụla na-enye ihe ọ bụla.",
+  "ender.storage.document_read_failed": "N'ihi na ihe ọ bụla na-enye ihe ọ bụla na-enye ihe ọ bụla.",
+  "ender.storage.document_replace_failed": "N'ihi na ọ bụrụ na ọ na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.",
+  "ender.storage.document_structure_invalid": "The document must contain a structured collection of values. - The document must contain a structured collection of values. - The document must contain a structured collection of values.",
+  "ender.storage.document_too_deep": "The document contains too many n'ime n'ime n'ime.",
+  "ender.storage.document_too_large": "The document exceeds the permissible size. - The document exceeds the permissible size.",
+  "ender.storage.document_unreadable_or_large": "The document is unreadable or exceeds the permissible size. - The document is unreadable or exceeds the permissible size. - The document is unreadable or exceeds the permissible size. - The document is unreadable or exceeds the permissible size.",
+  "ender.storage.document_values_invalid": "The document contains a unsupported value. - The document contains a unsupported value. - The document contains a unsupported value. - The document contains a unsupported value.",
+  "ender.storage.document_write_failed": "N'ihi na ihe ọ bụla na-enye ihe ọ bụla na-enye ihe ọ bụla.",
+  "ender.storage.expected_revision_invalid": "Ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ na ọ bụrụ.",
+  "ender.storage.yaml_document_count_invalid": "Ọ bụrụ na ị na-ekwu ọ bụla YAML akwụkwọ.",
+  "ender.storage.yaml_document_invalid": "The YAML akụkụ bụ ọgwụgwụ.",
+  "ender.storage.yaml_policy_invalid": "The YAML decoder na-akpọ na-akpọ na-akpọ na-akpọ na-akpọ na-akpọ.",
+  "ender.storage.yaml_unavailable": "YAML akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara akara."
+}

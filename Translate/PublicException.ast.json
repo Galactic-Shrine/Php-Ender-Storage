@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "La conexión nun cumple los requisitos de almacenamientu de documentos.",
+  "ender.storage.directory_unavailable": "La llocalidá de almacenamientu del documentu nun ye disponible.",
+  "ender.storage.document_key_invalid": "L'identificador del documentu ye invalida.",
+  "ender.storage.document_lock_failed": "El documentu nun podía ser reserváu pa escribir.",
+  "ender.storage.document_path_invalid": "La llocalidá del documentu nun ye autorizada.",
+  "ender.storage.document_protection_failed": "El documentu nun podía ser protexíu.",
+  "ender.storage.document_read_failed": "El documentu nun se podía leer.",
+  "ender.storage.document_replace_failed": "El documentu salváu nun pudo ser sustituyíu.",
+  "ender.storage.document_structure_invalid": "El documentu tien de contener una colección estructurada de valores.",
+  "ender.storage.document_too_deep": "El documentu contién demasiáu niveles de nesting.",
+  "ender.storage.document_too_large": "El documentu supera'l tamañu permisu.",
+  "ender.storage.document_unreadable_or_large": "El documentu ye incapaz de leer o supera'l tamañu permisu.",
+  "ender.storage.document_values_invalid": "El documentu contién un valor non soportáu.",
+  "ender.storage.document_write_failed": "El documentu nun podía ser escritu.",
+  "ender.storage.expected_revision_invalid": "La revisión previa del documentu ye invalida.",
+  "ender.storage.yaml_document_count_invalid": "Ye necesariu un documentu YAML.",
+  "ender.storage.yaml_document_invalid": "El documentu YAML ye invalida.",
+  "ender.storage.yaml_policy_invalid": "El decoder YAML nun cumple la política de seguridá necesaria.",
+  "ender.storage.yaml_unavailable": "El almacenamientu de documentos YAML nun ye accesible.",
+  "ender.storage.yaml_value_incompatible": "El formatu YAML nun puede conservar un valor nel documentu.",
+  "ender.storage.yaml_write_invalid": "El documentu nun puede ser codificáu como YAML."
+}

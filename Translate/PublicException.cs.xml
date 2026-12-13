@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Spojení nesplňuje požadavky na uchovávání dokumentů.</text>
+  <text key="ender.storage.directory_unavailable">Místo uložení dokumentu není k dispozici.</text>
+  <text key="ender.storage.document_key_invalid">Identifikátor dokumentu je neplatný.</text>
+  <text key="ender.storage.document_lock_failed">Dokument nemohl být vyhrazen pro psaní.</text>
+  <text key="ender.storage.document_path_invalid">Umístění dokumentu není povoleno.</text>
+  <text key="ender.storage.document_protection_failed">Dokument nemohl být chráněn.</text>
+  <text key="ender.storage.document_read_failed">Dokument nelze přečíst.</text>
+  <text key="ender.storage.document_replace_failed">Uložený dokument nemohl být nahrazen.</text>
+  <text key="ender.storage.document_structure_invalid">Dokument musí obsahovat strukturovaný soubor hodnot.</text>
+  <text key="ender.storage.document_too_deep">Dokument obsahuje příliš mnoho úrovní hnízda.</text>
+  <text key="ender.storage.document_too_large">Dokument překračuje povolenou velikost.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokument je nečitelný nebo překračuje povolenou velikost.</text>
+  <text key="ender.storage.document_values_invalid">Dokument obsahuje nepodporovanou hodnotu.</text>
+  <text key="ender.storage.document_write_failed">Dokument nemohl být napsán.</text>
+  <text key="ender.storage.expected_revision_invalid">Očekávaná revize dokumentu je neplatná.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Přesně jeden YAML dokument je vyžadován.</text>
+  <text key="ender.storage.yaml_document_invalid">YAML dokument je neplatný.</text>
+  <text key="ender.storage.yaml_policy_invalid">Dekodér YAML nesplňuje požadovanou bezpečnostní politiku.</text>
+  <text key="ender.storage.yaml_unavailable">Uložení dokumentu YAML není k dispozici.</text>
+  <text key="ender.storage.yaml_value_incompatible">Formát YAML nemůže zachovat hodnotu v dokumentu.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokument nelze kódovat jako YAML.</text>
+</translations>

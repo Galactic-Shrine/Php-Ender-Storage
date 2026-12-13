@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Poveznica ne ispunjava zahtjeve za skladištenje dokumenata.",
+  "ender.storage.directory_unavailable": "Mjesto skladištenja dokumenata nije dostupno.",
+  "ender.storage.document_key_invalid": "Identifikacijski dokument je nevažeći.",
+  "ender.storage.document_lock_failed": "Dokumenti se ne mogu rezervirati za pisanje.",
+  "ender.storage.document_path_invalid": "Lokacija dokumenata nije dopuštena.",
+  "ender.storage.document_protection_failed": "Dokumenti nisu mogli biti zaštićeni.",
+  "ender.storage.document_read_failed": "Dokumentacija se nije mogla pročitati.",
+  "ender.storage.document_replace_failed": "Sačuvani dokument se ne može zamijeniti.",
+  "ender.storage.document_structure_invalid": "Dokument mora sadržavati strukturiranu zbirku vrijednosti.",
+  "ender.storage.document_too_deep": "Dokument sadrži previše razina nestanja.",
+  "ender.storage.document_too_large": "Dokumenti prelaze dopuštenu veličinu.",
+  "ender.storage.document_unreadable_or_large": "Dokumenti nisu čitljivi ili prelaze dopuštenu veličinu.",
+  "ender.storage.document_values_invalid": "Dokument sadrži nepodrženu vrijednost.",
+  "ender.storage.document_write_failed": "Dokumentacija se nije mogla napisati.",
+  "ender.storage.expected_revision_invalid": "Očekivana revizija dokumenta je nevažeća.",
+  "ender.storage.yaml_document_count_invalid": "Potrebno je samo jedan YAML dokument.",
+  "ender.storage.yaml_document_invalid": "Dokumentacija YAML-a je nevažeća.",
+  "ender.storage.yaml_policy_invalid": "Decoder YAML ne ispunjava potrebnu sigurnosnu politiku.",
+  "ender.storage.yaml_unavailable": "Skladištenje YAML dokumenta nije dostupno.",
+  "ender.storage.yaml_value_incompatible": "Format YAML ne može sačuvati vrijednost u dokumentu.",
+  "ender.storage.yaml_write_invalid": "Dokumenti se ne mogu kodirati kao YAML."
+}

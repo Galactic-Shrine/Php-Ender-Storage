@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Koneksi tidak memenuhi kebutuhan penyimpanan dokumen.</text>
+  <text key="ender.storage.directory_unavailable">Lokasi penyimpanan dokumen tidak tersedia.</text>
+  <text key="ender.storage.document_key_invalid">Identifier dokumen tidak valid.</text>
+  <text key="ender.storage.document_lock_failed">Dokumen tidak dapat dipesan untuk menulis.</text>
+  <text key="ender.storage.document_path_invalid">Lokasi dokumen tidak diperbolehkan.</text>
+  <text key="ender.storage.document_protection_failed">Dokumen tidak dapat dilindungi.</text>
+  <text key="ender.storage.document_read_failed">Dokumen tidak dapat dibaca.</text>
+  <text key="ender.storage.document_replace_failed">Dokumen yang disimpan tidak dapat diganti.</text>
+  <text key="ender.storage.document_structure_invalid">Dokumen harus berisi koleksi nilai yang terstruktur.</text>
+  <text key="ender.storage.document_too_deep">Dokumen berisi terlalu banyak tingkat bersarang.</text>
+  <text key="ender.storage.document_too_large">Dokumen melebihi ukuran yang diijinkan.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokumen tidak dapat dibaca atau melebihi ukuran yang diijinkan.</text>
+  <text key="ender.storage.document_values_invalid">Dokumen ini berisi nilai yang tidak didukung.</text>
+  <text key="ender.storage.document_write_failed">Dokumen tidak dapat ditulis.</text>
+  <text key="ender.storage.expected_revision_invalid">Revisi dokumen yang diharapkan tidak valid.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Tepat satu dokumen YAML diperlukan.</text>
+  <text key="ender.storage.yaml_document_invalid">Dokumen YAML tidak valid.</text>
+  <text key="ender.storage.yaml_policy_invalid">Dekoder YAML tidak memenuhi kebijakan keamanan yang diperlukan.</text>
+  <text key="ender.storage.yaml_unavailable">Penyimpanan dokumen YAML tidak tersedia.</text>
+  <text key="ender.storage.yaml_value_incompatible">Format YAML tidak dapat menyimpan nilai dalam dokumen.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumen tidak dapat dikodekan sebagai YAML.</text>
+</translations>

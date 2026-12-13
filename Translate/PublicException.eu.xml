@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Konexioak ez ditu dokumentuen biltegi-beharrak betetzen.</text>
+  <text key="ender.storage.directory_unavailable">Dokumentuen biltegiaren kokalekua ez dago erabilgarri.</text>
+  <text key="ender.storage.document_key_invalid">Dokumentuaren identifikatzailea ez da baliozkoa.</text>
+  <text key="ender.storage.document_lock_failed">Dokumentua ezin izan da idazteko gorde.</text>
+  <text key="ender.storage.document_path_invalid">Dokumentuaren kokalekua ez dago baimenduta.</text>
+  <text key="ender.storage.document_protection_failed">Ezin izan da dokumentua babestu.</text>
+  <text key="ender.storage.document_read_failed">Ezin izan da dokumentua irakurri.</text>
+  <text key="ender.storage.document_replace_failed">Gordetako dokumentua ezin izan da ordeztu.</text>
+  <text key="ender.storage.document_structure_invalid">Dokumentuak balio-bilduma egituratu bat eduki behar du.</text>
+  <text key="ender.storage.document_too_deep">Dokumentuak habia egiteko maila gehiegi ditu.</text>
+  <text key="ender.storage.document_too_large">Dokumentuak baimendutako tamaina gainditzen du.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokumentua irakurtezina da edo baimendutako tamaina gainditzen du.</text>
+  <text key="ender.storage.document_values_invalid">Dokumentuak onartzen ez den balio bat dauka.</text>
+  <text key="ender.storage.document_write_failed">Ezin izan da dokumentua idatzi.</text>
+  <text key="ender.storage.expected_revision_invalid">Espero den dokumentuaren berrikuspena ez da baliozkoa.</text>
+  <text key="ender.storage.yaml_document_count_invalid">YAML dokumentu bat behar da.</text>
+  <text key="ender.storage.yaml_document_invalid">YAML dokumentua ez da baliozkoa.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML deskodetzaileak ez du beharrezko segurtasun-politika betetzen.</text>
+  <text key="ender.storage.yaml_unavailable">YAML dokumentuen biltegia ez dago eskuragarri.</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML formatuak ezin du dokumentuaren balio bat gorde.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumentua ezin da YAML gisa kodetu.</text>
+</translations>

@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "La connessione non soddisfa i requisiti di archiviazione dei documenti.",
+  "ender.storage.directory_unavailable": "La posizione di archiviazione del documento non è disponibile.",
+  "ender.storage.document_key_invalid": "L'identificatore del documento non è valido.",
+  "ender.storage.document_lock_failed": "Il documento non poteva essere riservato per la scrittura.",
+  "ender.storage.document_path_invalid": "La posizione del documento non è consentita.",
+  "ender.storage.document_protection_failed": "Il documento non poteva essere protetto.",
+  "ender.storage.document_read_failed": "Il documento non poteva essere letto.",
+  "ender.storage.document_replace_failed": "Il documento salvato non poteva essere sostituito.",
+  "ender.storage.document_structure_invalid": "Il documento deve contenere una raccolta strutturata di valori.",
+  "ender.storage.document_too_deep": "Il documento contiene troppi livelli di nidificazione.",
+  "ender.storage.document_too_large": "Il documento supera le dimensioni consentite.",
+  "ender.storage.document_unreadable_or_large": "Il documento è illeggibile o supera le dimensioni consentite.",
+  "ender.storage.document_values_invalid": "Il documento contiene un valore non supportato.",
+  "ender.storage.document_write_failed": "Il documento non poteva essere scritto.",
+  "ender.storage.expected_revision_invalid": "La revisione dei documenti prevista non è valida.",
+  "ender.storage.yaml_document_count_invalid": "Esattamente un documento YAML è richiesto.",
+  "ender.storage.yaml_document_invalid": "Il documento YAML non è valido.",
+  "ender.storage.yaml_policy_invalid": "Il decoder YAML non soddisfa la politica di sicurezza richiesta.",
+  "ender.storage.yaml_unavailable": "L'archiviazione di documenti YAML non è disponibile.",
+  "ender.storage.yaml_value_incompatible": "Il formato YAML non può conservare un valore nel documento.",
+  "ender.storage.yaml_write_invalid": "Il documento non può essere codificato come YAML."
+}

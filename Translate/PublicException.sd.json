@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "ان کي سند جي ذخیره ڪرڻ جي ضرورت جي مطابق نه آهي.",
+  "ender.storage.directory_unavailable": "سند جي ذخير ڪرڻ جي موقعي دستیاب نه آهي.",
+  "ender.storage.document_key_invalid": "سند جي شناخت ناممکن آهي.",
+  "ender.storage.document_lock_failed": "هن ڪتاب کي لکيل لاءِ محفوظ نه ڪيو وڃي.",
+  "ender.storage.document_path_invalid": "سند جي موقعي اجازت نه آهي.",
+  "ender.storage.document_protection_failed": "سند محفوظ نه ڪيو وڃي.",
+  "ender.storage.document_read_failed": "هن ڪتاب پڙهي نه ڪيو.",
+  "ender.storage.document_replace_failed": "ان کي محفوظ ڪيو ويو آهي ته ان کي بدلو نه ڪيو ويندو آهي.",
+  "ender.storage.document_structure_invalid": "سند ۾ قيمت جي هڪ منظم مجموعي شامل ہونا چاہئے.",
+  "ender.storage.document_too_deep": "هن ڪتاب ۾ ڪيترائي درجي شامل آهن.",
+  "ender.storage.document_too_large": "سند مجاز حجم کان وڌيڪ آهي.",
+  "ender.storage.document_unreadable_or_large": "سند پڙهي نه آهي يا مجاز حجم کان وڌيڪ آهي.",
+  "ender.storage.document_values_invalid": "هن ڪتاب ۾ هڪ غير مدعوم قيمت آهي.",
+  "ender.storage.document_write_failed": "اهو دستاویز لکيل نه ٿيو.",
+  "ender.storage.expected_revision_invalid": "انتظار ڪندڙ سند جي تجهيز ناممکن آهي.",
+  "ender.storage.yaml_document_count_invalid": "هڪ YAML سند لازم آهي.",
+  "ender.storage.yaml_document_invalid": "YAML سند ڪوڙ آهي.",
+  "ender.storage.yaml_policy_invalid": "YAML ڈکوډر مطلوب امن پالیسی جي مطابق نه آهي.",
+  "ender.storage.yaml_unavailable": "YAML سند جي ذخير نه آهي.",
+  "ender.storage.yaml_value_incompatible": "YAML فارميٹ سند ۾ هڪ معیار محفوظ نه ڪري ٿو.",
+  "ender.storage.yaml_write_invalid": "سند کي YAML جي طور تي رمز نه ڪيو وڃي."
+}

@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Koneksiya bilan dokumantlar kaymazlar ko‘yadi.",
+  "ender.storage.directory_unavailable": "Dokumentiya depolama lokaliziyiz.",
+  "ender.storage.document_key_invalid": "Dokumenti identifikatari ni valib.",
+  "ender.storage.document_lock_failed": "Dokumenti bilan yazılmaydı.",
+  "ender.storage.document_path_invalid": "Dokumenti bilan lokalizasyon olmasan.",
+  "ender.storage.document_protection_failed": "Dokumenti koruyamazdi.",
+  "ender.storage.document_read_failed": "Dokument o‘yadi ko‘yadi.",
+  "ender.storage.document_replace_failed": "Dokumenti bilan qaytadi qaytadi qaytadi qaytadi.",
+  "ender.storage.document_structure_invalid": "Dokumenti bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.",
+  "ender.storage.document_too_deep": "Dokumenti bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.",
+  "ender.storage.document_too_large": "Dokumenti o‘zʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻzʻz.",
+  "ender.storage.document_unreadable_or_large": "Dokument o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o'qiz o",
+  "ender.storage.document_values_invalid": "Dokumenti o‘yadi o‘yadi o‘yadi o‘yadi o‘yadi.",
+  "ender.storage.document_write_failed": "Dokument o‘yadi ko‘yadi.",
+  "ender.storage.expected_revision_invalid": "Dokumenti bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.",
+  "ender.storage.yaml_document_count_invalid": "Bir YAML dokumentni qaytadi.",
+  "ender.storage.yaml_document_invalid": "YAML dokument o‘yadi.",
+  "ender.storage.yaml_policy_invalid": "YAML decoder ko‘ziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziziz",
+  "ender.storage.yaml_unavailable": "YAML document stocking o‘zadi.",
+  "ender.storage.yaml_value_incompatible": "YAML format bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.",
+  "ender.storage.yaml_write_invalid": "Dokumenti YAML olarak kodanmaz."
+}

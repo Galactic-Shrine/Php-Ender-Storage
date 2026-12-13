@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Əlaqə sənəd saxlama tələbləri ilə tanış deyil.",
+  "ender.storage.directory_unavailable": "səhifə saxlama yeri mövcuddur.",
+  "ender.storage.document_key_invalid": "nümunikasiyası qeyd edir.",
+  "ender.storage.document_lock_failed": "Qeyd yazı üçün qəbul oluna bilər.",
+  "ender.storage.document_path_invalid": "səhifə yeri qeydiyyatdan keçmir.",
+  "ender.storage.document_protection_failed": "Şəkildə məsləhət oluna bilər.",
+  "ender.storage.document_read_failed": "Qeyd ola bilər.",
+  "ender.storage.document_replace_failed": "Qeyd olunan səhifə dəyişməyə bilər.",
+  "ender.storage.document_structure_invalid": "Qeyd qiymətlərinin strukturu olmalıdır.",
+  "ender.storage.document_too_deep": "səhifə nesting çox səviyyəsi daxildir.",
+  "ender.storage.document_too_large": "səhifə göstərilən ölçüdən çoxdur.",
+  "ender.storage.document_unreadable_or_large": "Şəkil qeyd olunmuş və ya xüsusi ölçüdən çoxdur.",
+  "ender.storage.document_values_invalid": "səhifə dəstəkləndirilmiş qiymət daxildir.",
+  "ender.storage.document_write_failed": "Şəkil yazılı ola bilər.",
+  "ender.storage.expected_revision_invalid": "gözlənmiş səhifə reaksiyası mövcuddur.",
+  "ender.storage.yaml_document_count_invalid": "Tam bir YAML məlumat lazımdır.",
+  "ender.storage.yaml_document_invalid": "YAML səhifəsizdir.",
+  "ender.storage.yaml_policy_invalid": "YAML decoder lazımi təhlükəsizlik siyasəti ilə görüşməz.",
+  "ender.storage.yaml_unavailable": "YAML səhifə saxlanılır.",
+  "ender.storage.yaml_value_incompatible": "YAML formatı səhifə bir dəyəri qədər saxlayır.",
+  "ender.storage.yaml_write_invalid": "Dokumenta YAML olarak kodlanamaz."
+}

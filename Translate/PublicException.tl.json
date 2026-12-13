@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Hindi natutugunan ng koneksyon ang mga kahilingan sa pag - iimbak ng dokumento.",
+  "ender.storage.directory_unavailable": "Walang dokumentong mapag - iimbakan.",
+  "ender.storage.document_key_invalid": "Ang dokumentong identifier ay walang bisa.",
+  "ender.storage.document_lock_failed": "Ang dokumento ay hindi maaaring ireserba para sa pagsulat.",
+  "ender.storage.document_path_invalid": "Hindi pinahihintulutan ang lokasyon ng dokumento.",
+  "ender.storage.document_protection_failed": "Hindi maipagsasanggalang ang dokumento.",
+  "ender.storage.document_read_failed": "Hindi mabasa ang dokumento.",
+  "ender.storage.document_replace_failed": "Ang naligtas na dokumento ay hindi maaaring palitan.",
+  "ender.storage.document_structure_invalid": "Ang dokumento ay dapat na naglalaman ng isang organisadong koleksiyon ng mga pamantayan.",
+  "ender.storage.document_too_deep": "Ang dokumento ay naglalaman ng napakaraming antas ng pangingitlog.",
+  "ender.storage.document_too_large": "Ang dokumento ay nakahihigit sa ipinahihintulot na laki.",
+  "ender.storage.document_unreadable_or_large": "Ang dokumento ay hindi mabasa o nahigitan ang ipinahihintulot na laki.",
+  "ender.storage.document_values_invalid": "Ang dokumento ay naglalaman ng di - matututulang halaga.",
+  "ender.storage.document_write_failed": "Hindi maaaring isulat ang dokumento.",
+  "ender.storage.expected_revision_invalid": "Ang inaasahang rebisyon ng dokumento ay walang bisa.",
+  "ender.storage.yaml_document_count_invalid": "Kailangan ang eksaktong isang dokumento ng YAML.",
+  "ender.storage.yaml_document_invalid": "Ang dokumento ng YAML ay walang bisa.",
+  "ender.storage.yaml_policy_invalid": "Hindi natutugunan ng YAML decoder ang kinakailangang patakarang panseguridad.",
+  "ender.storage.yaml_unavailable": "WALA nang nakatagong dokumento sa YAML.",
+  "ender.storage.yaml_value_incompatible": "Ang format ng YAML ay hindi makapag - iingat ng halaga sa dokumento.",
+  "ender.storage.yaml_write_invalid": "Ang dokumento ay hindi maaaring italaga bilang HAML."
+}

@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Savienojums neatbilst dokumentu glabāšanas prasībām.",
+  "ender.storage.directory_unavailable": "Dokumentu glabāšanas vieta nav pieejama.",
+  "ender.storage.document_key_invalid": "Dokumenta identifikators nav derīgs.",
+  "ender.storage.document_lock_failed": "Dokumentu nevarēja rezervēt rakstīšanai.",
+  "ender.storage.document_path_invalid": "Dokumenta atrašanās vieta nav atļauta.",
+  "ender.storage.document_protection_failed": "Šo dokumentu neizdevās aizsargāt.",
+  "ender.storage.document_read_failed": "Dokumentu neizdevās nolasīt.",
+  "ender.storage.document_replace_failed": "Saglabāto dokumentu neizdevās nomainīt.",
+  "ender.storage.document_structure_invalid": "Dokumentam jāsatur strukturēts vērtību krājums.",
+  "ender.storage.document_too_deep": "Dokumentā ir pārāk daudz ligzdošanas līmeņu.",
+  "ender.storage.document_too_large": "Dokumenta apjoms pārsniedz atļauto.",
+  "ender.storage.document_unreadable_or_large": "Dokuments ir nelasāms vai pārsniedz atļauto izmēru.",
+  "ender.storage.document_values_invalid": "Dokuments satur neatbalstītu vērtību.",
+  "ender.storage.document_write_failed": "Dokumentu neizdevās ierakstīt.",
+  "ender.storage.expected_revision_invalid": "Gaidāmā dokumenta pārskatīšana nav derīga.",
+  "ender.storage.yaml_document_count_invalid": "Tieši viens YAML dokuments ir nepieciešams.",
+  "ender.storage.yaml_document_invalid": "YAML dokuments nav derīgs.",
+  "ender.storage.yaml_policy_invalid": "YAML dekodētājs neatbilst nepieciešamajai drošības politikai.",
+  "ender.storage.yaml_unavailable": "YAML dokumentu glabāšana nav pieejama.",
+  "ender.storage.yaml_value_incompatible": "YAML formāts nevar saglabāt vērtību dokumentā.",
+  "ender.storage.yaml_write_invalid": "Dokumentu nevar kodēt kā YAML."
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Lidhja nuk përmbush kërkesat për ruajtjen e dokumentit.</text>
+  <text key="ender.storage.directory_unavailable">Pozicioni i ruajtjes së dokumentit nuk është në dispozicion.</text>
+  <text key="ender.storage.document_key_invalid">Identifikuesi i dokumentit është i pavlefshëm.</text>
+  <text key="ender.storage.document_lock_failed">Dokumenti nuk mund të rezervohet për shkrim.</text>
+  <text key="ender.storage.document_path_invalid">Pozicioni i dokumentit nuk lejohet.</text>
+  <text key="ender.storage.document_protection_failed">Dokumenti nuk mund të mbrohet.</text>
+  <text key="ender.storage.document_read_failed">Dokumenti nuk mund të lexohet.</text>
+  <text key="ender.storage.document_replace_failed">Dokumenti i ruajtur nuk mund të zëvendësohet.</text>
+  <text key="ender.storage.document_structure_invalid">Dokumenti duhet të përmbajë një koleksion vlerash të strukturuara.</text>
+  <text key="ender.storage.document_too_deep">Dokumenti përmban shumë nivele të folesë.</text>
+  <text key="ender.storage.document_too_large">Dokumenti tejkaloi madhësinë e lejuar.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokumenti është i palexueshëm ose tejkaloi madhësinë e lejuar.</text>
+  <text key="ender.storage.document_values_invalid">Dokumenti përmban një vlerë të pasuportuar.</text>
+  <text key="ender.storage.document_write_failed">Dokumenti nuk mund të shkruhet.</text>
+  <text key="ender.storage.expected_revision_invalid">Ndryshimi i pritur i dokumentit është i pavlefshëm.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Nevoitet pikërisht një dokument YAML.</text>
+  <text key="ender.storage.yaml_document_invalid">Dokumenti YAML është i pavlefshëm.</text>
+  <text key="ender.storage.yaml_policy_invalid">Dekoduesi YAML nuk përmbush politikën e kërkuar të sigurisë.</text>
+  <text key="ender.storage.yaml_unavailable">Arkivi i dokumenteve YAML nuk është në dispozicion.</text>
+  <text key="ender.storage.yaml_value_incompatible">Formati YAML nuk mund të ruajë një vlerë në dokument.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumenti nuk mund të kodohet si YAML.</text>
+</translations>

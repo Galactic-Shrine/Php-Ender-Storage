@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Hluturinn uppfyllir ekki skýrslum um lagring.",
+  "ender.storage.directory_unavailable": "Hugbúnaðarkjöldin er ekki í boði.",
+  "ender.storage.document_key_invalid": "Skrifinn er óþekkt.",
+  "ender.storage.document_lock_failed": "Dokumentin gæti ekki verið bjargað til að skrifa.",
+  "ender.storage.document_path_invalid": "Leikstæðin er ekki leyft.",
+  "ender.storage.document_protection_failed": "Dokumentin gæti ekki verið vernd.",
+  "ender.storage.document_read_failed": "Dokumentin gæti ekki lesið.",
+  "ender.storage.document_replace_failed": "Sjálfstæðin var ekki hægt að skipta um.",
+  "ender.storage.document_structure_invalid": "Hugmyndin verður að innihalda uppbyggð samsetningu verð.",
+  "ender.storage.document_too_deep": "Myndin inniheldur of mörg stig af neytingu.",
+  "ender.storage.document_too_large": "Skýrsluna er meira en leyfað stærð.",
+  "ender.storage.document_unreadable_or_large": "Dokumentin er óreiðanleg eða er ofanlegur við leyfað stærð.",
+  "ender.storage.document_values_invalid": "Myndin hefur óþekkt verð.",
+  "ender.storage.document_write_failed": "Dokumentin gæti ekki verið skrifað.",
+  "ender.storage.expected_revision_invalid": "Áætlað endurskoðun er óþekkt.",
+  "ender.storage.yaml_document_count_invalid": "Það er nauðsynlegt eitt YAML-dokument.",
+  "ender.storage.yaml_document_invalid": "YAML-dokumentin er óþekkt.",
+  "ender.storage.yaml_policy_invalid": "YAML dekóður uppfyllir ekki viðeigandi öryggisreglur.",
+  "ender.storage.yaml_unavailable": "YAML skjölin lagring er ekki til staðar.",
+  "ender.storage.yaml_value_incompatible": "YAML formátur getur ekki haldið verð á skjölinu.",
+  "ender.storage.yaml_write_invalid": "Dokumentin er ekki hægt að skrá sem YAML."
+}

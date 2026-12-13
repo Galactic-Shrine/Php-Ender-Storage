@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Η σύνδεση δεν πληροί τις απαιτήσεις αποθήκευσης εγγράφων.</text>
+  <text key="ender.storage.directory_unavailable">Η τοποθεσία αποθήκευσης εγγράφων δεν είναι διαθέσιμη.</text>
+  <text key="ender.storage.document_key_invalid">Το αναγνωριστικό εγγράφου δεν είναι έγκυρο.</text>
+  <text key="ender.storage.document_lock_failed">Το έγγραφο δεν μπορούσε να κρατηθεί για εγγραφή.</text>
+  <text key="ender.storage.document_path_invalid">Η τοποθεσία του εγγράφου δεν επιτρέπεται.</text>
+  <text key="ender.storage.document_protection_failed">Το έγγραφο δεν μπορούσε να προστατευθεί.</text>
+  <text key="ender.storage.document_read_failed">Το έγγραφο δεν ήταν δυνατό να διαβαστεί.</text>
+  <text key="ender.storage.document_replace_failed">Το αποθηκευμένο έγγραφο δεν μπόρεσε να αντικατασταθεί.</text>
+  <text key="ender.storage.document_structure_invalid">Το έγγραφο πρέπει να περιέχει δομημένη συλλογή τιμών.</text>
+  <text key="ender.storage.document_too_deep">Το έγγραφο περιέχει πάρα πολλά επίπεδα φωλιάσματος.</text>
+  <text key="ender.storage.document_too_large">Το έγγραφο υπερβαίνει το επιτρεπόμενο μέγεθος.</text>
+  <text key="ender.storage.document_unreadable_or_large">Το έγγραφο δεν είναι αναγνώσιμο ή υπερβαίνει το επιτρεπόμενο μέγεθος.</text>
+  <text key="ender.storage.document_values_invalid">Το έγγραφο περιέχει μια μη υποστηριζόμενη τιμή.</text>
+  <text key="ender.storage.document_write_failed">Το έγγραφο δεν ήταν δυνατό να γραφτεί.</text>
+  <text key="ender.storage.expected_revision_invalid">Η αναμενόμενη αναθεώρηση του εγγράφου είναι άκυρη.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Απαιτείται ακριβώς ένα έγγραφο YAML.</text>
+  <text key="ender.storage.yaml_document_invalid">Το έγγραφο YAML είναι άκυρο.</text>
+  <text key="ender.storage.yaml_policy_invalid">Ο αποκωδικοποιητής YAML δεν πληροί την απαιτούμενη πολιτική ασφαλείας.</text>
+  <text key="ender.storage.yaml_unavailable">Η αποθήκευση εγγράφων YAML δεν είναι διαθέσιμη.</text>
+  <text key="ender.storage.yaml_value_incompatible">Η μορφή YAML δεν μπορεί να διατηρήσει μια τιμή στο έγγραφο.</text>
+  <text key="ender.storage.yaml_write_invalid">Το έγγραφο δεν μπορεί να κωδικοποιηθεί ως YAML.</text>
+</translations>

@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "接続は、ドキュメントストレージの要件を満たしていません。",
+  "ender.storage.directory_unavailable": "ドキュメントの保存場所は利用できません。",
+  "ender.storage.document_key_invalid": "ドキュメント識別子は無効です。",
+  "ender.storage.document_lock_failed": "文書は、書面で予約できません。",
+  "ender.storage.document_path_invalid": "ドキュメントの場所は許可されていません。",
+  "ender.storage.document_protection_failed": "文書は保護できませんでした。",
+  "ender.storage.document_read_failed": "ドキュメントは読み取れません。",
+  "ender.storage.document_replace_failed": "保存された文書は置換できませんでした。",
+  "ender.storage.document_structure_invalid": "ドキュメントには、値の構成されたコレクションが含まれている必要があります。",
+  "ender.storage.document_too_deep": "文書には、あまりにも多くのレベルのネスティングが含まれています。",
+  "ender.storage.document_too_large": "文書は、許可されたサイズを超える。",
+  "ender.storage.document_unreadable_or_large": "文書は未読、または許可されたサイズを超える。",
+  "ender.storage.document_values_invalid": "ドキュメントにはサポートされていない値が含まれています。",
+  "ender.storage.document_write_failed": "文書は記述できませんでした。",
+  "ender.storage.expected_revision_invalid": "予想される文書の修正は無効です。",
+  "ender.storage.yaml_document_count_invalid": "YAML のドキュメントは 1 つだけ必要です。",
+  "ender.storage.yaml_document_invalid": "YAML 文書は無効です。",
+  "ender.storage.yaml_policy_invalid": "YAMLデコーダーは、必要なセキュリティポリシーを満たしていません。",
+  "ender.storage.yaml_unavailable": "YAML 文書保存は利用できません。",
+  "ender.storage.yaml_value_incompatible": "YAML 形式は、ドキュメント内の値を保存できません。",
+  "ender.storage.yaml_write_invalid": "ドキュメントは YAML としてエンコードすることはできません。"
+}

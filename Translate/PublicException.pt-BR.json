@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "A conexão não atende aos requisitos de armazenamento do documento.",
+  "ender.storage.directory_unavailable": "O local de armazenamento do documento está indisponível.",
+  "ender.storage.document_key_invalid": "O identificador do documento é inválido.",
+  "ender.storage.document_lock_failed": "O documento não podia ser reservado para escrever.",
+  "ender.storage.document_path_invalid": "A localização do documento não é permitida.",
+  "ender.storage.document_protection_failed": "O documento não podia ser protegido.",
+  "ender.storage.document_read_failed": "O documento não podia ser lido.",
+  "ender.storage.document_replace_failed": "O documento salvo não pôde ser substituído.",
+  "ender.storage.document_structure_invalid": "O documento deve conter uma coleção estruturada de valores.",
+  "ender.storage.document_too_deep": "O documento contém muitos níveis de nidificação.",
+  "ender.storage.document_too_large": "O documento excede o tamanho permitido.",
+  "ender.storage.document_unreadable_or_large": "O documento é ilegível ou excede o tamanho permitido.",
+  "ender.storage.document_values_invalid": "O documento contém um valor não suportado.",
+  "ender.storage.document_write_failed": "O documento não pôde ser escrito.",
+  "ender.storage.expected_revision_invalid": "A revisão esperada do documento é inválida.",
+  "ender.storage.yaml_document_count_invalid": "Exatamente um documento YAML é necessário.",
+  "ender.storage.yaml_document_invalid": "O documento da YAML é inválido.",
+  "ender.storage.yaml_policy_invalid": "O decodificador YAML não atende à política de segurança necessária.",
+  "ender.storage.yaml_unavailable": "O armazenamento de documentos da YAML não está disponível.",
+  "ender.storage.yaml_value_incompatible": "O formato YAML não pode preservar um valor no documento.",
+  "ender.storage.yaml_write_invalid": "O documento não pode ser codificado como YAML."
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Povezava ne izpolnjuje zahtev za shranjevanje dokumentov.</text>
+  <text key="ender.storage.directory_unavailable">Lokacija shranjevanja dokumentov ni na voljo.</text>
+  <text key="ender.storage.document_key_invalid">Identifikator dokumenta je neveljaven.</text>
+  <text key="ender.storage.document_lock_failed">Dokumenta ni bilo mogoče rezervirati za pisanje.</text>
+  <text key="ender.storage.document_path_invalid">Lokacija dokumenta ni dovoljena.</text>
+  <text key="ender.storage.document_protection_failed">Dokumenta ni bilo mogoče zaščititi.</text>
+  <text key="ender.storage.document_read_failed">Dokumenta ni bilo moč prebrati.</text>
+  <text key="ender.storage.document_replace_failed">Shranjenega dokumenta ni bilo moč zamenjati.</text>
+  <text key="ender.storage.document_structure_invalid">Dokument mora vsebovati strukturirano zbirko vrednot.</text>
+  <text key="ender.storage.document_too_deep">Dokument vsebuje preveč stopenj gnezdenja.</text>
+  <text key="ender.storage.document_too_large">Dokument presega dovoljeno velikost.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokument je neprebran ali presega dovoljeno velikost.</text>
+  <text key="ender.storage.document_values_invalid">Dokument vsebuje nepodprto vrednost.</text>
+  <text key="ender.storage.document_write_failed">Dokumenta ni bilo moč napisati.</text>
+  <text key="ender.storage.expected_revision_invalid">Pričakovana revizija dokumenta je neveljavna.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Natanko en dokument YAML je potreben.</text>
+  <text key="ender.storage.yaml_document_invalid">Dokument YAML je neveljaven.</text>
+  <text key="ender.storage.yaml_policy_invalid">Dekoder YAML ne izpolnjuje zahtevane varnostne politike.</text>
+  <text key="ender.storage.yaml_unavailable">Shranjevanje dokumentov YAML ni na voljo.</text>
+  <text key="ender.storage.yaml_value_incompatible">Oblika YAML ne more ohraniti vrednosti v dokumentu.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumenta ni mogoče kodirati kot YAML.</text>
+</translations>

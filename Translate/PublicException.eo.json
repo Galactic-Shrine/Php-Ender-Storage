@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "La ligo ne renkontas la dokumentajn stokadpostulojn.",
+  "ender.storage.directory_unavailable": "La dokumenta stokadloko estas neatingebla.",
+  "ender.storage.document_key_invalid": "La dokumentidentigilo estas malvalida.",
+  "ender.storage.document_lock_failed": "La dokumento ne povus esti rezervita por skribado.",
+  "ender.storage.document_path_invalid": "La dokumentloko ne estas permesita.",
+  "ender.storage.document_protection_failed": "La dokumento ne povus esti protektita.",
+  "ender.storage.document_read_failed": "La dokumento ne povus esti legita.",
+  "ender.storage.document_replace_failed": "La savita dokumento ne povus esti anstataŭigita.",
+  "ender.storage.document_structure_invalid": "La dokumento devas enhavi strukturitan kolekton de valoroj.",
+  "ender.storage.document_too_deep": "La dokumento enhavas tro da niveloj de nestumado.",
+  "ender.storage.document_too_large": "La dokumento superas la permesitan grandecon.",
+  "ender.storage.document_unreadable_or_large": "La dokumento estas nelegebla aŭ superas la permesitan grandecon.",
+  "ender.storage.document_values_invalid": "La dokumento enhavas nepruvitan valoron.",
+  "ender.storage.document_write_failed": "La dokumento ne povus esti skribita.",
+  "ender.storage.expected_revision_invalid": "La atendata dokumento revizio estas malvalida.",
+  "ender.storage.yaml_document_count_invalid": "Unu dokumento de YAML estas postulata.",
+  "ender.storage.yaml_document_invalid": "La YAML-dokumento estas malvalida.",
+  "ender.storage.yaml_policy_invalid": "La YAML-malvarmo ne renkontas la postulatan sekurecpolitikon.",
+  "ender.storage.yaml_unavailable": "YAML-dokumentostokado estas neatingebla.",
+  "ender.storage.yaml_value_incompatible": "La YAML-formato ne povas konservi valoron en la dokumento.",
+  "ender.storage.yaml_write_invalid": "La dokumento ne povas esti ĉifrita kiel YAML."
+}

@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "I-connection ayikwazi ukunakekelwa kwe-document storage requirements.",
+  "ender.storage.directory_unavailable": "I-Document storage lokushisa isikhwama.",
+  "ender.storage.document_key_invalid": "I-Identificator ye-Document ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator ye-Identificator.",
+  "ender.storage.document_lock_failed": "I-Document ayikwazi kubasekwa ku-writing.",
+  "ender.storage.document_path_invalid": "Iwebhusayithi ye-dokument isikhumba.",
+  "ender.storage.document_protection_failed": "I-Document ayikwazi kubasiza.",
+  "ender.storage.document_read_failed": "I-Document ayikwazi kuqala.",
+  "ender.storage.document_replace_failed": "I-Document isikhumba isikhumba isikhumba isikhumba isikhumba isikhumba.",
+  "ender.storage.document_structure_invalid": "I-document must contain a structured collection of imikhiqizo.",
+  "ender.storage.document_too_deep": "I-Document ayikeza izinsimbi ezininzi.",
+  "ender.storage.document_too_large": "Umhlahlandlela umhlahlandlela umhlahlandlela.",
+  "ender.storage.document_unreadable_or_large": "I-Document isikhumba noma isikhumba isikhumba isikhumba.",
+  "ender.storage.document_values_invalid": "I-Document ayikeza isilinganiso ezisekelwe.",
+  "ender.storage.document_write_failed": "I-Document isikhumba.",
+  "ender.storage.expected_revision_invalid": "I-dokument revision isikhwama.",
+  "ender.storage.yaml_document_count_invalid": "Yonke YAML isicelo.",
+  "ender.storage.yaml_document_invalid": "I-YAML isikhwama isikhwama.",
+  "ender.storage.yaml_policy_invalid": "I-YAML decoder ayikuthunyelwe kwebhizinisi yasebhizinisi.",
+  "ender.storage.yaml_unavailable": "YAML isikhumba isikhumba isikhumba isikhumba isikhumba isikhumba",
+  "ender.storage.yaml_value_incompatible": "I-YAML i-format ayikwazi ukunakekelwa imikhiqizo.",
+  "ender.storage.yaml_write_invalid": "I-Document ayikwazi ku-cod as YAML."
+}

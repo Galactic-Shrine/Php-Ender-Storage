@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Sa&#x27;an za a iya sa&#x27;an za a iya sa&#x27;an za a iya sa&#x27;an za a iya sa&#x27;an.</text>
+  <text key="ender.storage.directory_unavailable">The document storage location ne mai kyau.</text>
+  <text key="ender.storage.document_key_invalid">The document identifier ne mai kyau.</text>
+  <text key="ender.storage.document_lock_failed">The document could not be reserved for scripture.</text>
+  <text key="ender.storage.document_path_invalid">The document location ne ya ce.</text>
+  <text key="ender.storage.document_read_failed">The document zai iya sauke.</text>
+  <text key="ender.storage.document_replace_failed">The kayayyakin ne iya sauke.</text>
+  <text key="ender.storage.document_structure_invalid">The document must contain a structured samfurin da kayayyakin.</text>
+  <text key="ender.storage.document_too_deep">The document yana da yawa na&#x27;urorin na&#x27;urorin.</text>
+  <text key="ender.storage.document_too_large">The document greater than the allowed size.</text>
+  <text key="ender.storage.document_unreadable_or_large">The document is unreadable or exceeds the permissible size.</text>
+  <text key="ender.storage.document_values_invalid">The document has a non-supported value.</text>
+  <text key="ender.storage.document_write_failed">The document zai iya sauke.</text>
+  <text key="ender.storage.expected_revision_invalid">Sa&#x27;an da aka tsayawa a kan doku ne mai kyau.</text>
+  <text key="ender.storage.yaml_document_count_invalid">YAML a kan wani doku.</text>
+  <text key="ender.storage.yaml_document_invalid">The YAML document ne mai kyau.</text>
+  <text key="ender.storage.yaml_policy_invalid">The YAML decoder yana da ba da ba da ba da ba da ba da ba.</text>
+  <text key="ender.storage.yaml_unavailable">YAML document kayan aiki ne mai amfani.</text>
+  <text key="ender.storage.yaml_value_incompatible">The YAML format ne ka iya sa&#x27;an a cikin doku.</text>
+  <text key="ender.storage.yaml_write_invalid">The document can&#x27;t be encoded as YAML.</text>
+</translations>

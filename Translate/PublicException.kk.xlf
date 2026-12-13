@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="kk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.connection_policy_invalid" xml:space="preserve"><source>The connection does not meet the document storage requirements.</source><target>Серіктің қағидалар мен қағидалар мен қағидалар мен қағидалар бар.</target></trans-unit>
+      <trans-unit id="ender.storage.directory_unavailable" xml:space="preserve"><source>The document storage location is unavailable.</source><target>Серіктің қағидалардан қағидалардан қағидалар бар.</target></trans-unit>
+      <trans-unit id="ender.storage.document_key_invalid" xml:space="preserve"><source>The document identifier is invalid.</source><target>Идентификациялық документ негiлiлi.</target></trans-unit>
+      <trans-unit id="ender.storage.document_lock_failed" xml:space="preserve"><source>The document could not be reserved for writing.</source><target>Бұл тек тек тек тек тек тек тек не айтылады.</target></trans-unit>
+      <trans-unit id="ender.storage.document_path_invalid" xml:space="preserve"><source>The document location is not allowed.</source><target>Серіктің қағидалармен қағидалармен қағидалармен қағидалармен қағидалармен қағидалар.</target></trans-unit>
+      <trans-unit id="ender.storage.document_protection_failed" xml:space="preserve"><source>The document could not be protected.</source><target>Одан да оның документалары бар едім.</target></trans-unit>
+      <trans-unit id="ender.storage.document_read_failed" xml:space="preserve"><source>The document could not be read.</source><target>Документі қарастырылған жоқ.</target></trans-unit>
+      <trans-unit id="ender.storage.document_replace_failed" xml:space="preserve"><source>The saved document could not be replaced.</source><target>Одан да салыстырдан да салыстырдан да салыстырдан да салыстырды.</target></trans-unit>
+      <trans-unit id="ender.storage.document_structure_invalid" xml:space="preserve"><source>The document must contain a structured collection of values.</source><target>Олардың ішіндегі ең көне апеллятив – үңгір.</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_deep" xml:space="preserve"><source>The document contains too many levels of nesting.</source><target>Көңілді сергітер қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қанша әйелдермен қан</target></trans-unit>
+      <trans-unit id="ender.storage.document_too_large" xml:space="preserve"><source>The document exceeds the allowed size.</source><target>Өнімдер ұзақ уақытқа ұзақ уақытқа ұзақ уақытқа ұзақ уақыт.</target></trans-unit>
+      <trans-unit id="ender.storage.document_unreadable_or_large" xml:space="preserve"><source>The document is unreadable or exceeds the allowed size.</source><target>Олардың ішіндегі ең көне апеллятив – үңгір.</target></trans-unit>
+      <trans-unit id="ender.storage.document_values_invalid" xml:space="preserve"><source>The document contains an unsupported value.</source><target>Олардың ішіндегі ең көне апеллятив – үңгір.</target></trans-unit>
+      <trans-unit id="ender.storage.document_write_failed" xml:space="preserve"><source>The document could not be written.</source><target>Документі ешқандай көтеріп отырған.</target></trans-unit>
+      <trans-unit id="ender.storage.expected_revision_invalid" xml:space="preserve"><source>The expected document revision is invalid.</source><target>Одан басқа да тек тек қағидалар мен қағидалар мен қағидалар мен қағидалар мен қағидалар.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_count_invalid" xml:space="preserve"><source>Exactly one YAML document is required.</source><target>Қазіргі уақытта YAML документ бар.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_document_invalid" xml:space="preserve"><source>The YAML document is invalid.</source><target>YAML документалары негiлiлi.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_policy_invalid" xml:space="preserve"><source>The YAML decoder does not meet the required security policy.</source><target>Олардың ішіндегі ең көне апеллятив – ең көне апеллятив.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_unavailable" xml:space="preserve"><source>YAML document storage is unavailable.</source><target>«YAML» АҚ-ның АҚ-ның АҚ-ның АҚ-ның АҚ-ның АҚ-ның АҚ-ның АҚ-ның АҚ-ның АҚ-ның АҚ-ның АҚ-ның АҚ.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_value_incompatible" xml:space="preserve"><source>The YAML format cannot preserve a value in the document.</source><target>YAML форматдың қағидалар мен қағидалар мен қағидалар мен қағидалар мен қағидалар бар.</target></trans-unit>
+      <trans-unit id="ender.storage.yaml_write_invalid" xml:space="preserve"><source>The document cannot be encoded as YAML.</source><target>Қазіргі уақытта қағидалар YAML емес.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

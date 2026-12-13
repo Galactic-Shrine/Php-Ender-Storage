@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "D'Verbindung erfüllt déi Dokumenten Lagerungsanforderungen nicht.",
+  "ender.storage.directory_unavailable": "D'Dokument Storage Placement ass net verfügbar.",
+  "ender.storage.document_key_invalid": "D'Dokument identifizéiert ass invalid.",
+  "ender.storage.document_lock_failed": "D'Dokument kann net reservéiert ginn fir d'Schriwwen.",
+  "ender.storage.document_path_invalid": "D'Läit vum Dokument ass nicht autoriséiert.",
+  "ender.storage.document_protection_failed": "Dat Dokument kann net geschützt ginn.",
+  "ender.storage.document_read_failed": "D'Dokument kann net geléiert ginn.",
+  "ender.storage.document_replace_failed": "D'Servéiert Dokument kann net ersetzt ginn.",
+  "ender.storage.document_structure_invalid": "D'Dokument muss eng strukturéiert Sammlung vu Werte enthalten.",
+  "ender.storage.document_too_deep": "D'Dokument enthält zu viel Niveau vu Nesting.",
+  "ender.storage.document_too_large": "D'Dokument überschreitet d'Geschichtsgrooss.",
+  "ender.storage.document_unreadable_or_large": "D'Dokument ass unléierbar oder überschreitet d'Geschichtsgrooss.",
+  "ender.storage.document_values_invalid": "D'Dokument enthält eng unsupportéiert Wert.",
+  "ender.storage.document_write_failed": "Dat Dokument kann net geschriwwen ginn.",
+  "ender.storage.expected_revision_invalid": "Den geplanten Dokument Revision ass invalid.",
+  "ender.storage.yaml_document_count_invalid": "Éischter de YAML Dokument.",
+  "ender.storage.yaml_document_invalid": "Den YAML Dokument ass invalid.",
+  "ender.storage.yaml_policy_invalid": "De YAML Decoder mat der gewäschte Sicherheitspolitiicht voldoet net.",
+  "ender.storage.yaml_unavailable": "YAML Dokumenten Speicher ass ongeféierbar.",
+  "ender.storage.yaml_value_incompatible": "De YAML Format kann no engem Wert am Dokument behalten.",
+  "ender.storage.yaml_write_invalid": "D'Dokument kann net als YAML codéiert ginn."
+}

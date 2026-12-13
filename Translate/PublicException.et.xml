@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Ühendus ei vasta dokumentide säilitamise nõuetele.</text>
+  <text key="ender.storage.directory_unavailable">Dokumentide hoiustamise koht ei ole kättesaadav.</text>
+  <text key="ender.storage.document_key_invalid">Dokumendi identifikaator on vigane.</text>
+  <text key="ender.storage.document_lock_failed">Dokumenti ei saa jätta kirjutamiseks.</text>
+  <text key="ender.storage.document_path_invalid">Dokumendi asukoht ei ole lubatud.</text>
+  <text key="ender.storage.document_protection_failed">Dokumenti ei olnud võimalik kaitsta.</text>
+  <text key="ender.storage.document_read_failed">Dokumenti ei olnud võimalik lugeda.</text>
+  <text key="ender.storage.document_replace_failed">Salvestatud dokumenti ei olnud võimalik asendada.</text>
+  <text key="ender.storage.document_structure_invalid">Dokument peab sisaldama struktureeritud väärtuste kogumit.</text>
+  <text key="ender.storage.document_too_deep">Dokument sisaldab liiga palju pesitsusastmeid.</text>
+  <text key="ender.storage.document_too_large">Dokument ületab lubatud suuruse.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokument on loetamatu või ületab lubatud suuruse.</text>
+  <text key="ender.storage.document_values_invalid">Dokument sisaldab mittetoetatavat väärtust.</text>
+  <text key="ender.storage.document_write_failed">Dokumenti ei olnud võimalik kirjutada.</text>
+  <text key="ender.storage.expected_revision_invalid">Eeldatav dokumendi redaktsioon on kehtetu.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Vajalik on täpselt üks YAML-i dokument.</text>
+  <text key="ender.storage.yaml_document_invalid">YAMLi dokument on kehtetu.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML dekooder ei vasta nõutavale turvapoliitikale.</text>
+  <text key="ender.storage.yaml_unavailable">YAML-i dokumentide salvestamine ei ole saadaval.</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML-vorming ei saa dokumendis väärtust säilitada.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumenti ei saa kodeerida YAML-ina.</text>
+</translations>

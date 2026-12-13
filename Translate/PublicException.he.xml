@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">הקשר אינו עומד בדרישות אחסון המסמכים.</text>
+  <text key="ender.storage.directory_unavailable">מיקום אחסון המסמכים אינו זמין.</text>
+  <text key="ender.storage.document_key_invalid">מזהה המסמך אינו חוקי.</text>
+  <text key="ender.storage.document_lock_failed">לא ניתן היה להזמין את המסמך לכתיבה.</text>
+  <text key="ender.storage.document_path_invalid">מיקום המסמך אינו מותר.</text>
+  <text key="ender.storage.document_protection_failed">המסמך לא יכול להיות מוגן.</text>
+  <text key="ender.storage.document_read_failed">לא ניתן לקרוא את המסמך.</text>
+  <text key="ender.storage.document_replace_failed">לא ניתן להחליף את המסמך שנשמר.</text>
+  <text key="ender.storage.document_structure_invalid">המסמך חייב לכלול אוסף מובנה של ערכים.</text>
+  <text key="ender.storage.document_too_deep">המסמך מכיל יותר מדי רמות של קינון.</text>
+  <text key="ender.storage.document_too_large">המסמך עולה על הגודל המותר.</text>
+  <text key="ender.storage.document_unreadable_or_large">המסמך אינו קריא או עולה על הגודל המותר.</text>
+  <text key="ender.storage.document_values_invalid">המסמך מכיל ערך לא נתמך.</text>
+  <text key="ender.storage.document_write_failed">לא ניתן לכתוב את המסמך.</text>
+  <text key="ender.storage.expected_revision_invalid">תיקון המסמך הצפוי הוא בלתי חוקי.</text>
+  <text key="ender.storage.yaml_document_count_invalid">נדרש מסמך YAML אחד בלבד.</text>
+  <text key="ender.storage.yaml_document_invalid">מסמך YAML אינו חוקי.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML decoder אינו עונה על מדיניות הביטחון הנדרשת.</text>
+  <text key="ender.storage.yaml_unavailable">אחסון מסמך YAML אינו זמין.</text>
+  <text key="ender.storage.yaml_value_incompatible">פורמט YAML אינו יכול לשמור על ערך במסמך.</text>
+  <text key="ender.storage.yaml_write_invalid">לא ניתן לקודד את המסמך כ-YAML.</text>
+</translations>

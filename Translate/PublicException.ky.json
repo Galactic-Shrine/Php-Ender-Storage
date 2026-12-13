@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Байланыш документтерди сактоо талаптарына жооп бербейт.",
+  "ender.storage.directory_unavailable": "Документтерди сактоочу жай жеткиликтүү эмес.",
+  "ender.storage.document_key_invalid": "Документтин идентификатору жараксыз.",
+  "ender.storage.document_lock_failed": "Документти жазуу үчүн калтыруу мүмкүн эмес болчу.",
+  "ender.storage.document_path_invalid": "Документтин жайгашкан жерине уруксат берилбейт.",
+  "ender.storage.document_protection_failed": "Документти коргоо мүмкүн эмес болчу.",
+  "ender.storage.document_read_failed": "Документти окууга мүмкүн эмес болчу.",
+  "ender.storage.document_replace_failed": "Сакталган документти алмаштыруу мүмкүн эмес болчу.",
+  "ender.storage.document_structure_invalid": "Документте баалуулуктардын структураланган жыйнагы камтылышы керек.",
+  "ender.storage.document_too_deep": "Документте уя салуунун өтө көп деңгээли бар.",
+  "ender.storage.document_too_large": "Документтин көлөмү уруксат берилген өлчөмдөн ашып түшөт.",
+  "ender.storage.document_unreadable_or_large": "Документ окулбайт же уруксат берилген өлчөмдөн ашып түшөт.",
+  "ender.storage.document_values_invalid": "Документтин эч кандай далилсиз баалуулугу бар.",
+  "ender.storage.document_write_failed": "Документти жазуу мүмкүн эмес болчу.",
+  "ender.storage.expected_revision_invalid": "Документтин күтүлгөн кайра кароосу жараксыз.",
+  "ender.storage.yaml_document_count_invalid": "Бир гана YAML документи талап кылынат.",
+  "ender.storage.yaml_document_invalid": "YAML документи жараксыз.",
+  "ender.storage.yaml_policy_invalid": "YAML декодери талап кылынган коопсуздук саясатына жооп бербейт.",
+  "ender.storage.yaml_unavailable": "YAML документтерин сактоо жеткиликтүү эмес.",
+  "ender.storage.yaml_value_incompatible": "YAML форматы документтеги маанини сактай албайт.",
+  "ender.storage.yaml_write_invalid": "Документти YAML деп коддоого болбойт."
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Lengo lengo lengo lengo lengo lengo lengo</text>
+  <text key="ender.storage.directory_unavailable">Dokumenti ya lokomoti ne-akula.</text>
+  <text key="ender.storage.document_key_invalid">Dokumenta ID-i ni N N N N.</text>
+  <text key="ender.storage.document_lock_failed">Dokumenti a ko ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba.</text>
+  <text key="ender.storage.document_path_invalid">Dokuma Lokomoti ko.</text>
+  <text key="ender.storage.document_protection_failed">Dokumenti a ko ba ku ku.</text>
+  <text key="ender.storage.document_read_failed">Dokumenti ko ba le.</text>
+  <text key="ender.storage.document_replace_failed">Inyanye ku ku ku ku ku.</text>
+  <text key="ender.storage.document_structure_invalid">Dokumennakyo ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku.</text>
+  <text key="ender.storage.document_too_deep">I-dokument ku-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku-ku</text>
+  <text key="ender.storage.document_too_large">Kuku Kuku Kuku</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokumenti ya ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku.</text>
+  <text key="ender.storage.document_values_invalid">Dokumenti ya ku ku ku ku ku ku ku.</text>
+  <text key="ender.storage.document_write_failed">Dokumenti a ko ba ku.</text>
+  <text key="ender.storage.expected_revision_invalid">Inyanini ya dokumenti ye ye ye ye ye.</text>
+  <text key="ender.storage.yaml_document_count_invalid">YAML dokumenti ye-YAML.</text>
+  <text key="ender.storage.yaml_document_invalid">YAML dokumenti ne-valid.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML decoder ba ku ku ku ku ku.</text>
+  <text key="ender.storage.yaml_unavailable">YAML-dokumentagagagagagagagagagagagagagagagagagag</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML formati ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba ba.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumenti a ko ba ko ba ko ba ko ba ko ba ko ba ko ba ko ba ko ba ko ba ko ba ko ba.</text>
+</translations>

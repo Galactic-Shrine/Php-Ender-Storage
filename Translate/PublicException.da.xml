@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Forbindelsen opfylder ikke dokumentoplagringskravene.</text>
+  <text key="ender.storage.directory_unavailable">Dokumentopbevaringsstedet er ikke tilgængeligt.</text>
+  <text key="ender.storage.document_key_invalid">Dokumentets identifikator er ugyldig.</text>
+  <text key="ender.storage.document_lock_failed">Dokumentet kunne ikke reserveres til skrivning.</text>
+  <text key="ender.storage.document_path_invalid">Dokumentets placering er ikke tilladt.</text>
+  <text key="ender.storage.document_protection_failed">Dokumentet kunne ikke beskyttes.</text>
+  <text key="ender.storage.document_read_failed">Dokumentet kunne ikke læses.</text>
+  <text key="ender.storage.document_replace_failed">Det gemte dokument kunne ikke erstattes.</text>
+  <text key="ender.storage.document_structure_invalid">Dokumentet skal indeholde en struktureret samling af værdier.</text>
+  <text key="ender.storage.document_too_deep">Dokumentet indeholder for mange niveauer af redebygning.</text>
+  <text key="ender.storage.document_too_large">Dokumentet overstiger den tilladte størrelse.</text>
+  <text key="ender.storage.document_unreadable_or_large">Dokumentet er ulæseligt eller overstiger den tilladte størrelse.</text>
+  <text key="ender.storage.document_values_invalid">Dokumentet indeholder en ikke understøttet værdi.</text>
+  <text key="ender.storage.document_write_failed">Dokumentet kunne ikke skrives.</text>
+  <text key="ender.storage.expected_revision_invalid">Den forventede dokumentrevision er ugyldig.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Præcis et YAML-dokument er påkrævet.</text>
+  <text key="ender.storage.yaml_document_invalid">YAML-dokumentet er ugyldigt.</text>
+  <text key="ender.storage.yaml_policy_invalid">YAML-dekoderen opfylder ikke den krævede sikkerhedspolitik.</text>
+  <text key="ender.storage.yaml_unavailable">YAML dokumentopbevaring er ikke tilgængelig.</text>
+  <text key="ender.storage.yaml_value_incompatible">YAML-formatet kan ikke bevare en værdi i dokumentet.</text>
+  <text key="ender.storage.yaml_write_invalid">Dokumentet kan ikke kodes som YAML.</text>
+</translations>

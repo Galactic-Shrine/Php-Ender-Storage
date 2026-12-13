@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "Հիմնական հոդված՝ Համագործակցությունը չպետք է համոզվի տվյալների պահպանման անհրաժեշտության մեջ։",
+  "ender.storage.directory_unavailable": "Գրքերի պահպանման տեղը դժվար է գտնվել։",
+  "ender.storage.document_key_invalid": "Գրքերի մանրամասը անպայման է.",
+  "ender.storage.document_lock_failed": "Գրքերը չպետք է պահանջվի գրելու համար։",
+  "ender.storage.document_path_invalid": "Գրքերի տեղադրումը չի թույլ է տալիս.",
+  "ender.storage.document_protection_failed": "Գրքերը չպետք է պահպանվի.",
+  "ender.storage.document_read_failed": "Գրքերը չպետք է կարդալ.",
+  "ender.storage.document_replace_failed": "Հրատարակված գիրքը չի կարող է փոխվել.",
+  "ender.storage.document_structure_invalid": "Գրքերը պետք է ունենան միավորված գումարների միավորը:",
+  "ender.storage.document_too_deep": "Գրքերը ներառում են շատ քաղցկեղի քաղցկեղը։",
+  "ender.storage.document_too_large": "Գրքերը ավելի մեծ են, քան թույլ է տալիս։",
+  "ender.storage.document_unreadable_or_large": "Գրքերը չպետք է կարդալ կամ ավելի մեծ են, քան թույլ է տալիս:",
+  "ender.storage.document_values_invalid": "Գրքերը կունենան չափազանց արժեք.",
+  "ender.storage.document_write_failed": "Գրքերը չպետք է գրված լինեն.",
+  "ender.storage.expected_revision_invalid": "Հաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածըՀաջորդ հոդվածը",
+  "ender.storage.yaml_document_count_invalid": "Անհրաժեշտ է միայն մեկ YAML-ի տվյալներ։",
+  "ender.storage.yaml_document_invalid": "YAML-ի տվյալները անպայման են։",
+  "ender.storage.yaml_policy_invalid": "YAML decoder- ը չի կատարում անհրաժեշտ ապահովագրական պայմանագրերը:",
+  "ender.storage.yaml_unavailable": "YAML-ի տվյալների հեղափոխությունը դժվար չէ։",
+  "ender.storage.yaml_value_incompatible": "YAML-ը չի կարող պահպանել արժեքը բուժման մեջ:",
+  "ender.storage.yaml_write_invalid": "Գրքերը չպետք է կոտրվի YAML- ը:"
+}

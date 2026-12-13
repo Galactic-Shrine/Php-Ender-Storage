@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.connection_policy_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.directory_unavailable">Цитата килтереү индексы менән зарарланыу осрағы – 27,1 процент, вертикаль</text>
+  <text key="ender.storage.document_key_invalid">Цитата килтереү индексы индексы индексы индексы индексы.</text>
+  <text key="ender.storage.document_lock_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.document_path_invalid">Цитата килтереү индексы менән зарарланыу осрағы – 27,1 процент, вертикаль</text>
+  <text key="ender.storage.document_protection_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.storage.document_read_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.storage.document_replace_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.document_structure_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.document_too_deep">Цитата килтереү индексы менән зарарланыу осрағы – 27,1 процент, вертикаль (</text>
+  <text key="ender.storage.document_too_large">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.storage.document_unreadable_or_large">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.document_values_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.document_write_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.storage.expected_revision_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.storage.yaml_document_count_invalid">Ямл-интерфейс менән 1 документ бар.</text>
+  <text key="ender.storage.yaml_document_invalid">YAML документ килтерелгән.</text>
+  <text key="ender.storage.yaml_policy_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.yaml_unavailable">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда.</text>
+  <text key="ender.storage.yaml_value_incompatible">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.storage.yaml_write_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+</translations>

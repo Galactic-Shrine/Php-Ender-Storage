@@ -1,0 +1,23 @@
+{
+  "ender.storage.connection_policy_invalid": "연결은 문서 저장 요구에 응하지 않습니다.",
+  "ender.storage.directory_unavailable": "문서 저장 위치는 사용할 수 없습니다.",
+  "ender.storage.document_key_invalid": "문서 식별자는 유효하지 않습니다.",
+  "ender.storage.document_lock_failed": "문서는 서면을 위해 예약 할 수 없습니다.",
+  "ender.storage.document_path_invalid": "문서 위치는 허용되지 않습니다.",
+  "ender.storage.document_protection_failed": "문서는 보호 할 수 없습니다.",
+  "ender.storage.document_read_failed": "문서는 읽을 수 없습니다.",
+  "ender.storage.document_replace_failed": "저장된 문서는 대체 할 수 없습니다.",
+  "ender.storage.document_structure_invalid": "문서는 값의 구조화 컬렉션을 포함해야 합니다.",
+  "ender.storage.document_too_deep": "문서에는 많은 수준의 배열이 포함되어 있습니다.",
+  "ender.storage.document_too_large": "문서는 허용된 크기를 초과합니다.",
+  "ender.storage.document_unreadable_or_large": "문서는 읽을 수 없거나 허용된 크기를 초과합니다.",
+  "ender.storage.document_values_invalid": "문서는 지원되지 않은 값을 포함합니다.",
+  "ender.storage.document_write_failed": "문서는 작성할 수 없습니다.",
+  "ender.storage.expected_revision_invalid": "예상된 문서 개정은 유효하지 않습니다.",
+  "ender.storage.yaml_document_count_invalid": "정확히 하나의 YAML 문서가 필요합니다.",
+  "ender.storage.yaml_document_invalid": "YAML 문서는 유효하지 않습니다.",
+  "ender.storage.yaml_policy_invalid": "YAML 디코더는 필수 보안 정책을 충족하지 않습니다.",
+  "ender.storage.yaml_unavailable": "YAML 문서 저장은 사용할 수 없습니다.",
+  "ender.storage.yaml_value_incompatible": "YAML 형식은 문서의 값을 보존할 수 없습니다.",
+  "ender.storage.yaml_write_invalid": "문서는 YAML로 인코딩 할 수 없습니다."
+}
