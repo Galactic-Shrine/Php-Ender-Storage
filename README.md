@@ -1,35 +1,41 @@
-# Ender Storage — alpha.11
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Ender Framework banner with silver lettering and a purple orbit" /></p>
 
-Optional Composer package: `ender/storage`. Namespace: `GalacticShrine\Ender\Storage\`.
-PHP 8.4+, no Symfony/Twig dependency. Install only the driver you use.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Purple Ender Framework emblem" /> Galactic Shrine Ender Storage</h1>
 
-| Backend | Class | Requirement | Deployment |
-| --- | --- | --- | --- |
-| JSON | `JsonStore` | PHP JSON | Private local directory, single host |
-| YAML | `YamlStore` | `ext-yaml` | Private local directory, single host |
-| SQLite | `SqliteStore` | `ext-pdo_sqlite` | Private local database, single host |
-| MySQL | `MysqlStore` | `ext-pdo_mysql`, MySQL 8+ / InnoDB | Shared database; multiple application hosts |
+<p align="center"><strong>Short name</strong> Ender Storage<br />
+<strong>Acronym</strong> G.S.E.S.<br />
+<strong>Language</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 and 8.5<br />
+<strong>Repository</strong> Php-Ender-Storage<br />
+<strong>Composer package</strong> ender/storage</p>
 
-All implement `VersionedStoreInterface`:
+<p align="center"><strong>English</strong> | <a href="README.fr.md">Français</a></p>
 
-```php
-use GalacticShrine\Ender\Storage\JsonStore;
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Alpha-805500?style=flat-square" alt="Status · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-BSD--3--Clause-21604A?style=flat-square" alt="License · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-$Store = new JsonStore($ProjectRoot . '/var/state'); // Directory must already exist.
-$Snapshot = $Store->Load('app.preferences');
-$Revision = $Store->Save('app.preferences', $Snapshot['revision'], ['locale' => 'fr']);
-```
+<p align="center">Ender Storage reads and writes structured data with revision checks. Applications can choose JSON, YAML, SQLite or MySQL. <a href="GUIDE.md">Technical guide</a>. <strong>This project is in alpha and is not ready for production use.</strong></p>
 
-A missing key reads as `['revision' => 0, 'data' => []]`. Save uses atomic compare-and-swap; a stale revision throws `Exception\StorageConflictException`. Saving `[]` empties the document while advancing its revision. There is deliberately no physical delete API, so old revisions cannot recreate a removed document.
+<h2 align="center"><a name="contributors"></a>Contributors</h2>
 
-Keys are case-sensitive ASCII identifiers, 1–100 characters, containing letters, numbers, dots, underscores and hyphens. Data is nested PHP arrays containing strings, integers, finite floats, booleans and null. Objects/resources and recursive or excessively deep structures are rejected. Limits: depth 32, bounded validation budget and maximum encoded JSON payload 512 KiB; file envelopes up to 2 MiB. Corrupted data fails instead of becoming empty defaults.
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-Storage/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-For PDO backends, explicitly call `InitializeSchema()` during deployment with schema privileges. Runtime connections need only SELECT/INSERT/UPDATE on `ender_documents`. Use a dedicated connection with autocommit and no active caller transaction; error mode is set to exceptions. MySQL stores keys and payloads as binary data to avoid collation/type coercion. SQLite sets a 5-second busy timeout.
+<h2 align="center">License</h2>
 
-JSON/YAML coordinate readers and writers with a sidecar lock and replace files atomically in the same directory. File names are SHA-256 hashes of keys, avoiding Windows name/case collisions. Do not delete lock files while any process may access the store. Use a trusted private directory with appropriate NTFS ACLs / Unix permissions, on a local filesystem.
-
-YAML uses a data-only emitter with explicit float tags, and the native parser from ext-yaml. Automatic PHP object, binary and timestamp decoding must be disabled (`yaml.decode_php=0`, `yaml.decode_binary=0`, `yaml.decode_timestamp=0`). Multiple documents and type-changing writes are rejected. The store does not execute PHP from stored data.
-
-This is structured state/configuration storage, not an ORM, message queue, session expiry system or atomic counter API. Multi-document transactions, query/filter APIs, encryption, access control and automatic migrations are outside this alpha. The host owns credentials, TLS, permissions and backups.
-
-Optional integrations: `ender/storage-config` and `ender/odyssey-storage`. Existing specialized session/messenger/rate-limiter backends remain available. See workspace `../Php-Ender-Documentation/STORAGE.md` and `../Php-Ender-Documentation/MIGRATION-ALPHA11.md`.
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
